@@ -57,7 +57,7 @@ Mas o boto ocupa um lugar especial nesse panteão. Segundo pesquisas publicadas 
 Porque quando o último boto desaparecer do rio, uma parte da Amazônia desaparece com ele. Não só um animal. Uma lenda inteira. Uma forma de ver o mundo.
 
 **Leia também:**
-- [Liberdade Reconquistada: superando o vício em jogos](/articles/pt/saude/liberdade-reconquistada-vicio-jogos)
+- [Vício em apostas online: Como reconhecer e vencer o ciclo](/articles/pt/saude/vicio-apostas-online-como-vencer-guia)
 
 ---
 
