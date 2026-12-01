@@ -90,6 +90,6 @@ Every myth on this list has the same root cause: applying generic advice to a bo
 
 ## The Complete Science-Based Guide
 
-Ready to replace myths with methods? **"Perte de Poids Après 40 Ans: Le Guide Complet pour les Femmes"** by Adrian Phoenix Vale breaks down the hormonal science, provides progressive strength training programs, structured meal plans, and sustainable motivation strategies — specifically designed for women navigating weight loss after 40. Available in French.
+Ready to replace myths with methods? **Weight Loss After 40** by Adrian Phoenix Vale breaks down the hormonal science, provides 40 recipes, a 4-week meal plan, workout programs, and a 90-day transformation plan — specifically designed for women's biology after 40.
 
-**[>>> Get the Book: Weight Loss After 40 <<<](https://www.amazon.fr/dp/B0HBN8C273)**
+**[>>> Get the book: Weight Loss After 40 <<<](/boutique/en/weight-loss-after-40)**

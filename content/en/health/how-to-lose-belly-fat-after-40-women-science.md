@@ -153,6 +153,6 @@ Chronic low-grade inflammation both causes and results from visceral fat — ano
 
 ## The Complete System for Women Over 40
 
-Belly fat is a symptom of multiple interconnected factors — hormones, muscle loss, stress, and nutrition. **"Perte de Poids Après 40 Ans: Le Guide Complet pour les Femmes"** by Adrian Phoenix Vale addresses all of them in one integrated system: hormonal science, progressive strength programs, anti-inflammatory nutrition plans, and sustainable habit-building strategies. Available in French.
+Belly fat is a symptom of multiple interconnected factors — hormones, muscle loss, stress, and nutrition. **Weight Loss After 40** by Adrian Phoenix Vale addresses all of them in one integrated system: 40 recipes, a 4-week meal plan, workout programs, and a 90-day transformation plan designed specifically for women's biology after 40.
 
-**[>>> Get the Book: Weight Loss After 40 <<<](https://www.amazon.fr/dp/B0HBN8C273)**
+**[>>> Get the book: Weight Loss After 40 <<<](/boutique/en/weight-loss-after-40)**

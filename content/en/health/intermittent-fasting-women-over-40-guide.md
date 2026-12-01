@@ -135,6 +135,6 @@ Adding fasting on top of poor sleep, low protein, no strength training, and high
 
 ## The Complete Weight Loss System for Women Over 40
 
-Fasting is just one piece. **"Perte de Poids Après 40 Ans: Le Guide Complet pour les Femmes"** by Adrian Phoenix Vale integrates hormonal science, strength training programs, adapted nutrition plans, and sustainable motivation strategies into a complete system designed specifically for women navigating weight loss after 40. Available in French.
+Fasting is just one piece. **Weight Loss After 40** by Adrian Phoenix Vale integrates hormonal science, strength training programs, 40 recipes, a 4-week meal plan, and a 90-day transformation plan — a complete system designed specifically for women's biology after 40.
 
-**[>>> Get the Book: Weight Loss After 40 <<<](https://www.amazon.fr/dp/B0HBN8C273)**
+**[>>> Get the book: Weight Loss After 40 <<<](/boutique/en/weight-loss-after-40)**

@@ -147,6 +147,6 @@ A moderate caloric deficit (250-350 calories below maintenance) is the sweet spo
 
 ## The Complete Program for Women Over 40
 
-This guide gives you the foundation. **"Perte de Poids Après 40 Ans: Le Guide Complet pour les Femmes"** by Adrian Phoenix Vale builds on it with progressive strength programs, detailed meal plans, hormonal management strategies, and sustainable motivation systems — everything designed for women navigating body composition change after 40. Available in French.
+This guide gives you the foundation. **Weight Loss After 40** by Adrian Phoenix Vale builds on it with complete workout programs, 40 recipes, a 4-week meal plan, and a 90-day transformation plan — everything designed for women's biology after 40.
 
-**[>>> Get the Book: Weight Loss After 40 <<<](https://www.amazon.fr/dp/B0HBN8C273)**
+**[>>> Get the book: Weight Loss After 40 <<<](/boutique/en/weight-loss-after-40)**
