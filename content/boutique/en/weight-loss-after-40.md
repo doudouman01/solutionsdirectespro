@@ -1,0 +1,25 @@
+---
+title: "Weight Loss After 40: The Complete Guide for Women - Proven Methods, 40 Recipes, Meal Plans, and a 90-Day Action Plan for Lasting Results"
+type: "nonfiction"
+cover: "/covers/weight-loss-after-40.png"
+amazon_link: "https://www.amazon.com/dp/B0HTCL9C1M"
+kindle_link: "https://www.amazon.com/dp/B0HG44N9QP"
+price_kindle: "$9.99"
+price_paperback: "$19.99"
+market: "US"
+category: "health-wellness"
+pages: "231"
+language: "English"
+genre: "Health / Weight Loss / Women's Wellness"
+excerpt: "The first weight loss guide designed specifically for the biological, hormonal, and lifestyle realities of women over 40. Why your body stores fat differently after 40 and how to work WITH your biology instead of against it. The 7 most effective weight loss methods ranked by impact — including the truth about GLP-1 medications (Ozempic, Wegovy, Zepbound). A complete 4-week meal plan with daily menus and grocery lists ($8-12/day). 40 high-protein, fat-burning recipes ready in 30 minutes. Strength training and HIIT adapted for women 40+. A step-by-step 90-day transformation plan. No fad diets, no extreme restrictions, no BS."
+learn:
+  - "Why your body stores fat differently after 40 — declining estrogen, insulin resistance, cortisol overload, muscle loss — and how to work WITH your biology instead of against it"
+  - "The 7 most effective weight loss methods ranked by impact — including the truth about GLP-1 medications (Ozempic, Wegovy, Zepbound)"
+  - "A complete 4-week meal plan with daily menus, grocery lists, and budget-friendly options ($8-12/day)"
+  - "40 high-protein, fat-burning recipes ready in 30 minutes or less"
+  - "Strength training, HIIT, and movement programs adapted for women 40+ — home or gym, no experience needed"
+  - "The sleep, stress, and hormone strategies that most books completely ignore"
+  - "25 fatal mistakes sabotaging your progress — and how to fix each one"
+  - "A step-by-step 90-day transformation plan that tells you exactly what to do each week"
+---
+
