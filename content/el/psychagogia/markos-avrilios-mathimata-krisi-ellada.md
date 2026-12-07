@@ -1,6 +1,6 @@
 ---
 title: "5 Mathimata tou Markou Avriliou gia tin Ellada Simera"
-description: "O Markos Avrilios kyvernise se epoxi krisis. 5 mathimata apo ton Romain autokratora pou isxioun gia tin Ellada tou 2026."
+description: "O Markos Avrilios kyvernise se epoxi krisis. 5 mathimata apo ton Romaio autokratora pou isxioun gia tin Ellada tou 2026."
 date: "2026-12-07"
 ---
 

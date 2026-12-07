@@ -1,6 +1,6 @@
 ---
 title: "Ygeia meta ta 60: O Ellinikos Tropos Zois os Mystiko Makroviotitas"
-description: "Giati oi Ellines zoun perissotero. Mesogeiaki diatrofi, koinoniki zoi, ilios kai kiniis — ta mystika tis ellinikis makroviotitas kai pos na ta axiopoiiseis."
+description: "Giati oi Ellines zoun perissotero. Mesogeiaki diatrofi, koinoniki zoi, ilios kai kinisi — ta mystika tis ellinikis makroviotitas kai pos na ta axiopoiiseis."
 date: "2026-12-07"
 ---
 
@@ -29,7 +29,7 @@ date: "2026-12-07"
 
 ### 2. Η κίνηση χωρίς γυμναστήριο
 
-Στην Ικαρία δεν υπάρχει γυμναστήριο. Αλλά οι κάτοικοι κινούνται ολη μέρα: κήπος, σκάλες, περπάτημα σε ανηφόρα, δουλειές στο σπίτι. Αυτή η **«φυσική» κίνηση** είναι πιο αποτελεσματική από 1 ώρα στο τρέντμιλ, γιατί γίνεται **κάθε μέρα, χωρίς εξαναγκασμό**.
+Στην Ικαρία δεν υπάρχει γυμναστήριο. Αλλά οι κάτοικοι κινούνται όλη μέρα: κήπος, σκάλες, περπάτημα σε ανηφόρα, δουλειές στο σπίτι. Αυτή η **«φυσική» κίνηση** είναι πιο αποτελεσματική από 1 ώρα στο τρέντμιλ, γιατί γίνεται **κάθε μέρα, χωρίς εξαναγκασμό**.
 
 Τι μπορείτε να κάνετε:
 - Περπάτημα 30-45 λεπτά κάθε πρωί

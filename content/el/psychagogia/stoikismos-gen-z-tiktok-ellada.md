@@ -1,6 +1,6 @@
 ---
 title: "Stoikismos kai Gen Z: Giati i Nea Genia stin Ellada Strefetai stin Archaia Filosofia"
-description: "O stoikismos ginetai viral sto TikTok. Giati oi neoi Ellines strfontai stin archaia filosofia ton progonon tous gia na antimetopisoun agchos, aveltiria kai burnout."
+description: "O stoikismos ginetai viral sto TikTok. Giati oi neoi Ellines strefontai stin archaia filosofia ton progonon tous gia na antimetopisoun agchos, avevaiotita kai burnout."
 date: "2026-12-07"
 ---
 

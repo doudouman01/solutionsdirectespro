@@ -1,6 +1,6 @@
 ---
-title: "Synaisthimatiki Noimosyni gia Goneis: Pos na Megalosets Anthektika Paidia stin Ellada"
-description: "Synaisthimatiki agogi gia Ellines goneis. Pos na didaxets ta paidia sas na diacheirizontai synaisthimata, na antidroun sto bullying kai na chtisoun antochi."
+title: "Synaisthimatiki Noimosyni gia Goneis: Pos na Megalosete Anthektika Paidia stin Ellada"
+description: "Synaisthimatiki agogi gia Ellines goneis. Pos na didaxete ta paidia sas na diacheirizontai synaisthimata, na antidroun sto bullying kai na chtisoun antochi."
 date: "2026-12-07"
 ---
 

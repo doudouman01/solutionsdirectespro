@@ -1,6 +1,6 @@
 ---
 title: "Burnout stis Nees Gynaikes stin Ellada: I Kryfi Epidimia tou 2026"
-description: "To 55% ton ergazomenon stin Ellada niothi burnout. Oi nees gynaikes plinontai perisoterso. Simadia, aitia kai praktikoi tropoi anakampsis."
+description: "To 55% ton ergazomenon stin Ellada niothi burnout. Oi nees gynaikes plittontai perisotero. Simadia, aitia kai praktikoi tropoi anakampsis."
 date: "2026-12-07"
 ---
 

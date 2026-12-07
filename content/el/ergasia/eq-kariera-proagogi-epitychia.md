@@ -1,6 +1,6 @@
 ---
 title: "EQ stin Kariera: Giati I Synaisthimatiki Noimosyni Metraei Perisotero apo to IQ"
-description: "I synaisthimatiki noimosyni (EQ) einai to kleidi tis epaggelmatikis epitychias. Giati oi ergosdotes stin Ellada anazitoun EQ perisotero apo diploma."
+description: "I synaisthimatiki noimosyni (EQ) einai to kleidi tis epaggelmatikis epitychias. Giati oi ergodotes stin Ellada anazitoun EQ perisotero apo diploma."
 date: "2026-12-07"
 ---
 
