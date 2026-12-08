@@ -215,9 +215,9 @@ Machiavel, Marc Aurèle et Épictète ne vivaient pas dans le même siècle ni d
 La non-réaction n'est pas de la passivité. C'est la forme la plus sophistiquée de l'action. C'est le choix conscient de ne pas laisser les autres décider de votre état émotionnel, de votre stratégie, ou de votre dignité.
 
 **À lire aussi :**
-- [Comment Ne Pas Réagir aux Provocations : Le Guide Complet](/articles/fr/health/comment-ne-pas-reagir-aux-provocations-guide)
-- [Comment Neutraliser un Manipulateur au Travail : Techniques Stratégiques](/articles/fr/employment/neutraliser-manipulateur-travail-techniques)
-- [Langage Corporel : Comment Lire les Gens Comme un Livre Ouvert](/articles/fr/relationships/langage-corporel-lire-les-gens-guide)
+- [Comment Ne Pas Réagir aux Provocations : Le Guide Complet](/articles/fr/sante/comment-ne-pas-reagir-aux-provocations-guide)
+- [Comment Neutraliser un Manipulateur au Travail : Techniques Stratégiques](/articles/fr/emploi/neutraliser-manipulateur-travail-techniques)
+- [Langage Corporel : Comment Lire les Gens Comme un Livre Ouvert](/articles/fr/relations/langage-corporel-lire-les-gens-guide)
 
 ---
 

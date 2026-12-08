@@ -215,9 +215,9 @@ La personne qui maîtrise cette compétence ne la montre jamais. Elle n'annonce 
 C'est la compétence silencieuse. Et elle change tout.
 
 **À lire aussi :**
-- [Comment Ne Pas Réagir aux Provocations : Le Guide Complet](/articles/fr/health/comment-ne-pas-reagir-aux-provocations-guide)
-- [Les 7 Lois de Machiavel : Le Pouvoir Silencieux Expliqué](/articles/fr/entertainment/7-lois-machiavel-pouvoir-silencieux-explique)
-- [Comment Neutraliser un Manipulateur au Travail : Techniques Stratégiques](/articles/fr/employment/neutraliser-manipulateur-travail-techniques)
+- [Comment Ne Pas Réagir aux Provocations : Le Guide Complet](/articles/fr/sante/comment-ne-pas-reagir-aux-provocations-guide)
+- [Les 7 Lois de Machiavel : Le Pouvoir Silencieux Expliqué](/articles/fr/divertissement/7-lois-machiavel-pouvoir-silencieux-explique)
+- [Comment Neutraliser un Manipulateur au Travail : Techniques Stratégiques](/articles/fr/emploi/neutraliser-manipulateur-travail-techniques)
 
 ---
 

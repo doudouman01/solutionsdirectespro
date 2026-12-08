@@ -90,8 +90,8 @@ Avec CREA, vous n'avez plus besoin de mémoriser 50 prompts. Vous savez en const
 
 **Articles liés :**
 
-- [L'IA pour les agents immobiliers : guide pratique 2026](/articles/fr/employment/fr-ia-agents-immobiliers-guide-pratique)
-- [Comment l'IA transforme le métier d'agent immobilier en 2026](/articles/fr/employment/fr-ia-transforme-metier-agent-immobilier)
+- [L'IA pour les agents immobiliers : guide pratique 2026](/articles/fr/emploi/fr-ia-agents-immobiliers-guide-pratique)
+- [Comment l'IA transforme le métier d'agent immobilier en 2026](/articles/fr/emploi/fr-ia-transforme-metier-agent-immobilier)
 
 ---
 

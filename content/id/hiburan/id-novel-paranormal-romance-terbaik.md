@@ -60,9 +60,9 @@ Paranormal romance berlatar Indonesia memiliki rasa yang berbeda dari padanannya
 
 **Artikel terkait:**
 
-- [Cerita horor kos-kosan Indonesia](/articles/id/entertainment/id-cerita-horor-kos-kosan-indonesia)
-- [Misteri dan dunia gaib Bali dalam fiksi Indonesia](/articles/id/entertainment/id-misteri-dunia-gaib-bali-fiksi)
-- [Novel supernatural Indonesia terbaik](/articles/id/entertainment/id-novel-supernatural-indonesia-terbaik)
+- [Cerita horor kos-kosan Indonesia](/articles/id/hiburan/id-cerita-horor-kos-kosan-indonesia)
+- [Misteri dan dunia gaib Bali dalam fiksi Indonesia](/articles/id/hiburan/id-misteri-dunia-gaib-bali-fiksi)
+- [Novel supernatural Indonesia terbaik](/articles/id/hiburan/id-novel-supernatural-indonesia-terbaik)
 
 ---
 

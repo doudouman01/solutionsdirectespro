@@ -66,8 +66,8 @@ Ketegangan ini menjadikan Ubud latar yang ideal untuk fiksi supernatural. Permuk
 
 **Artikel terkait:**
 
-- [Cerita horor kos-kosan Indonesia](/articles/id/entertainment/id-cerita-horor-kos-kosan-indonesia)
-- [Novel supernatural Indonesia terbaik](/articles/id/entertainment/id-novel-supernatural-indonesia-terbaik)
+- [Cerita horor kos-kosan Indonesia](/articles/id/hiburan/id-cerita-horor-kos-kosan-indonesia)
+- [Novel supernatural Indonesia terbaik](/articles/id/hiburan/id-novel-supernatural-indonesia-terbaik)
 
 ---
 

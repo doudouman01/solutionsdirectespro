@@ -78,8 +78,8 @@ Un abonnement à ChatGPT Plus ou Claude Pro coûte environ 20 euros par mois. Si
 
 **Articles liés :**
 
-- [L'IA pour les agents immobiliers : guide pratique 2026](/articles/fr/employment/fr-ia-agents-immobiliers-guide-pratique)
-- [50 Prompts ChatGPT pour les Agents Immobiliers](/articles/fr/employment/fr-prompts-chatgpt-agents-immobiliers)
+- [L'IA pour les agents immobiliers : guide pratique 2026](/articles/fr/emploi/fr-ia-agents-immobiliers-guide-pratique)
+- [50 Prompts ChatGPT pour les Agents Immobiliers](/articles/fr/emploi/fr-prompts-chatgpt-agents-immobiliers)
 
 ---
 

@@ -148,9 +148,9 @@ Indonesia adalah negara dengan tradisi lisan yang sangat kuat. Cerita-cerita ini
 - **Mempertahankan budaya** — legenda-legenda ini menghubungkan kita dengan akar budaya
 
 **Baca juga:**
-- [Cerita Horor Kos-kosan Indonesia](/articles/id/entertainment/id-cerita-horor-kos-kosan-indonesia)
-- [Novel Horor Indonesia Terbaik 2026](/articles/id/entertainment/novel-horor-indonesia-terbaik-wajib-baca-2026)
-- [Novel Supernatural Indonesia Terbaik](/articles/id/entertainment/id-novel-supernatural-indonesia-terbaik)
+- [Cerita Horor Kos-kosan Indonesia](/articles/id/hiburan/id-cerita-horor-kos-kosan-indonesia)
+- [Novel Horor Indonesia Terbaik 2026](/articles/id/hiburan/novel-horor-indonesia-terbaik-wajib-baca-2026)
+- [Novel Supernatural Indonesia Terbaik](/articles/id/hiburan/id-novel-supernatural-indonesia-terbaik)
 
 ---
 

@@ -74,8 +74,8 @@ La bonne nouvelle : l'IA est accessible à tous. Pas besoin de budget technologi
 
 **Articles liés :**
 
-- [50 Prompts ChatGPT pour les Agents Immobiliers](/articles/fr/employment/fr-prompts-chatgpt-agents-immobiliers)
-- [Comment l'IA Transforme le Métier d'Agent Immobilier en 2026](/articles/fr/employment/fr-ia-transforme-metier-agent-immobilier)
+- [50 Prompts ChatGPT pour les Agents Immobiliers](/articles/fr/emploi/fr-prompts-chatgpt-agents-immobiliers)
+- [Comment l'IA Transforme le Métier d'Agent Immobilier en 2026](/articles/fr/emploi/fr-ia-transforme-metier-agent-immobilier)
 
 ---
 

@@ -67,7 +67,7 @@ Według danych BookBub czytelniczki dark romance dzielą się na trzy profile: s
 *Teczka z Zakopanego* to thriller psychologiczny, który przenosi czytelnika w polskie góry — gdzie mgła skrywa więcej niż krajobraz. Napięcie psychologiczne, tajemnice i prawda, która może zniszczyć życia. Dla tych, którzy szukają polskiego thrillera z międzynarodową klasą.
 
 **Przeczytaj także:**
-- [Mroczne fantasy z BookToka 2026](/articles/pl/literatura/mroczne-fantasy-ksiazki-booktok-2026)
+- [Mroczne fantasy z BookToka 2026](/articles/pl/rozrywka/mroczne-fantasy-ksiazki-booktok-2026)
 - [Słowiańska mitologia śmierci](/articles/pl/rozrywka/pl-slowianska-mitologia-smierci)
 
 ---

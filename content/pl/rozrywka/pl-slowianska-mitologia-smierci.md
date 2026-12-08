@@ -63,8 +63,8 @@ Tak, ale na innym poziomie. Według psychologa profesora Ireneusza Krzemińskieg
 Według badań w antropologii kognitywnej opublikowanych w *Behavioral and Brain Sciences* zdolność ludzi do tworzenia i konsumowania opowieści o świecie duchów ewoluowała jako mechanizm kohezji społecznej — wspólne mity tworzą tożsamość grupową, przekazują wartości i przygotowują jednostki na doświadczenia, z którymi jeszcze się nie zmierzyły. Słowiańska mitologia śmierci robiła to przez tysiące lat. I robi to nadal.
 
 **Przeczytaj także:**
-- [Mroczne fantasy z BookToka 2026](/articles/pl/literatura/mroczne-fantasy-ksiazki-booktok-2026)
-- [Najlepsze dark romance i fantasy 2026](/articles/pl/literatura/najlepsze-dark-romance-fantasy-2026)
+- [Mroczne fantasy z BookToka 2026](/articles/pl/rozrywka/mroczne-fantasy-ksiazki-booktok-2026)
+- [Najlepsze dark romance i fantasy 2026](/articles/pl/rozrywka/najlepsze-dark-romance-fantasy-2026)
 
 ---
 

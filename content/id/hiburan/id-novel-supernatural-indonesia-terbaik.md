@@ -58,9 +58,9 @@ Permintaan ini menciptakan peluang besar bagi penulis dan pembaca. Semakin banya
 
 **Artikel terkait:**
 
-- [Cerita horor kos-kosan Indonesia](/articles/id/entertainment/id-cerita-horor-kos-kosan-indonesia)
-- [Misteri dan dunia gaib Bali dalam fiksi Indonesia](/articles/id/entertainment/id-misteri-dunia-gaib-bali-fiksi)
-- [Novel paranormal romance terbaik](/articles/id/entertainment/id-novel-paranormal-romance-terbaik)
+- [Cerita horor kos-kosan Indonesia](/articles/id/hiburan/id-cerita-horor-kos-kosan-indonesia)
+- [Misteri dan dunia gaib Bali dalam fiksi Indonesia](/articles/id/hiburan/id-misteri-dunia-gaib-bali-fiksi)
+- [Novel paranormal romance terbaik](/articles/id/hiburan/id-novel-paranormal-romance-terbaik)
 
 ---
 

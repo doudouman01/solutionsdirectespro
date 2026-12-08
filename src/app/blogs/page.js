@@ -5,6 +5,9 @@ import { getArticles } from '../../lib/articles';
 export const metadata = {
   title: 'Blogs — Solutions Directes Pro',
   description: 'Lisez nos derniers articles de blog dans 18 langues. Finances, santé, emploi, développement personnel et plus.',
+  alternates: {
+    canonical: 'https://solutionsdirectespro.com/blogs',
+  },
 };
 
 export default function BlogsPage() {

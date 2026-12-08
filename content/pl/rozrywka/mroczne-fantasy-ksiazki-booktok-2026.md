@@ -65,7 +65,7 @@ Nie, i to jest linia oddzielająca najlepsze tytuły od najgorszych. Według red
 *Teczka z Zakopanego* Adriana Phoenix Vale to polski thriller, w którym góry skrywają więcej niż mgła. Tajemnice, kłamstwa i prawda, która może zniszczyć wszystko. Dla czytelników szukających mrocznej atmosfery, polskiego kolorytu i historii, której nie da się odłożyć.
 
 **Przeczytaj także:**
-- [Najlepsze dark romance i fantasy 2026](/articles/pl/literatura/najlepsze-dark-romance-fantasy-2026)
+- [Najlepsze dark romance i fantasy 2026](/articles/pl/rozrywka/najlepsze-dark-romance-fantasy-2026)
 - [Słowiańska mitologia śmierci](/articles/pl/rozrywka/pl-slowianska-mitologia-smierci)
 
 ---

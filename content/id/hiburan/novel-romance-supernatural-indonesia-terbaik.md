@@ -130,9 +130,9 @@ Genre romance supernatural Indonesia punya potensi besar untuk berkembang karena
 - **Potensi adaptasi film/series** — produser Indonesia sudah mulai melirik genre ini
 
 **Baca juga:**
-- [Novel Paranormal Romance Indonesia Terbaik](/articles/id/entertainment/id-novel-paranormal-romance-terbaik)
-- [Novel Supernatural Indonesia Terbaik](/articles/id/entertainment/id-novel-supernatural-indonesia-terbaik)
-- [Novel Horor Indonesia Wajib Baca 2026](/articles/id/entertainment/novel-horor-indonesia-terbaik-wajib-baca-2026)
+- [Novel Paranormal Romance Indonesia Terbaik](/articles/id/hiburan/id-novel-paranormal-romance-terbaik)
+- [Novel Supernatural Indonesia Terbaik](/articles/id/hiburan/id-novel-supernatural-indonesia-terbaik)
+- [Novel Horor Indonesia Wajib Baca 2026](/articles/id/hiburan/novel-horor-indonesia-terbaik-wajib-baca-2026)
 
 ---
 

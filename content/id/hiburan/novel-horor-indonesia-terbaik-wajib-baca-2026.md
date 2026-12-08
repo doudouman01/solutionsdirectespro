@@ -133,9 +133,9 @@ Langsung ke **KKN di Desa Penari** atau **Kisah Tanah Jawa** — siap-siap nggak
 **Cermin Jiwa** dan **Pintu Harmonika** — psychological horror yang terornya datang dari manusia, bukan hantu.
 
 **Baca juga:**
-- [Novel Supernatural Indonesia Terbaik](/articles/id/entertainment/id-novel-supernatural-indonesia-terbaik)
-- [Cerita Horor Kos-kosan Indonesia](/articles/id/entertainment/id-cerita-horor-kos-kosan-indonesia)
-- [Legenda Urban Indonesia Paling Seram](/articles/id/entertainment/legenda-urban-indonesia-paling-seram-2026)
+- [Novel Supernatural Indonesia Terbaik](/articles/id/hiburan/id-novel-supernatural-indonesia-terbaik)
+- [Cerita Horor Kos-kosan Indonesia](/articles/id/hiburan/id-cerita-horor-kos-kosan-indonesia)
+- [Legenda Urban Indonesia Paling Seram](/articles/id/hiburan/legenda-urban-indonesia-paling-seram-2026)
 
 ---
 

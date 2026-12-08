@@ -227,9 +227,9 @@ Toutes les techniques de cet article reposent sur un même principe : la différ
 Le manipulateur au travail compte sur votre réaction. Sans elle, il est désarmé. Avec les techniques de ce guide, vous avez les outils. Avec la documentation et la connaissance de vos droits, vous avez la protection. Il ne reste qu'une chose : commencer à les appliquer — dès demain matin.
 
 **À lire aussi :**
-- [Comment Ne Pas Réagir aux Provocations : Le Guide Complet](/articles/fr/health/comment-ne-pas-reagir-aux-provocations-guide)
-- [Les 7 Lois de Machiavel : Le Pouvoir Silencieux Expliqué](/articles/fr/entertainment/7-lois-machiavel-pouvoir-silencieux-explique)
-- [Langage Corporel : Comment Lire les Gens Comme un Livre Ouvert](/articles/fr/relationships/langage-corporel-lire-les-gens-guide)
+- [Comment Ne Pas Réagir aux Provocations : Le Guide Complet](/articles/fr/sante/comment-ne-pas-reagir-aux-provocations-guide)
+- [Les 7 Lois de Machiavel : Le Pouvoir Silencieux Expliqué](/articles/fr/divertissement/7-lois-machiavel-pouvoir-silencieux-explique)
+- [Langage Corporel : Comment Lire les Gens Comme un Livre Ouvert](/articles/fr/relations/langage-corporel-lire-les-gens-guide)
 
 ---
 

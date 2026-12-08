@@ -62,8 +62,8 @@ Ini adalah kekuatan horor yang berakar dalam budaya lokal — ia berbicara dalam
 
 **Bài viết liên quan:**
 
-- [Misteri dan dunia gaib Bali dalam fiksi Indonesia](/articles/id/entertainment/id-misteri-dunia-gaib-bali-fiksi)
-- [Novel supernatural Indonesia terbaik](/articles/id/entertainment/id-novel-supernatural-indonesia-terbaik)
+- [Misteri dan dunia gaib Bali dalam fiksi Indonesia](/articles/id/hiburan/id-misteri-dunia-gaib-bali-fiksi)
+- [Novel supernatural Indonesia terbaik](/articles/id/hiburan/id-novel-supernatural-indonesia-terbaik)
 
 ---
 

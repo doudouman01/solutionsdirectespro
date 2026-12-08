@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import { languages } from '../../../../../lib/config';
 import { getArticle, getAllArticlePaths } from '../../../../../lib/articles';
 import { getProduct } from '../../../../../lib/boutique';
@@ -20,7 +21,7 @@ const localeMap = {
 
 export function generateMetadata({ params }) {
   const article = getArticle(params.lang, params.category, params.slug);
-  if (!article) return { title: 'Article — Solutions Directes Pro' };
+  if (!article) return { title: 'Article — Solutions Directes Pro', robots: { index: false } };
 
   /* ── Optimized title: article title only (no site name wasting characters) ── */
   const pageTitle = article.title;
@@ -59,12 +60,7 @@ export default function ArticlePage({ params }) {
   const article = getArticle(lang, category, slug);
 
   if (!article || !langConfig) {
-    return (
-      <div className="article-page">
-        <h1>Article non trouvé</h1>
-        <p><Link href="/">← Retour à l'accueil</Link></p>
-      </div>
-    );
+    notFound();
   }
 
   const articleUrl = `https://solutionsdirectespro.com/articles/${lang}/${category}/${slug}`;

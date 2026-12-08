@@ -232,9 +232,9 @@ Viktor Frankl, psychiatre autrichien et survivant des camps de concentration, l'
 Cet espace — entre la provocation et votre réponse — est l'endroit le plus puissant que vous puissiez habiter. Apprenez à y rester.
 
 **À lire aussi :**
-- [Les 7 Lois de Machiavel : Le Pouvoir Silencieux Expliqué](/articles/fr/entertainment/7-lois-machiavel-pouvoir-silencieux-explique)
-- [Comment Neutraliser un Manipulateur au Travail : Techniques Stratégiques](/articles/fr/employment/neutraliser-manipulateur-travail-techniques)
-- [Langage Corporel : Comment Lire les Gens Comme un Livre Ouvert](/articles/fr/relationships/langage-corporel-lire-les-gens-guide)
+- [Les 7 Lois de Machiavel : Le Pouvoir Silencieux Expliqué](/articles/fr/divertissement/7-lois-machiavel-pouvoir-silencieux-explique)
+- [Comment Neutraliser un Manipulateur au Travail : Techniques Stratégiques](/articles/fr/emploi/neutraliser-manipulateur-travail-techniques)
+- [Langage Corporel : Comment Lire les Gens Comme un Livre Ouvert](/articles/fr/relations/langage-corporel-lire-les-gens-guide)
 
 ---
 
