@@ -9,6 +9,7 @@ markets:
   - id: JP
     format: Kindle
     kindle_link: "https://www.amazon.co.jp/dp/B0HGR37Q6V"
+google_play_link: "https://play.google.com/store/books/details?id=J4IrEgAAQBAJ"
     price: "699 JPY"
   - id: JP
     format: Paperback

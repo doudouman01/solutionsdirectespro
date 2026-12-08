@@ -9,6 +9,7 @@ markets:
   - id: IN
     format: Kindle
     kindle_link: "https://www.amazon.in/dp/B0H36KFLVX"
+google_play_link: "https://play.google.com/store/books/details?id=gocrEgAAQBAJ"
     price: "249 INR"
 excerpt: "छोटा खेलना बंद करें। अपनी शक्ति को पहचानें। निडर उठो — वह महिला बनें जो आप हमेशा से बनना चाहती थीं।"
 benefits:
