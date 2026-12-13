@@ -24,7 +24,7 @@ Written as private journal entries by a Roman emperor, Meditations is the founda
 
 📄 256 pages · 🌐 English · ⭐ Philosophy / Stoicism
 
-[View on Amazon →](https://www.amazon.com/Meditations-New-Translation-Marcus-Aurelius/dp/0812968255)
+[View on Amazon →](https://www.amazon.com/Meditations-New-Translation-Marcus-Aurelius/dp/0812968255?tag=mypagematch20-20)
 
 ---
 
@@ -52,7 +52,7 @@ Holiday translates Stoic philosophy into a framework for turning obstacles into 
 
 📄 224 pages · 🌐 English · ⭐ Philosophy / Applied Stoicism
 
-[View on Amazon →](https://www.amazon.com/Obstacle-Way-Timeless-Turning-Triumph/dp/1591846358)
+[View on Amazon →](https://www.amazon.com/Obstacle-Way-Timeless-Turning-Triumph/dp/1591846358?tag=mypagematch20-20)
 
 ---
 
@@ -80,7 +80,7 @@ Irvine maps out the Stoic toolkit — negative visualization, voluntary discomfo
 
 📄 326 pages · 🌐 English · ⭐ Philosophy / Practical Stoicism
 
-[View on Amazon →](https://www.amazon.com/Guide-Good-Life-Ancient-Stoic/dp/0195374614)
+[View on Amazon →](https://www.amazon.com/Guide-Good-Life-Ancient-Stoic/dp/0195374614?tag=mypagematch20-20)
 
 ---
 
@@ -108,7 +108,7 @@ Seneca's letters to Lucilius cover everything from grief to anger to wealth to d
 
 📄 256 pages · 🌐 English · ⭐ Philosophy / Stoicism
 
-[View on Amazon →](https://www.amazon.com/Letters-Stoic-Penguin-Classics-Seneca/dp/0140442103)
+[View on Amazon →](https://www.amazon.com/Letters-Stoic-Penguin-Classics-Seneca/dp/0140442103?tag=mypagematch20-20)
 
 ---
 
@@ -122,7 +122,7 @@ Seneca's letters to Lucilius cover everything from grief to anger to wealth to d
 
 📄 400 pages · 🌐 English · ⭐ Philosophy / Daily Practice
 
-[View on Amazon →](https://www.amazon.com/Daily-Stoic-Meditations-Wisdom-Perseverance/dp/0735211736)
+[View on Amazon →](https://www.amazon.com/Daily-Stoic-Meditations-Wisdom-Perseverance/dp/0735211736?tag=mypagematch20-20)
 
 ---
 
@@ -136,7 +136,7 @@ Epictetus was a formerly enslaved man who became one of the most influential Sto
 
 📄 304 pages · 🌐 English · ⭐ Philosophy / Stoicism
 
-[View on Amazon →](https://www.amazon.com/Discourses-Selected-Writings-Penguin-Classics/dp/0140449469)
+[View on Amazon →](https://www.amazon.com/Discourses-Selected-Writings-Penguin-Classics/dp/0140449469?tag=mypagematch20-20)
 
 ---
 

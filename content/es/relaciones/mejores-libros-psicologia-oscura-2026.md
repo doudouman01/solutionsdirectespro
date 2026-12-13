@@ -24,7 +24,7 @@ Cialdini paso decadas estudiando a profesionales de la persuasion — vendedores
 
 📄 336 paginas · 🌐 Espanol disponible · ⭐ Psicologia / Persuasion
 
-[Ver en Amazon →](https://www.amazon.es/Influencia-Psicolog%C3%ADa-persuasi%C3%B3n-Robert-Cialdini/dp/0062937650)
+[Ver en Amazon →](https://www.amazon.es/Influencia-Psicolog%C3%ADa-persuasi%C3%B3n-Robert-Cialdini/dp/0062937650?tag=mypagematches-21)
 
 ---
 
@@ -52,7 +52,7 @@ Greene mapea 48 leyes extraidas de figuras historicas — Maquiavelo, Sun Tzu, L
 
 📄 452 paginas · 🌐 Espanol disponible · ⭐ Psicologia / Dinamicas de poder
 
-[Ver en Amazon →](https://www.amazon.es/48-leyes-del-poder-Spanish/dp/6075276866)
+[Ver en Amazon →](https://www.amazon.es/48-leyes-del-poder-Spanish/dp/6075276866?tag=mypagematches-21)
 
 ---
 
@@ -66,7 +66,7 @@ Navarro, ex agente del FBI especializado en comportamiento no verbal, ensena a l
 
 📄 272 paginas · 🌐 Espanol disponible · ⭐ Psicologia / Comunicacion no verbal
 
-[Ver en Amazon →](https://www.amazon.es/cuerpo-habla-Joe-Navarro/dp/8478088911)
+[Ver en Amazon →](https://www.amazon.es/cuerpo-habla-Joe-Navarro/dp/8478088911?tag=mypagematches-21)
 
 ---
 
@@ -80,7 +80,7 @@ Best-seller en America Latina, Stamateas categoriza los perfiles toxicos mas com
 
 📄 224 paginas · 🌐 Espanol · ⭐ Psicologia / Relaciones toxicas
 
-[Ver en Amazon →](https://www.amazon.es/Gente-t%C3%B3xica-Bernardo-Stamateas/dp/8466653562)
+[Ver en Amazon →](https://www.amazon.es/Gente-t%C3%B3xica-Bernardo-Stamateas/dp/8466653562?tag=mypagematches-21)
 
 ---
 
@@ -94,7 +94,7 @@ Hare creo el PCL-R (Psychopathy Checklist), la evaluacion de referencia utilizad
 
 📄 236 paginas · 🌐 Espanol disponible · ⭐ Psicologia / Psicopatia
 
-[Ver en Amazon →](https://www.amazon.es/Sin-conciencia-inquietante-mundo-psic%C3%B3patas/dp/8449325013)
+[Ver en Amazon →](https://www.amazon.es/Sin-conciencia-inquietante-mundo-psic%C3%B3patas/dp/8449325013?tag=mypagematches-21)
 
 ---
 
@@ -108,7 +108,7 @@ Simon se centra en los manipuladores que usan tacticas pasivo-agresivas y encubi
 
 📄 176 paginas · 🌐 Espanol disponible · ⭐ Psicologia / Agresion encubierta
 
-[Ver en Amazon →](https://www.amazon.es/Lobos-piel-cordero-George-Simon/dp/8441536015)
+[Ver en Amazon →](https://www.amazon.es/Lobos-piel-cordero-George-Simon/dp/8441536015?tag=mypagematches-21)
 
 ---
 
@@ -122,7 +122,7 @@ Cubre PNL (programacion neurolinguistica), control mental, persuasion coercitiva
 
 📄 200 paginas · 🌐 Espanol · ⭐ Psicologia / Manipulacion
 
-[Ver en Amazon →](https://www.amazon.es/Manipulaci%C3%B3n-Psicolog%C3%ADa-oscura-Aprenda-persuasi%C3%B3n/dp/1950922588)
+[Ver en Amazon →](https://www.amazon.es/Manipulaci%C3%B3n-Psicolog%C3%ADa-oscura-Aprenda-persuasi%C3%B3n/dp/1950922588?tag=mypagematches-21)
 
 ---
 
@@ -136,7 +136,7 @@ Suite espiritual de las 48 Leyes del Poder. Explora 18 leyes de la naturaleza hu
 
 📄 624 paginas · 🌐 Espanol disponible · ⭐ Psicologia / Naturaleza humana
 
-[Ver en Amazon →](https://www.amazon.es/leyes-naturaleza-humana-Robert-Greene/dp/6075276394)
+[Ver en Amazon →](https://www.amazon.es/leyes-naturaleza-humana-Robert-Greene/dp/6075276394?tag=mypagematches-21)
 
 ---
 
@@ -150,7 +150,7 @@ Greene analiza arquetipos de seduccion a lo largo de la historia — desde Cleop
 
 📄 466 paginas · 🌐 Espanol disponible · ⭐ Psicologia / Influencia emocional
 
-[Ver en Amazon →](https://www.amazon.es/arte-seducci%C3%B3n-Robert-Greene/dp/6075276297)
+[Ver en Amazon →](https://www.amazon.es/arte-seducci%C3%B3n-Robert-Greene/dp/6075276297?tag=mypagematches-21)
 
 ---
 

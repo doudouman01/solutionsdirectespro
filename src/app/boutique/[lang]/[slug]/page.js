@@ -48,9 +48,7 @@ const affiliateTags = {
   'amazon.sg': 'mypagematchsg-22',
   'amazon.com.be': 'mypagematchbe-21',
   'amazon.co.jp': 'mypagematchjp-22',
-  'amazon.com.br': 'mypagematch20-20',
-  'amazon.in': 'mypagematch20-20',
-  'amazon.com.mx': 'mypagematch20-20',
+  // amazon.com.br / amazon.in / amazon.com.mx: no Associates account -> no tag (a US tag is invalid there)
 };
 
 function addAffiliateTag(url) {

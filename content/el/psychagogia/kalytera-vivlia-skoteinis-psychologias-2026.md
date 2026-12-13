@@ -22,7 +22,7 @@ date: "2026-11-21"
 
 📄 336 σελιδες · 🌐 Αγγλικα · ⭐ Ψυχολογια / Πειθω
 
-[Δειτε στο Amazon →](https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650)
+[Δειτε στο Amazon →](https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650?tag=mypagematch20-20)
 
 ---
 
@@ -50,7 +50,7 @@ date: "2026-11-21"
 
 📄 452 σελιδες · 🌐 Αγγλικα · ⭐ Ψυχολογια / Δυναμικη εξουσιας
 
-[Δειτε στο Amazon →](https://www.amazon.com/48-Laws-Power-Robert-Greene/dp/0140280197)
+[Δειτε στο Amazon →](https://www.amazon.com/48-Laws-Power-Robert-Greene/dp/0140280197?tag=mypagematch20-20)
 
 ---
 
@@ -106,7 +106,7 @@ date: "2026-11-21"
 
 📄 236 σελιδες · 🌐 Αγγλικα · ⭐ Ψυχολογια / Ψυχοπαθεια
 
-[Δειτε στο Amazon →](https://www.amazon.com/Without-Conscience-Disturbing-World-Psychopaths/dp/1572304510)
+[Δειτε στο Amazon →](https://www.amazon.com/Without-Conscience-Disturbing-World-Psychopaths/dp/1572304510?tag=mypagematch20-20)
 
 ---
 
