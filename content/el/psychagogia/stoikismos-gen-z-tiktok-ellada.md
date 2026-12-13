@@ -85,7 +85,7 @@ Doom scrolling, σύγκριση, FOMO. Ο στωικισμός προσφέρε
 
 ### Σχετικά άρθρα
 
-- [Αρχαία ελληνική φιλοσοφία: Στωικοί και βιβλία](/el/psychagogia/archaia-elliniki-filosofia-stoikoi-vivlia)
-- [Στωικισμός: Πρακτικός οδηγός καθημερινής ζωής](/el/ygeia/stoikismos-praktikos-odigos-kathimerini-zoi)
-- [Η Διχοτομία Ελέγχου: Στωική τεχνική κατά του άγχους](/el/ygeia/dichotomia-elegchou-stoiki-techniki-agchos)
-- [Στωικισμός στην εργασία: ηρεμία και επιτυχία](/el/ergasia/stoikismos-stin-ergasia-iremeia-epitychia)
+- [Αρχαία ελληνική φιλοσοφία: Στωικοί και βιβλία](/articles/el/psychagogia/archaia-elliniki-filosofia-stoikoi-vivlia)
+- [Στωικισμός: Πρακτικός οδηγός καθημερινής ζωής](/articles/el/ygeia/stoikismos-praktikos-odigos-kathimerini-zoi)
+- [Η Διχοτομία Ελέγχου: Στωική τεχνική κατά του άγχους](/articles/el/ygeia/dichotomia-elegchou-stoiki-techniki-agchos)
+- [Στωικισμός στην εργασία: ηρεμία και επιτυχία](/articles/el/ergasia/stoikismos-stin-ergasia-iremeia-epitychia)

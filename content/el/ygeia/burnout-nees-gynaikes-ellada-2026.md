@@ -90,7 +90,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Burnout στην Ελλάδα: Σημάδια, αιτίες και οδηγός ανάκαμψης](/el/ygeia/burnout-ellada-simadia-anakampsi-odigos)
-- [Burnout γυναικών: Το διπλό βάρος καριέρας και σπιτιού](/el/ygeia/burnout-gynaikon-diplo-varos-kariera-spiti)
-- [Ψηφιακό burnout: Πώς οι οθόνες μας εξαντλούν](/el/ygeia/psifiako-burnout-othones-social-media-apotoxinosi)
-- [Συναισθηματική νοημοσύνη: Ο πλήρης οδηγός EQ](/el/ygeia/synaisthimatiki-noimosyni-odigos-eq-ellada)
+- [Burnout στην Ελλάδα: Σημάδια, αιτίες και οδηγός ανάκαμψης](/articles/el/ygeia/burnout-ellada-simadia-anakampsi-odigos)
+- [Burnout γυναικών: Το διπλό βάρος καριέρας και σπιτιού](/articles/el/ygeia/burnout-gynaikon-diplo-varos-kariera-spiti)
+- [Ψηφιακό burnout: Πώς οι οθόνες μας εξαντλούν](/articles/el/ygeia/psifiako-burnout-othones-social-media-apotoxinosi)
+- [Συναισθηματική νοημοσύνη: Ο πλήρης οδηγός EQ](/articles/el/ygeia/synaisthimatiki-noimosyni-odigos-eq-ellada)

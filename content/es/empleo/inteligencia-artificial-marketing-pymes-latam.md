@@ -109,7 +109,7 @@ No es teoría. Son herramientas que puedes usar hoy, con resultados mañana.
 
 ### Artículos relacionados
 
-- [Prompts de IA para marketing digital en español](/es/empleo/prompts-ia-marketing-digital-espanol-guia)
-- [Fantasía épica en español: autores 2026](/es/entretenimiento/fantasia-epica-escritores-hispanohablantes-2026)
-- [La narco-novela como fenómeno literario](/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
-- [Dark romance de cartel: los mejores libros](/es/entretenimiento/dark-romance-cartel-latam-mejores-libros)
+- [Prompts de IA para marketing digital en español](/articles/es/empleo/prompts-ia-marketing-digital-espanol-guia)
+- [Fantasía épica en español: autores 2026](/articles/es/entretenimiento/fantasia-epica-escritores-hispanohablantes-2026)
+- [La narco-novela como fenómeno literario](/articles/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
+- [Dark romance de cartel: los mejores libros](/articles/es/entretenimiento/dark-romance-cartel-latam-mejores-libros)

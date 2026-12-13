@@ -84,7 +84,7 @@ Se você (ou alguém que ama) decidiu interromper o ciclo, existe um guia comple
 
 ### Artigos relacionados
 
-- [Vício em apostas online: sinais e como parar](/pt/saude/vicio-apostas-online-sinais-como-parar)
-- [Como parar de apostar: guia prático de recuperação](/pt/saude/como-parar-apostar-guia-pratico-recuperacao)
-- [Vício em apostas e o cérebro: neurociência](/pt/saude/vicio-apostas-online-cerebro-neurociencia)
-- [Reconstruir finanças depois do vício em apostas](/pt/saude/reconstruir-financas-depois-vicio-apostas)
+- [Vício em apostas online: sinais e como parar](/articles/pt/saude/vicio-apostas-online-sinais-como-parar)
+- [Como parar de apostar: guia prático de recuperação](/articles/pt/saude/como-parar-apostar-guia-pratico-recuperacao)
+- [Vício em apostas e o cérebro: neurociência](/articles/pt/saude/vicio-apostas-online-cerebro-neurociencia)
+- [Reconstruir finanças depois do vício em apostas](/articles/pt/saude/reconstruir-financas-depois-vicio-apostas)

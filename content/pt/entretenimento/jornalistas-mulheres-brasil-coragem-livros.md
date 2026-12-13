@@ -75,7 +75,7 @@ Se você procura um thriller com uma protagonista jornalista forte, ambientado n
 
 ### Artigos relacionados
 
-- [O poder oculto do agronégocio brasileiro na ficção](/pt/entretenimento/poder-oculto-agronegocio-brasileiro-ficcao)
-- [Mulheres, poder e invisibilidade no Brasil](/pt/relacionamentos/mulheres-poder-invisiveis-brasil-literatura)
-- [Melhores thrillers psicológicos 2026](/pt/entretenimento/melhores-thrillers-psicologicos-livros-2026)
-- [Ficção brasileira contemporânea](/pt/entretenimento/ficcao-brasileira-contemporanea)
+- [O poder oculto do agronégocio brasileiro na ficção](/articles/pt/entretenimento/poder-oculto-agronegocio-brasileiro-ficcao)
+- [Mulheres, poder e invisibilidade no Brasil](/articles/pt/relacionamentos/mulheres-poder-invisiveis-brasil-literatura)
+- [Melhores thrillers psicológicos 2026](/articles/pt/entretenimento/melhores-thrillers-psicologicos-livros-2026)
+- [Ficção brasileira contemporânea](/articles/pt/entretenimento/ficcao-brasileira-contemporanea)

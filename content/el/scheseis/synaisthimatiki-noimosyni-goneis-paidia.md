@@ -82,7 +82,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Συναισθηματική νοημοσύνη: Ο πλήρης οδηγός EQ](/el/ygeia/synaisthimatiki-noimosyni-odigos-eq-ellada)
-- [EQ στην εργασία: ηγεσία, επικοινωνία, καριέρα](/el/ergasia/eq-stin-ergasia-igesia-epikoinonia-kariera)
-- [Ενσυναίσθηση: Πώς να καταλαβαίνεις τους άλλους](/el/scheseis/ensynaisthisi-pos-na-katalavaineis-tous-allous)
-- [Διαχείριση θυμού: Τεχνικές ελέγχου συναισθημάτων](/el/scheseis/diacheirisi-thymou-technikes-elegchos-synaisthimaton)
+- [Συναισθηματική νοημοσύνη: Ο πλήρης οδηγός EQ](/articles/el/ygeia/synaisthimatiki-noimosyni-odigos-eq-ellada)
+- [EQ στην εργασία: ηγεσία, επικοινωνία, καριέρα](/articles/el/ergasia/eq-stin-ergasia-igesia-epikoinonia-kariera)
+- [Ενσυναίσθηση: Πώς να καταλαβαίνεις τους άλλους](/articles/el/scheseis/ensynaisthisi-pos-na-katalavaineis-tous-allous)
+- [Διαχείριση θυμού: Τεχνικές ελέγχου συναισθημάτων](/articles/el/scheseis/diacheirisi-thymou-technikes-elegchos-synaisthimaton)

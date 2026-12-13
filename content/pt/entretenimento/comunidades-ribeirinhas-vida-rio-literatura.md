@@ -70,7 +70,7 @@ Se você quer descobrir esse Brasil — se quer uma história que começa na bei
 
 ### Artigos relacionados
 
-- [O Boto encantado: lenda amazônica e romance moderno](/pt/entretenimento/boto-encantado-lenda-amazonica-romance-moderno)
-- [Folclore brasileiro: lendas, romance e livros](/pt/entretenimento/folclore-brasileiro-lendas-romance-livros)
-- [Amazônia na ficção brasileira: livros e floresta](/pt/entretenimento/amazonia-ficcao-brasileira-livros-floresta)
-- [Realismo mágico brasileiro: livros contemporâneos](/pt/entretenimento/realismo-magico-brasileiro-livros-contemporaneos)
+- [O Boto encantado: lenda amazônica e romance moderno](/articles/pt/entretenimento/boto-encantado-lenda-amazonica-romance-moderno)
+- [Folclore brasileiro: lendas, romance e livros](/articles/pt/entretenimento/folclore-brasileiro-lendas-romance-livros)
+- [Amazônia na ficção brasileira: livros e floresta](/articles/pt/entretenimento/amazonia-ficcao-brasileira-livros-floresta)
+- [Realismo mágico brasileiro: livros contemporâneos](/articles/pt/entretenimento/realismo-magico-brasileiro-livros-contemporaneos)

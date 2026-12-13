@@ -86,7 +86,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Μινιμαλισμός σε μικρό σπίτι: οδηγός για Αθήνα και Θεσσαλονίκη](/el/stegasi/minimalismos-mikro-spiti-athina-thessaloniki)
-- [Μινιμαλισμός σπίτι: αποδέσμευση και οργάνωση](/el/stegasi/minimalismos-spiti-apodesmefsi-organosi)
-- [Εξοικονόμηση χρημάτων: πρακτικός οδηγός Ελλάδα](/el/oikonomika/exoikonomisi-xrimaton-ellada-praktikos-odigos)
-- [Αντικαταναλωτισμός: οικονομική ελευθερία στην Ελλάδα](/el/oikonomika/antikatanalotismos-oikonomiki-eleftheria-ellada)
+- [Μινιμαλισμός σε μικρό σπίτι: οδηγός για Αθήνα και Θεσσαλονίκη](/articles/el/stegasi/minimalismos-mikro-spiti-athina-thessaloniki)
+- [Μινιμαλισμός σπίτι: αποδέσμευση και οργάνωση](/articles/el/stegasi/minimalismos-spiti-apodesmefsi-organosi)
+- [Εξοικονόμηση χρημάτων: πρακτικός οδηγός Ελλάδα](/articles/el/oikonomika/exoikonomisi-xrimaton-ellada-praktikos-odigos)
+- [Αντικαταναλωτισμός: οικονομική ελευθερία στην Ελλάδα](/articles/el/oikonomika/antikatanalotismos-oikonomiki-eleftheria-ellada)

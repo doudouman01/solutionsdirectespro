@@ -71,7 +71,7 @@ Se esse universo desperta sua curiosidade — se quer mergulhar numa história q
 
 ### Artigos relacionados
 
-- [Agronégocio, corrupção e poder oculto no Brasil](/pt/direito/agronegocio-corrupcao-poder-oculto-brasil)
-- [Jornalismo investigativo: livros de ficção brasileira](/pt/entretenimento/jornalismo-investigativo-livros-brasil-ficcao)
-- [Melhores thrillers brasileiros 2026](/pt/entretenimento/melhores-thrillers-brasileiros-2026)
-- [Thriller investigativo: jornalismo e suspense](/pt/entretenimento/thriller-investigativo-jornalismo-suspense-livros)
+- [Agronégocio, corrupção e poder oculto no Brasil](/articles/pt/direito/agronegocio-corrupcao-poder-oculto-brasil)
+- [Jornalismo investigativo: livros de ficção brasileira](/articles/pt/entretenimento/jornalismo-investigativo-livros-brasil-ficcao)
+- [Melhores thrillers brasileiros 2026](/articles/pt/entretenimento/melhores-thrillers-brasileiros-2026)
+- [Thriller investigativo: jornalismo e suspense](/articles/pt/entretenimento/thriller-investigativo-jornalismo-suspense-livros)

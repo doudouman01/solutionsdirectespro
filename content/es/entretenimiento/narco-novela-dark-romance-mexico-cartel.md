@@ -80,7 +80,7 @@ Ella le salvó la vida. Él le quitó la libertad. Y la línea entre protección
 
 ### Artículos relacionados
 
-- [Fantasía romántica y mitología latinoamericana](/es/entretenimiento/fantasia-romantica-mitologia-latinoamericana)
-- [Dark romance de cartel: los mejores libros en español](/es/entretenimiento/dark-romance-cartel-latam-mejores-libros)
-- [Protagonistas ladronas en la fantasía](/es/entretenimiento/protagonistas-ladronas-fantasia-libros)
-- [Novelas de narcos y carteles: ficción mexicana](/es/entretenimiento/novelas-narcos-carteles-ficcion-mexicana)
+- [Fantasía romántica y mitología latinoamericana](/articles/es/entretenimiento/fantasia-romantica-mitologia-latinoamericana)
+- [Dark romance de cartel: los mejores libros en español](/articles/es/entretenimiento/dark-romance-cartel-latam-mejores-libros)
+- [Protagonistas ladronas en la fantasía](/articles/es/entretenimiento/protagonistas-ladronas-fantasia-libros)
+- [Novelas de narcos y carteles: ficción mexicana](/articles/es/entretenimiento/novelas-narcos-carteles-ficcion-mexicana)

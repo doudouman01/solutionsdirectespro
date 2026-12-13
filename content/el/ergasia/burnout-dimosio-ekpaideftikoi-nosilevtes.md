@@ -88,7 +88,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Burnout στην Ελλάδα: Σημάδια, αιτίες και οδηγός ανάκαμψης](/el/ygeia/burnout-ellada-simadia-anakampsi-odigos)
-- [Burnout στις νέες γυναίκες στην Ελλάδα: η κρυφή επιδημία](/el/ygeia/burnout-nees-gynaikes-ellada-2026)
-- [Στωικισμός στην εργασία: ηρεμία και επιτυχία](/el/ergasia/stoikismos-stin-ergasia-iremeia-epitychia)
-- [Επαγγελματική εξάντληση: πώς να την αντιμετωπίσεις](/el/ergasia/epaggelmatiki-exantlisi-pos-na-to-antimetopiseis)
+- [Burnout στην Ελλάδα: Σημάδια, αιτίες και οδηγός ανάκαμψης](/articles/el/ygeia/burnout-ellada-simadia-anakampsi-odigos)
+- [Burnout στις νέες γυναίκες στην Ελλάδα: η κρυφή επιδημία](/articles/el/ygeia/burnout-nees-gynaikes-ellada-2026)
+- [Στωικισμός στην εργασία: ηρεμία και επιτυχία](/articles/el/ergasia/stoikismos-stin-ergasia-iremeia-epitychia)
+- [Επαγγελματική εξάντληση: πώς να την αντιμετωπίσεις](/articles/el/ergasia/epaggelmatiki-exantlisi-pos-na-to-antimetopiseis)

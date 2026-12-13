@@ -71,7 +71,7 @@ Una hija del sol. Un trono que nadie espera que reclame. Y una profecía que pod
 
 ### Artículos relacionados
 
-- [Fantasía romántica y mitología latinoamericana](/es/entretenimiento/fantasia-romantica-mitologia-latinoamericana)
-- [Protagonistas ladronas en la fantasía](/es/entretenimiento/protagonistas-ladronas-fantasia-libros)
-- [Mejores novelas de fantasía latinoamericana 2026](/es/entretenimiento/mejores-novelas-fantasia-latinoamericana-2026)
-- [La narco-novela como fenómeno literario](/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
+- [Fantasía romántica y mitología latinoamericana](/articles/es/entretenimiento/fantasia-romantica-mitologia-latinoamericana)
+- [Protagonistas ladronas en la fantasía](/articles/es/entretenimiento/protagonistas-ladronas-fantasia-libros)
+- [Mejores novelas de fantasía latinoamericana 2026](/articles/es/entretenimiento/mejores-novelas-fantasia-latinoamericana-2026)
+- [La narco-novela como fenómeno literario](/articles/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)

@@ -98,7 +98,7 @@ Thrift stores, online marketplaces (Vinted), ανταλλαγές ρούχων. 
 
 ### Σχετικά άρθρα
 
-- [Εξοικονόμηση χρημάτων: πρακτικός οδηγός Ελλάδα](/el/oikonomika/exoikonomisi-xrimaton-ellada-praktikos-odigos)
-- [Λογαριασμοί ΔΕΗ-ΕΥΔΑΠ: πώς να μειώσεις](/el/oikonomika/logariasmi-dei-eydap-pos-na-meioseis)
-- [Μικροεπενδύσεις και αποταμίευση για αρχάριους](/el/oikonomika/mikroependyseis-apotamiefsi-arxarioui-ellada)
-- [Αντικαταναλωτισμός: οικονομική ελευθερία στην Ελλάδα](/el/oikonomika/antikatanalotismos-oikonomiki-eleftheria-ellada)
+- [Εξοικονόμηση χρημάτων: πρακτικός οδηγός Ελλάδα](/articles/el/oikonomika/exoikonomisi-xrimaton-ellada-praktikos-odigos)
+- [Λογαριασμοί ΔΕΗ-ΕΥΔΑΠ: πώς να μειώσεις](/articles/el/oikonomika/logariasmi-dei-eydap-pos-na-meioseis)
+- [Μικροεπενδύσεις και αποταμίευση για αρχάριους](/articles/el/oikonomika/mikroependyseis-apotamiefsi-arxarioui-ellada)
+- [Αντικαταναλωτισμός: οικονομική ελευθερία στην Ελλάδα](/articles/el/oikonomika/antikatanalotismos-oikonomiki-eleftheria-ellada)

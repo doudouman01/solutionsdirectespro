@@ -100,7 +100,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Στωικισμός και Gen Z: γιατί η νέα γενιά στρέφεται στην αρχαία φιλοσοφία](/el/psychagogia/stoikismos-gen-z-tiktok-ellada)
-- [Στωικισμός: Πρακτικός οδηγός καθημερινής ζωής](/el/ygeia/stoikismos-praktikos-odigos-kathimerini-zoi)
-- [Η Διχοτομία Ελέγχου: Στωική τεχνική κατά του άγχους](/el/ygeia/dichotomia-elegchou-stoiki-techniki-agchos)
-- [Αρχαία ελληνική φιλοσοφία: Στωικοί και βιβλία](/el/psychagogia/archaia-elliniki-filosofia-stoikoi-vivlia)
+- [Στωικισμός και Gen Z: γιατί η νέα γενιά στρέφεται στην αρχαία φιλοσοφία](/articles/el/psychagogia/stoikismos-gen-z-tiktok-ellada)
+- [Στωικισμός: Πρακτικός οδηγός καθημερινής ζωής](/articles/el/ygeia/stoikismos-praktikos-odigos-kathimerini-zoi)
+- [Η Διχοτομία Ελέγχου: Στωική τεχνική κατά του άγχους](/articles/el/ygeia/dichotomia-elegchou-stoiki-techniki-agchos)
+- [Αρχαία ελληνική φιλοσοφία: Στωικοί και βιβλία](/articles/el/psychagogia/archaia-elliniki-filosofia-stoikoi-vivlia)

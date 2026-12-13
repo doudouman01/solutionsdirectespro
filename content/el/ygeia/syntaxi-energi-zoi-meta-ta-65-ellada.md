@@ -96,7 +96,7 @@ Video call με τα εγγόνια, φωτογραφίες στο WhatsApp, έ�
 
 ### Σχετικά άρθρα
 
-- [Άσκηση μετά τα 60: οδηγός ενεργής γήρανσης](/el/ygeia/askisi-meta-ta-60-odigos-energi-giransi)
-- [Μεσογειακή διατροφή: μακροζωία και υγεία 60+](/el/ygeia/mesogeiaki-diatrofi-makrovioti-ygeia-60-plus)
-- [Ψυχική υγεία ηλικιωμένων: μνημονική οξύτητα](/el/ygeia/psychiki-ygeia-ilikiomenoi-mnimioniki-oxytita)
-- [Κοινωνική ζωή μετά τη σύνταξη: μοναξιά και δραστηριότητες](/el/scheseis/koinoniki-zoi-meta-syntaxi-monaxia-drastiriotites)
+- [Άσκηση μετά τα 60: οδηγός ενεργής γήρανσης](/articles/el/ygeia/askisi-meta-ta-60-odigos-energi-giransi)
+- [Μεσογειακή διατροφή: μακροζωία και υγεία 60+](/articles/el/ygeia/mesogeiaki-diatrofi-makrovioti-ygeia-60-plus)
+- [Ψυχική υγεία ηλικιωμένων: μνημονική οξύτητα](/articles/el/ygeia/psychiki-ygeia-ilikiomenoi-mnimioniki-oxytita)
+- [Κοινωνική ζωή μετά τη σύνταξη: μοναξιά και δραστηριότητες](/articles/el/scheseis/koinoniki-zoi-meta-syntaxi-monaxia-drastiriotites)

@@ -74,7 +74,7 @@ Si buscas una fantasía épica con identidad latinoamericana — donde los diose
 
 ### Artículos relacionados
 
-- [Romantasía con mitología prehispánica](/es/entretenimiento/romantasia-mitologia-prehispanica-latinoamerica)
-- [Fantasía romántica y mitología latinoamericana](/es/entretenimiento/fantasia-romantica-mitologia-latinoamericana)
-- [Protagonistas ladronas en la fantasía](/es/entretenimiento/protagonistas-ladronas-fantasia-libros)
-- [Dark romance de cartel: los mejores libros](/es/entretenimiento/dark-romance-cartel-latam-mejores-libros)
+- [Romantasía con mitología prehispánica](/articles/es/entretenimiento/romantasia-mitologia-prehispanica-latinoamerica)
+- [Fantasía romántica y mitología latinoamericana](/articles/es/entretenimiento/fantasia-romantica-mitologia-latinoamericana)
+- [Protagonistas ladronas en la fantasía](/articles/es/entretenimiento/protagonistas-ladronas-fantasia-libros)
+- [Dark romance de cartel: los mejores libros](/articles/es/entretenimiento/dark-romance-cartel-latam-mejores-libros)

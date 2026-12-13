@@ -83,7 +83,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Συναισθηματική νοημοσύνη για γονείς: πώς να μεγαλώσετε ανθεκτικά παιδιά](/el/scheseis/synaisthimatiki-noimosyni-goneis-paidia)
-- [EQ στην εργασία: ηγεσία, επικοινωνία, καριέρα](/el/ergasia/eq-stin-ergasia-igesia-epikoinonia-kariera)
-- [Ενσυναίσθηση: Πώς να καταλαβαίνεις τους άλλους](/el/scheseis/ensynaisthisi-pos-na-katalavaineis-tous-allous)
-- [Side hustles στην Ελλάδα: extra εισόδημα 2026](/el/ergasia/side-hustles-ellada-extra-eisodima-2026)
+- [Συναισθηματική νοημοσύνη για γονείς: πώς να μεγαλώσετε ανθεκτικά παιδιά](/articles/el/scheseis/synaisthimatiki-noimosyni-goneis-paidia)
+- [EQ στην εργασία: ηγεσία, επικοινωνία, καριέρα](/articles/el/ergasia/eq-stin-ergasia-igesia-epikoinonia-kariera)
+- [Ενσυναίσθηση: Πώς να καταλαβαίνεις τους άλλους](/articles/el/scheseis/ensynaisthisi-pos-na-katalavaineis-tous-allous)
+- [Side hustles στην Ελλάδα: extra εισόδημα 2026](/articles/el/ergasia/side-hustles-ellada-extra-eisodima-2026)

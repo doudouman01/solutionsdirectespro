@@ -70,7 +70,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Μινιμαλισμός σπίτι: αποδέσμευση και οργάνωση](/el/stegasi/minimalismos-spiti-apodesmefsi-organosi)
-- [Μεσογειακός μινιμαλισμός: απλή ζωή στην Ελλάδα](/el/ygeia/mesogeiakos-minimalismos-apli-zoi-ellada)
-- [Ψηφιακός μινιμαλισμός: digital detox](/el/ygeia/psifiakos-minimalismos-digital-detox-social-media)
-- [Αντικαταναλωτισμός: οικονομική ελευθερία στην Ελλάδα](/el/oikonomika/antikatanalotismos-oikonomiki-eleftheria-ellada)
+- [Μινιμαλισμός σπίτι: αποδέσμευση και οργάνωση](/articles/el/stegasi/minimalismos-spiti-apodesmefsi-organosi)
+- [Μεσογειακός μινιμαλισμός: απλή ζωή στην Ελλάδα](/articles/el/ygeia/mesogeiakos-minimalismos-apli-zoi-ellada)
+- [Ψηφιακός μινιμαλισμός: digital detox](/articles/el/ygeia/psifiakos-minimalismos-digital-detox-social-media)
+- [Αντικαταναλωτισμός: οικονομική ελευθερία στην Ελλάδα](/articles/el/oikonomika/antikatanalotismos-oikonomiki-eleftheria-ellada)

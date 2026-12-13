@@ -79,7 +79,7 @@ Si buscas una novela que ponga al vampiro donde debe estar — no en un romance 
 
 ### Artículos relacionados
 
-- [La narco-novela como fenómeno literario](/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
-- [Fantasía épica en español: autores a descubrir 2026](/es/entretenimiento/fantasia-epica-escritores-hispanohablantes-2026)
-- [Romantasía con mitología prehispánica](/es/entretenimiento/romantasia-mitologia-prehispanica-latinoamerica)
-- [Dark romance de cartel: los mejores libros](/es/entretenimiento/dark-romance-cartel-latam-mejores-libros)
+- [La narco-novela como fenómeno literario](/articles/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
+- [Fantasía épica en español: autores a descubrir 2026](/articles/es/entretenimiento/fantasia-epica-escritores-hispanohablantes-2026)
+- [Romantasía con mitología prehispánica](/articles/es/entretenimiento/romantasia-mitologia-prehispanica-latinoamerica)
+- [Dark romance de cartel: los mejores libros](/articles/es/entretenimiento/dark-romance-cartel-latam-mejores-libros)

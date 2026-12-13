@@ -66,7 +66,7 @@ Se você busca um dark romance que explore essas dinâmicas com inteligência �
 
 ### Artigos relacionados
 
-- [Dark romance brasileiro: os livros mais intensos de 2026](/pt/entretenimento/dark-romance-brasileiro-intenso-2026)
-- [Dark romance em português: histórias proibidas](/pt/relacionamentos/dark-romance-portugues-historias-proibidas)
-- [Melhores livros de dark romance 2026](/pt/entretenimento/melhores-livros-dark-romance-2026)
-- [Ficção brasileira contemporânea](/pt/entretenimento/ficcao-brasileira-contemporanea)
+- [Dark romance brasileiro: os livros mais intensos de 2026](/articles/pt/entretenimento/dark-romance-brasileiro-intenso-2026)
+- [Dark romance em português: histórias proibidas](/articles/pt/relacionamentos/dark-romance-portugues-historias-proibidas)
+- [Melhores livros de dark romance 2026](/articles/pt/entretenimento/melhores-livros-dark-romance-2026)
+- [Ficção brasileira contemporânea](/articles/pt/entretenimento/ficcao-brasileira-contemporanea)

@@ -79,7 +79,7 @@ Se você sente a curiosidade — se quer mergulhar numa história onde o folclor
 
 ### Artigos relacionados
 
-- [A lenda do Boto na Amazônia](/pt/entretenimento/lenda-do-boto-amazonia)
-- [Lenda do Boto rosa: Amazônia e literatura](/pt/entretenimento/lenda-boto-rosa-amazonia-literatura)
-- [Mitos brasileiros: livros e folclore amazônico](/pt/entretenimento/mitos-brasileiros-livros-folclore-amazonia)
-- [Amazônia na ficção brasileira: livros e floresta](/pt/entretenimento/amazonia-ficcao-brasileira-livros-floresta)
+- [A lenda do Boto na Amazônia](/articles/pt/entretenimento/lenda-do-boto-amazonia)
+- [Lenda do Boto rosa: Amazônia e literatura](/articles/pt/entretenimento/lenda-boto-rosa-amazonia-literatura)
+- [Mitos brasileiros: livros e folclore amazônico](/articles/pt/entretenimento/mitos-brasileiros-livros-folclore-amazonia)
+- [Amazônia na ficção brasileira: livros e floresta](/articles/pt/entretenimento/amazonia-ficcao-brasileira-livros-floresta)

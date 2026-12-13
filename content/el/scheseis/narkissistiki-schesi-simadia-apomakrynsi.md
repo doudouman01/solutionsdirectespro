@@ -83,7 +83,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Χειραγώγηση μέσω social media: πώς σε ελέγχουν](/el/scheseis/cheiragogisi-social-media-pos-se-elegchoun)
-- [Gaslighting: Τι είναι και πώς να προστατευτείς](/el/scheseis/gaslighting-ti-einai-pos-na-prostatefseis)
-- [Χειραγώγηση: Κόκκινα σημάδια](/el/scheseis/cheiragogisi-kokkina-simadia-pos-na-anagnorisets)
-- [Διαχείριση θυμού: Τεχνικές ελέγχου συναισθημάτων](/el/scheseis/diacheirisi-thymou-technikes-elegchos-synaisthimaton)
+- [Χειραγώγηση μέσω social media: πώς σε ελέγχουν](/articles/el/scheseis/cheiragogisi-social-media-pos-se-elegchoun)
+- [Gaslighting: Τι είναι και πώς να προστατευτείς](/articles/el/scheseis/gaslighting-ti-einai-pos-na-prostatefseis)
+- [Χειραγώγηση: Κόκκινα σημάδια](/articles/el/scheseis/cheiragogisi-kokkina-simadia-pos-na-anagnorisets)
+- [Διαχείριση θυμού: Τεχνικές ελέγχου συναισθημάτων](/articles/el/scheseis/diacheirisi-thymou-technikes-elegchos-synaisthimaton)

@@ -99,7 +99,7 @@ Si quieres los 66 prompts completos, los 5 flujos de trabajo y el plan de acció
 
 ### Artículos relacionados
 
-- [IA para marketing en PyMEs latinoamericanas](/es/empleo/inteligencia-artificial-marketing-pymes-latam)
-- [La narco-novela como fenómeno literario](/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
-- [Fantasía épica en español: autores 2026](/es/entretenimiento/fantasia-epica-escritores-hispanohablantes-2026)
-- [Vampiros en la literatura hispánica](/es/entretenimiento/vampiros-literatura-hispanica-gothic-urbano)
+- [IA para marketing en PyMEs latinoamericanas](/articles/es/empleo/inteligencia-artificial-marketing-pymes-latam)
+- [La narco-novela como fenómeno literario](/articles/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
+- [Fantasía épica en español: autores 2026](/articles/es/entretenimiento/fantasia-epica-escritores-hispanohablantes-2026)
+- [Vampiros en la literatura hispánica](/articles/es/entretenimiento/vampiros-literatura-hispanica-gothic-urbano)

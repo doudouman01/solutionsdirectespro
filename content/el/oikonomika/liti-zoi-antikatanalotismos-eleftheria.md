@@ -74,7 +74,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Πώς να ζήσεις καλά με μισθό 800-1.000€](/el/oikonomika/pos-na-ziseis-kala-mistho-1000-evro)
-- [Αντικαταναλωτισμός: οικονομική ελευθερία στην Ελλάδα](/el/oikonomika/antikatanalotismos-oikonomiki-eleftheria-ellada)
-- [Μινιμαλισμός σε μικρό σπίτι](/el/stegasi/minimalismos-mikro-spiti-athina-thessaloniki)
-- [Μεσογειακός μινιμαλισμός: απλή ζωή στην Ελλάδα](/el/ygeia/mesogeiakos-minimalismos-apli-zoi-ellada)
+- [Πώς να ζήσεις καλά με μισθό 800-1.000€](/articles/el/oikonomika/pos-na-ziseis-kala-mistho-1000-evro)
+- [Αντικαταναλωτισμός: οικονομική ελευθερία στην Ελλάδα](/articles/el/oikonomika/antikatanalotismos-oikonomiki-eleftheria-ellada)
+- [Μινιμαλισμός σε μικρό σπίτι](/articles/el/stegasi/minimalismos-mikro-spiti-athina-thessaloniki)
+- [Μεσογειακός μινιμαλισμός: απλή ζωή στην Ελλάδα](/articles/el/ygeia/mesogeiakos-minimalismos-apli-zoi-ellada)

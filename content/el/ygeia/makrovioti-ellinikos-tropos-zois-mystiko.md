@@ -90,7 +90,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Σύνταξη και νέα ζωή: πώς να μείνετε ενεργοί μετά τα 65](/el/ygeia/syntaxi-energi-zoi-meta-ta-65-ellada)
-- [Άσκηση μετά τα 60: οδηγός ενεργής γήρανσης](/el/ygeia/askisi-meta-ta-60-odigos-energi-giransi)
-- [Μεσογειακή διατροφή: μακροζωία και υγεία 60+](/el/ygeia/mesogeiaki-diatrofi-makrovioti-ygeia-60-plus)
-- [Ψυχική υγεία ηλικιωμένων: μνημονική οξύτητα](/el/ygeia/psychiki-ygeia-ilikiomenoi-mnimioniki-oxytita)
+- [Σύνταξη και νέα ζωή: πώς να μείνετε ενεργοί μετά τα 65](/articles/el/ygeia/syntaxi-energi-zoi-meta-ta-65-ellada)
+- [Άσκηση μετά τα 60: οδηγός ενεργής γήρανσης](/articles/el/ygeia/askisi-meta-ta-60-odigos-energi-giransi)
+- [Μεσογειακή διατροφή: μακροζωία και υγεία 60+](/articles/el/ygeia/mesogeiaki-diatrofi-makrovioti-ygeia-60-plus)
+- [Ψυχική υγεία ηλικιωμένων: μνημονική οξύτητα](/articles/el/ygeia/psychiki-ygeia-ilikiomenoi-mnimioniki-oxytita)

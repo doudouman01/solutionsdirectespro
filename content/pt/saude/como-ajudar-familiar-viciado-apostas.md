@@ -96,7 +96,7 @@ Se você busca um guia estruturado — que explique a neurociência do vício, o
 
 ### Artigos relacionados
 
-- [Apostas online: a epidemia silenciosa do Brasil em 2026](/pt/saude/apostas-online-epidemia-silenciosa-brasil-2026)
-- [Apostas online destroem relacionamentos: reconstruir](/pt/saude/apostas-online-destroem-relacionamentos-reconstruir)
-- [Apostas online e família: como reconstruir confiança](/pt/relacionamentos/apostas-online-familia-como-reconstruir-confianca)
-- [Dívidas de apostas: como recuperar as finanças](/pt/financas/dividas-apostas-online-como-recuperar-financas)
+- [Apostas online: a epidemia silenciosa do Brasil em 2026](/articles/pt/saude/apostas-online-epidemia-silenciosa-brasil-2026)
+- [Apostas online destroem relacionamentos: reconstruir](/articles/pt/saude/apostas-online-destroem-relacionamentos-reconstruir)
+- [Apostas online e família: como reconstruir confiança](/articles/pt/relacionamentos/apostas-online-familia-como-reconstruir-confianca)
+- [Dívidas de apostas: como recuperar as finanças](/articles/pt/financas/dividas-apostas-online-como-recuperar-financas)

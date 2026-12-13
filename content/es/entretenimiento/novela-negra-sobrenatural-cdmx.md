@@ -72,7 +72,7 @@ Si esto es lo que buscas — un thriller sobrenatural urbano con un detective qu
 
 ### Artículos relacionados
 
-- [Vampiros en la literatura hispánica: gothic urbano](/es/entretenimiento/vampiros-literatura-hispanica-gothic-urbano)
-- [La narco-novela como fenómeno literario](/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
-- [Fantasía épica en español: autores 2026](/es/entretenimiento/fantasia-epica-escritores-hispanohablantes-2026)
-- [Romantasía con mitología prehispánica](/es/entretenimiento/romantasia-mitologia-prehispanica-latinoamerica)
+- [Vampiros en la literatura hispánica: gothic urbano](/articles/es/entretenimiento/vampiros-literatura-hispanica-gothic-urbano)
+- [La narco-novela como fenómeno literario](/articles/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
+- [Fantasía épica en español: autores 2026](/articles/es/entretenimiento/fantasia-epica-escritores-hispanohablantes-2026)
+- [Romantasía con mitología prehispánica](/articles/es/entretenimiento/romantasia-mitologia-prehispanica-latinoamerica)

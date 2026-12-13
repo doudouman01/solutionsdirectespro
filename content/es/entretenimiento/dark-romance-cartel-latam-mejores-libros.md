@@ -70,7 +70,7 @@ Una mujer le salva la vida a un hombre del cartel. Él paga esa deuda de la peor
 
 ### Artículos relacionados
 
-- [La narco-novela como fenómeno literario](/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
-- [Fantasía romántica y mitología latinoamericana](/es/entretenimiento/fantasia-romantica-mitologia-latinoamericana)
-- [Detective sobrenatural: libros de misterio paranormal](/es/entretenimiento/detective-sobrenatural-libros-misterio-paranormal)
-- [Protagonistas ladronas en la fantasía](/es/entretenimiento/protagonistas-ladronas-fantasia-libros)
+- [La narco-novela como fenómeno literario](/articles/es/entretenimiento/narco-novela-dark-romance-mexico-cartel)
+- [Fantasía romántica y mitología latinoamericana](/articles/es/entretenimiento/fantasia-romantica-mitologia-latinoamericana)
+- [Detective sobrenatural: libros de misterio paranormal](/articles/es/entretenimiento/detective-sobrenatural-libros-misterio-paranormal)
+- [Protagonistas ladronas en la fantasía](/articles/es/entretenimiento/protagonistas-ladronas-fantasia-libros)

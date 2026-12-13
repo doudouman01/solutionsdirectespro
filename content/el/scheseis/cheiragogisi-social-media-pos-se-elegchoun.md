@@ -84,7 +84,7 @@ date: "2026-12-07"
 
 ### Σχετικά άρθρα
 
-- [Χειραγώγηση: Κόκκινα σημάδια — πώς να αναγνωρίσεις](/el/scheseis/cheiragogisi-kokkina-simadia-pos-na-anagnorisets)
-- [Gaslighting: Τι είναι και πώς να προστατευτείς](/el/scheseis/gaslighting-ti-einai-pos-na-prostatefseis)
-- [Η Σκοτεινή Τριάδα: Ναρκισσισμός, ψυχοπάθεια](/el/ygeia/skoteini-triada-narkissismos-psychopatheia)
-- [Τα καλύτερα βιβλία σκοτεινής ψυχολογίας 2026](/el/psychagogia/kalytera-vivlia-skoteinis-psychologias-2026)
+- [Χειραγώγηση: Κόκκινα σημάδια — πώς να αναγνωρίσεις](/articles/el/scheseis/cheiragogisi-kokkina-simadia-pos-na-anagnorisets)
+- [Gaslighting: Τι είναι και πώς να προστατευτείς](/articles/el/scheseis/gaslighting-ti-einai-pos-na-prostatefseis)
+- [Η Σκοτεινή Τριάδα: Ναρκισσισμός, ψυχοπάθεια](/articles/el/ygeia/skoteini-triada-narkissismos-psychopatheia)
+- [Τα καλύτερα βιβλία σκοτεινής ψυχολογίας 2026](/articles/el/psychagogia/kalytera-vivlia-skoteinis-psychologias-2026)
