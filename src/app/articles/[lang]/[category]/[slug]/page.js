@@ -19,7 +19,14 @@ const localeMap = {
   ms: 'ms_MY', ro: 'ro_RO', el: 'el_GR', cs: 'cs_CZ', is: 'is_IS',
 };
 
-export function generateMetadata({ params }) {
+/* Route params may arrive percent-encoded for non-ASCII segments (e.g. "Afþreying"). */
+function decodeParams(params) {
+  const d = (v) => { try { return decodeURIComponent(v); } catch { return v; } };
+  return { lang: d(params.lang), category: d(params.category), slug: d(params.slug) };
+}
+
+export function generateMetadata({ params: rawParams }) {
+  const params = decodeParams(rawParams);
   const article = getArticle(params.lang, params.category, params.slug);
   if (!article) return { title: 'Article — Solutions Directes Pro', robots: { index: false } };
 
@@ -54,8 +61,8 @@ export function generateMetadata({ params }) {
   };
 }
 
-export default function ArticlePage({ params }) {
-  const { lang, category, slug } = params;
+export default function ArticlePage({ params: rawParams }) {
+  const { lang, category, slug } = decodeParams(rawParams);
   const langConfig = languages[lang];
   const article = getArticle(lang, category, slug);
 
@@ -69,13 +76,10 @@ export default function ArticlePage({ params }) {
   let linkedProduct = null;
   const ctaMatch = article.content?.match(/\]\(\/boutique\/([a-z]{2})\/([a-z0-9-]+)\)/);
   if (ctaMatch) {
-    const productLang = ctaMatch[1];
-    const productSlug = ctaMatch[2];
-    try {
-      linkedProduct = getProduct(productLang, productSlug);
-    } catch (e) {
-      // Product not found — no box displayed
-    }
+    // getProduct returns null when the product file does not exist (no box displayed).
+    // An invalid product file throws: the error is NOT swallowed any more (it used to poison
+    // the gray-matter cache and publish "Sans titre" product pages).
+    linkedProduct = getProduct(ctaMatch[1], ctaMatch[2]);
   }
 
   const jsonLd = {

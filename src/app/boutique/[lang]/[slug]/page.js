@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import { languages } from '../../../../lib/config';
 import { getProduct, getAllProductPaths, getProducts } from '../../../../lib/boutique';
 import { QuizBannerSingle } from '../../../../components/QuizBanner';
@@ -624,12 +625,8 @@ export default function ProductPage({ params }) {
   const product = getProduct(lang, slug);
 
   if (!product || !langConfig) {
-    return (
-      <div className="article-page">
-        <h1>{ui(lang, 'notFound')}</h1>
-        <p><Link href="/">← Back</Link></p>
-      </div>
-    );
+    // Real 404 (was a 200 "Product not found" page = soft 404 for search engines)
+    notFound();
   }
 
   /* ── Smart "Also by": prioritize same genre > same category > same type ── */

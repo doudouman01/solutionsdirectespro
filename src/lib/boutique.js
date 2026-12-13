@@ -11,6 +11,24 @@ function readFile(filePath) {
   return raw.replace(/^﻿/, '');
 }
 
+/* Strict front matter parsing.
+   - gray-matter caches a file BEFORE parsing it: after a YAML error, a later call on the same text
+     returned an empty `data` and the raw YAML as `content` ("Sans titre", no cover, YAML shown publicly).
+     Passing an options object ({}) disables that cache.
+   - Any invalid or incomplete product now fails loudly (build error) instead of rendering a placeholder. */
+function parseStrict(filePath) {
+  let parsed;
+  try {
+    parsed = matter(readFile(filePath), {});
+  } catch (e) {
+    throw new Error(`Invalid front matter in ${filePath}: ${e.message.split('\n')[0]}`);
+  }
+  if (!parsed.data || typeof parsed.data.title !== 'string' || !parsed.data.title.trim()) {
+    throw new Error(`Missing title in front matter of ${filePath}`);
+  }
+  return parsed;
+}
+
 // Convert old single-market format to new markets array
 function normalizeMarkets(data) {
   // New format: markets array already present
@@ -29,13 +47,12 @@ function normalizeMarkets(data) {
 }
 
 function parseProduct(filePath, file, lang) {
-  const fileContent = readFile(filePath);
-  const { data, content } = matter(fileContent);
+  const { data, content } = parseStrict(filePath);
   const markets = normalizeMarkets(data);
 
   return {
     slug: file.replace('.md', ''),
-    title: data.title || 'Sans titre',
+    title: data.title,
     type: data.type || 'roman',
     cover: data.cover || null,
     cover_paperback: data.cover_paperback || null,
@@ -97,13 +114,12 @@ export function getProduct(lang, slug) {
   const filePath = path.join(boutiqueDir, lang, `${slug}.md`);
   if (!fs.existsSync(filePath)) return null;
 
-  const fileContent = readFile(filePath);
-  const { data, content } = matter(fileContent);
+  const { data, content } = parseStrict(filePath);
   const markets = normalizeMarkets(data);
 
   return {
     slug,
-    title: data.title || 'Sans titre',
+    title: data.title,
     type: data.type || 'roman',
     cover: data.cover || null,
     cover_paperback: data.cover_paperback || null,

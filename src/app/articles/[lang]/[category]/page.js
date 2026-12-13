@@ -102,7 +102,8 @@ export function generateMetadata({ params }) {
   const categoryUrl = `https://solutionsdirectespro.com/articles/${params.lang}/${params.category}`;
 
   return {
-    title: pageTitle,
+    // absolute: the layout template would otherwise append "| Solutions Directes Pro" a second time
+    title: { absolute: pageTitle },
     description: pageDescription,
     openGraph: {
       title: pageTitle,

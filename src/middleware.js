@@ -255,7 +255,10 @@ export function middleware(request) {
   const { pathname, hostname } = request.nextUrl;
 
   // ─── 1. Redirection .vercel.app → domaine principal ───
-  if (hostname.endsWith('.vercel.app')) {
+  // Production uniquement : les Previews (*.vercel.app) restent consultables pour la validation.
+  // L'alias de production est toujours redirigé (aussi après un « Promote to Production » d'une Preview).
+  if (hostname === 'solutionsdirectespro.vercel.app' ||
+      (hostname.endsWith('.vercel.app') && process.env.VERCEL_ENV === 'production')) {
     const url = new URL(pathname, 'https://solutionsdirectespro.com');
     url.search = request.nextUrl.search;
     return NextResponse.redirect(url, 301);
