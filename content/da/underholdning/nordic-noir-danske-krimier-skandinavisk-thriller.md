@@ -1,7 +1,11 @@
 ---
-title: "Nordic Noir og Danske Krimier: Danmarks Plads i den Skandinaviske Thriller-Tradition"
-description: "Udforsk nordic noir med fokus pa Danmarks unikke bidrag: fra Adler-Olsen og Hoeg til nye stemmer. Hvorfor danske krimier fortjener en plads pa din laesehylde."
-date: "2026-11-14"
+title: >-
+  Nordic Noir og Danske Krimier: Danmarks Plads i den Skandinaviske
+  Thriller-Tradition
+description: >-
+  Udforsk nordic noir med fokus pa Danmarks unikke bidrag: fra Adler-Olsen og
+  Hoeg til nye stemmer. Hvorfor danske krimier fortjener en plads pa din...
+date: '2026-11-14'
 ---
 
 # Nordic Noir og Danske Krimier: Danmarks Plads i den Skandinaviske Thriller-Tradition

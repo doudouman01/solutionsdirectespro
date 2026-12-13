@@ -1,7 +1,11 @@
 ---
-title: "Mesogeiakos Minimalismos: Giati oi Ellines Efivran tin Apli Zoi prin 2.400 Chronia"
-description: "Apo ton Diogeni ston Cal Newport: pos i elliniki filosofia, i mesogeiaki diaita kai to slow living apodeiknoun oti o minimalismos einai ellinikos -- oxi skandinavikos."
-date: "2026-11-14"
+title: >-
+  Mesogeiakos Minimalismos: Giati oi Ellines Efivran tin Apli Zoi prin 2.400
+  Chronia
+description: >-
+  Apo ton Diogeni ston Cal Newport: pos i elliniki filosofia, i mesogeiaki
+  diaita kai to slow living apodeiknoun oti o minimalismos einai ellinikos...
+date: '2026-11-14'
 ---
 
 # Μεσογειακός Μινιμαλισμός: Γιατί οι Έλληνες Εφηύραν την Απλή Ζωή πριν 2.400 Χρόνια

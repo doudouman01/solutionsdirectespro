@@ -1,7 +1,10 @@
 ---
-title: "41 Signs of Manipulation in Relationships: The Red Flags Most People Miss"
-description: "A science-backed guide to recognizing psychological manipulation in relationships. Learn the 41 red flags across 6 categories, the 4-phase manipulation cycle, the 3-element test, and why intelligent people are prime targets."
-date: "2026-10-26"
+title: '41 Signs of Manipulation in Relationships: The Red Flags Most People Miss'
+description: >-
+  A science-backed guide to recognizing psychological manipulation in
+  relationships. Learn the 41 red flags across 6 categories, the 4-phase
+  manipulation...
+date: '2026-10-26'
 ---
 
 # 41 Signs of Manipulation in Relationships: The Red Flags Most People Miss

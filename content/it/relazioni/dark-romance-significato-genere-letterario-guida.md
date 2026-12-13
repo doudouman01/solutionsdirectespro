@@ -1,7 +1,11 @@
 ---
-title: "Dark Romance: Significato, Origini e Perche Questo Genere Letterario Affascina Milioni di Lettori"
-description: "Cos'e il dark romance? Guida completa al genere letterario piu controverso del momento: significato, tropes, differenze con il romance classico e consigli di lettura."
-date: "2026-11-07"
+title: >-
+  Dark Romance: Significato, Origini e Perche Questo Genere Letterario Affascina
+  Milioni di Lettori
+description: >-
+  Cos'e il dark romance? Guida completa al genere letterario piu controverso del
+  momento: significato, tropes, differenze con il romance classico e...
+date: '2026-11-07'
 ---
 
 # Dark Romance: Significato, Origini e Perché Questo Genere Letterario Affascina Milioni di Lettori

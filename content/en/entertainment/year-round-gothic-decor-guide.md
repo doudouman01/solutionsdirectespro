@@ -1,7 +1,9 @@
 ---
-title: "Year-Round Gothic Decor: Keep the Dark Aesthetic Beyond Halloween"
-description: "Gothic decor is not just for October. Learn how to maintain a dark, elegant aesthetic year-round — from art selection and color palettes to seasonal transitions that keep the moody vibe alive."
-date: "2026-10-01"
+title: 'Year-Round Gothic Decor: Keep the Dark Aesthetic Beyond Halloween'
+description: >-
+  Gothic decor is not just for October. Learn how to maintain a dark, elegant
+  aesthetic year-round — from art selection and color palettes to seasonal...
+date: '2026-10-01'
 ---
 
 # Year-Round Gothic Decor: Keep the Dark Aesthetic Beyond Halloween

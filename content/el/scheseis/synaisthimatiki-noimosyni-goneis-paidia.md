@@ -1,7 +1,11 @@
 ---
-title: "Synaisthimatiki Noimosyni gia Goneis: Pos na Megalosete Anthektika Paidia stin Ellada"
-description: "Synaisthimatiki agogi gia Ellines goneis. Pos na didaxete ta paidia sas na diacheirizontai synaisthimata, na antidroun sto bullying kai na chtisoun antochi."
-date: "2026-12-07"
+title: >-
+  Synaisthimatiki Noimosyni gia Goneis: Pos na Megalosete Anthektika Paidia stin
+  Ellada
+description: >-
+  Synaisthimatiki agogi gia Ellines goneis. Pos na didaxete ta paidia sas na
+  diacheirizontai synaisthimata, na antidroun sto bullying kai na chtisoun...
+date: '2026-12-07'
 ---
 
 # Συναισθηματική Νοημοσύνη για Γονείς: Πώς να Μεγαλώσετε Ανθεκτικά Παιδιά στην Ελλάδα

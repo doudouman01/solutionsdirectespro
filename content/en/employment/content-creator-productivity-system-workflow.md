@@ -1,7 +1,10 @@
 ---
-title: "The Productivity System Every Content Creator Needs (But Few Actually Build)"
-description: "Talented creators burn out not from making content but from managing everything around it. A simple operational system fixes the chaos without adding more tools to the pile."
-date: "2026-10-04"
+title: The Productivity System Every Content Creator Needs (But Few Actually Build)
+description: >-
+  Talented creators burn out not from making content but from managing
+  everything around it. A simple operational system fixes the chaos without
+  adding...
+date: '2026-10-04'
 ---
 
 # The Productivity System Every Content Creator Needs (But Few Actually Build)

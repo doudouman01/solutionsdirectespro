@@ -1,7 +1,9 @@
 ---
-title: "Rimedi Naturali per Abbassare il Cortisolo: Guida Completa"
-description: "Come abbassare il cortisolo in modo naturale: alimentazione, integratori, esercizio fisico, tecniche di respirazione e abitudini quotidiane che funzionano davvero."
-date: "2026-11-07"
+title: 'Rimedi Naturali per Abbassare il Cortisolo: Guida Completa'
+description: >-
+  Come abbassare il cortisolo in modo naturale: alimentazione, integratori,
+  esercizio fisico, tecniche di respirazione e abitudini quotidiane che...
+date: '2026-11-07'
 ---
 
 # Rimedi Naturali per Abbassare il Cortisolo: Guida Completa

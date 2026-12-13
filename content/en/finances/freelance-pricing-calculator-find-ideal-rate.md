@@ -1,7 +1,9 @@
 ---
-title: "Freelance Pricing Calculator: How to Find Your Ideal Rate in 2026"
-description: "Use this step-by-step freelance pricing calculator to determine your ideal hourly and project rates. Covers cost-plus, value-based, and market-rate methods with real examples."
-date: "2026-11-05"
+title: 'Freelance Pricing Calculator: How to Find Your Ideal Rate in 2026'
+description: >-
+  Use this step-by-step freelance pricing calculator to determine your ideal
+  hourly and project rates. Covers cost-plus, value-based, and market-rate...
+date: '2026-11-05'
 ---
 
 # Freelance Pricing Calculator: How to Find Your Ideal Rate in 2026

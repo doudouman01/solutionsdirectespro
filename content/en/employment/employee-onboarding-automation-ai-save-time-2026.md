@@ -1,7 +1,11 @@
 ---
-title: "Employee Onboarding Automation: How AI Saves 20+ Hours Per New Hire and Boosts Retention by 25%"
-description: "How to build an AI-powered onboarding system that automates paperwork, personalizes learning paths, coordinates stakeholders, and predicts early turnover risk. A practical guide for HR professionals."
-date: "2026-11-24"
+title: >-
+  Employee Onboarding Automation: How AI Saves 20+ Hours Per New Hire and Boosts
+  Retention by 25%
+description: >-
+  How to build an AI-powered onboarding system that automates paperwork,
+  personalizes learning paths, coordinates stakeholders, and predicts early...
+date: '2026-11-24'
 ---
 
 # Employee Onboarding Automation: How AI Saves 20+ Hours Per New Hire and Boosts Retention by 25%

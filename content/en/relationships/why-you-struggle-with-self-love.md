@@ -1,7 +1,9 @@
 ---
-title: "Why You Struggle With Self-Love (It's Not What You Think)"
-description: "Low self-worth affects 85% of the global population. It's not a personality flaw — it's a learned pattern rooted in childhood programming, attachment, and shame. Here's the psychology behind it and how to change it."
-date: "2026-08-31"
+title: Why You Struggle With Self-Love (It's Not What You Think)
+description: >-
+  Low self-worth affects 85% of the global population. It's not a personality
+  flaw — it's a learned pattern rooted in childhood programming, attachment...
+date: '2026-08-31'
 ---
 
 # Why You Struggle With Self-Love (It's Not What You Think)

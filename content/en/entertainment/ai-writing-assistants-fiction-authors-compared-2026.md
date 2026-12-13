@@ -1,7 +1,11 @@
 ---
-title: "AI Writing Assistants for Fiction Authors Compared (2026): Which Tool Fits Your Process?"
-description: "An honest comparison of the best AI writing assistants for fiction authors in 2026 — from brainstorming to final polish. Find the right tool for your creative workflow."
-date: "2026-11-05"
+title: >-
+  AI Writing Assistants for Fiction Authors Compared (2026): Which Tool Fits
+  Your Process?
+description: >-
+  An honest comparison of the best AI writing assistants for fiction authors in
+  2026 — from brainstorming to final polish. Find the right tool for your...
+date: '2026-11-05'
 ---
 
 # AI Writing Assistants for Fiction Authors Compared (2026): Which Tool Fits Your Process?

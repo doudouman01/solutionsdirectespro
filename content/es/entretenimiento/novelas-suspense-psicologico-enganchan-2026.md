@@ -1,7 +1,9 @@
 ---
-title: "Novelas de suspense psicológico que enganchan desde la primera página en 2026"
-description: "Descubre las novelas de suspense psicológico más adictivas de 2026: libros imposibles de soltar con narradores poco fiables, giros inesperados y capítulos que devoras sin parar."
-date: "2026-10-24"
+title: Novelas de suspense psicológico que enganchan desde la primera página en 2026
+description: >-
+  Descubre las novelas de suspense psicológico más adictivas de 2026: libros
+  imposibles de soltar con narradores poco fiables, giros inesperados y...
+date: '2026-10-24'
 ---
 
 # Novelas de suspense psicológico que enganchan desde la primera página en 2026

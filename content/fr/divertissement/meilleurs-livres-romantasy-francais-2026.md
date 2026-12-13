@@ -1,7 +1,9 @@
 ---
-title: "Meilleurs livres de romantasy français à découvrir en 2026"
-description: "Fantasy et romance se mêlent dans la romantasy, le genre le plus explosif de 2026. Découvrez les pépites francophones qui rivalisent avec les best-sellers anglo-saxons."
-date: "2026-11-29"
+title: Meilleurs livres de romantasy français à découvrir en 2026
+description: >-
+  Fantasy et romance se mêlent dans la romantasy, le genre le plus explosif de
+  2026. Découvrez les pépites francophones qui rivalisent avec les...
+date: '2026-11-29'
 ---
 
 # Meilleurs livres de romantasy français à découvrir en 2026

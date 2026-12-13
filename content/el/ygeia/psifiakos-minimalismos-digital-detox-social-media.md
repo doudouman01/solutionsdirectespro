@@ -1,7 +1,12 @@
 ---
-title: "Psifiakos Minimalismos: Pos na Apeleftherotheis apo tis Othones, ta Notifications kai ta Social Media"
-description: "Oi Ellines xodeyoun 3+ ores tin imera sta social media. O psifiakos minimalismos einai i apantisi: digital detox, phone-free proi, social media diet kai syneiditi chrisi technologias."
-date: "2026-11-14"
+title: >-
+  Psifiakos Minimalismos: Pos na Apeleftherotheis apo tis Othones, ta
+  Notifications kai ta Social Media
+description: >-
+  Oi Ellines xodeyoun 3+ ores tin imera sta social media. O psifiakos
+  minimalismos einai i apantisi: digital detox, phone-free proi, social media
+  diet...
+date: '2026-11-14'
 ---
 
 # Ψηφιακός Μινιμαλισμός: Πώς να Απελευθερωθείς από τις Οθόνες, τα Notifications και τα Social Media

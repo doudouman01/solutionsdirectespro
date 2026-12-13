@@ -1,7 +1,10 @@
 ---
-title: "Estrategias de Ahorro que Funcionan: Como Guardar Dinero Cada Mes en 2026"
-description: "Guia practica con las mejores estrategias de ahorro mensual que realmente funcionan en 2026, desde el metodo 50/30/20 hasta el ahorro automatico y los retos de ahorro."
-date: "2026-11-07"
+title: 'Estrategias de Ahorro que Funcionan: Como Guardar Dinero Cada Mes en 2026'
+description: >-
+  Guia practica con las mejores estrategias de ahorro mensual que realmente
+  funcionan en 2026, desde el metodo 50/30/20 hasta el ahorro automatico y
+  los...
+date: '2026-11-07'
 ---
 
 # Estrategias de Ahorro que Funcionan: Cómo Guardar Dinero Cada Mes en 2026

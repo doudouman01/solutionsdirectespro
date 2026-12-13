@@ -1,7 +1,9 @@
 ---
-title: "How to Create a Gothic Gallery Wall for Halloween (And Keep It Year-Round)"
-description: "Step-by-step guide to building a stunning gothic gallery wall — from choosing dark art prints to layout techniques and framing tips for a hauntingly elegant display."
-date: "2026-10-01"
+title: How to Create a Gothic Gallery Wall for Halloween (And Keep It Year-Round)
+description: >-
+  Step-by-step guide to building a stunning gothic gallery wall — from choosing
+  dark art prints to layout techniques and framing tips for a hauntingly...
+date: '2026-10-01'
 ---
 
 # How to Create a Gothic Gallery Wall for Halloween (And Keep It Year-Round)

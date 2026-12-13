@@ -1,7 +1,9 @@
 ---
-title: "How to Read Body Language and Decode People Instantly"
-description: "93% of communication is nonverbal. Learn to read micro-expressions, posture, eye contact and gestures to understand what people really think — before they say a word."
-date: "2026-11-29"
+title: How to Read Body Language and Decode People Instantly
+description: >-
+  93% of communication is nonverbal. Learn to read micro-expressions, posture,
+  eye contact and gestures to understand what people really think — before...
+date: '2026-11-29'
 ---
 
 # How to Read Body Language and Decode People Instantly

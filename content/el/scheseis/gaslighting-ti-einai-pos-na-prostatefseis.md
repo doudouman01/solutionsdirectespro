@@ -1,7 +1,9 @@
 ---
-title: "Gaslighting: Ti Einai kai Pos na Prostatefseis ton Eafto sou"
-description: "Ti einai to gaslighting, pos leitourgei, kai giati einai i pio epikindyni morfi cheiragogisis. Praktikos odigos anagnorisis kai amynas -- me ellinika paradeigmata."
-date: "2026-11-14"
+title: 'Gaslighting: Ti Einai kai Pos na Prostatefseis ton Eafto sou'
+description: >-
+  Ti einai to gaslighting, pos leitourgei, kai giati einai i pio epikindyni
+  morfi cheiragogisis. Praktikos odigos anagnorisis kai amynas -- me ellinika...
+date: '2026-11-14'
 ---
 
 # Gaslighting: Τι Είναι και Πώς να Προστατέψεις τον Εαυτό σου

@@ -1,7 +1,11 @@
 ---
-title: "AI for svenska entreprenorer: Sa effektiviserar du ditt foretag med artificiell intelligens 2026"
-description: "Praktisk guide for svenska entreprenorer och smaforetagare som vill anvanda AI for marknadsforing, kundservice, administration, innehallsproduktion och affarsplanering. Inkluderar GDPR-tips och svenska exempel."
-date: "2026-11-24"
+title: >-
+  AI for svenska entreprenorer: Sa effektiviserar du ditt foretag med
+  artificiell intelligens 2026
+description: >-
+  Praktisk guide for svenska entreprenorer och smaforetagare som vill anvanda AI
+  for marknadsforing, kundservice, administration, innehallsproduktion och...
+date: '2026-11-24'
 ---
 
 # AI for svenska entreprenorer: Sa effektiviserar du ditt foretag med artificiell intelligens 2026

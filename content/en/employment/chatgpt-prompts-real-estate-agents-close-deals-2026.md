@@ -1,7 +1,9 @@
 ---
-title: "15 Copy-Paste ChatGPT Prompts for Real Estate Agents That Actually Close Deals"
-description: "Stop getting generic AI output. These 15 battle-tested ChatGPT prompts are built specifically for real estate agents — listing descriptions, lead follow-ups, social media, objection handling, and more."
-date: "2026-11-27"
+title: 15 Copy-Paste ChatGPT Prompts for Real Estate Agents That Actually Close Deals
+description: >-
+  Stop getting generic AI output. These 15 battle-tested ChatGPT prompts are
+  built specifically for real estate agents — listing descriptions, lead...
+date: '2026-11-27'
 ---
 
 # 15 Copy-Paste ChatGPT Prompts for Real Estate Agents That Actually Close Deals

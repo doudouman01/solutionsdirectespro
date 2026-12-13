@@ -1,7 +1,12 @@
 ---
-title: "Gothic Thrillers: Why Readers Are Obsessed With Dark Houses, Hidden Rooms, and Dangerous Husbands"
-description: "Gothic thrillers combine atmospheric dread, isolated settings, and psychological suspense. Here's why the genre is experiencing a massive revival and what makes the best gothic thrillers so compelling."
-date: "2026-09-02"
+title: >-
+  Gothic Thrillers: Why Readers Are Obsessed With Dark Houses, Hidden Rooms, and
+  Dangerous Husbands
+description: >-
+  Gothic thrillers combine atmospheric dread, isolated settings, and
+  psychological suspense. Here's why the genre is experiencing a massive revival
+  and...
+date: '2026-09-02'
 ---
 
 # Gothic Thrillers: Why Readers Are Obsessed With Dark Houses, Hidden Rooms, and Dangerous Husbands

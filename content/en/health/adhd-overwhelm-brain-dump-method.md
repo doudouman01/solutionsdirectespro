@@ -1,7 +1,10 @@
 ---
-title: "How to Stop ADHD Overwhelm: The Brain Dump Method That Brings You Back"
-description: "When everything feels like too much, ADHD overwhelm can shut you down completely. Learn how structured brain dumping breaks the cycle and gives you a clear path forward."
-date: "2026-10-01"
+title: 'How to Stop ADHD Overwhelm: The Brain Dump Method That Brings You Back'
+description: >-
+  When everything feels like too much, ADHD overwhelm can shut you down
+  completely. Learn how structured brain dumping breaks the cycle and gives you
+  a...
+date: '2026-10-01'
 ---
 
 # How to Stop ADHD Overwhelm: The Brain Dump Method That Brings You Back

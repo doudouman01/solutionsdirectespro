@@ -1,7 +1,9 @@
 ---
-title: "Comment garder son calme face a un narcissique : le guide pratique"
-description: "Un narcissique vous provoque, vous manipule, vous epuise ? Decouvrez les techniques concretes pour rester calme, ne pas reagir a ses tactiques et reprendre le pouvoir dans la relation."
-date: "2026-11-27"
+title: 'Comment garder son calme face a un narcissique : le guide pratique'
+description: >-
+  Un narcissique vous provoque, vous manipule, vous epuise ? Decouvrez les
+  techniques concretes pour rester calme, ne pas reagir a ses tactiques et...
+date: '2026-11-27'
 ---
 
 # Comment garder son calme face à un narcissique : le guide pratique

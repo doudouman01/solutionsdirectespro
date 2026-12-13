@@ -1,7 +1,9 @@
 ---
-title: "Best Domestic Thrillers 2026: Marriage, Secrets, and the People You Trust Most"
-description: "Domestic thrillers are the fastest-growing subgenre in crime fiction. Here are the best domestic thrillers of 2026 — stories where the danger lives inside the house."
-date: "2026-09-02"
+title: 'Best Domestic Thrillers 2026: Marriage, Secrets, and the People You Trust Most'
+description: >-
+  Domestic thrillers are the fastest-growing subgenre in crime fiction. Here are
+  the best domestic thrillers of 2026 — stories where the danger lives...
+date: '2026-09-02'
 ---
 
 # Best Domestic Thrillers 2026: Marriage, Secrets, and the People You Trust Most

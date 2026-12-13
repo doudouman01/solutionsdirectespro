@@ -1,7 +1,11 @@
 ---
-title: "The 90-Second Rule of Anger: What Neuroscience Reveals About Why You Stay Angry"
-description: "Harvard neuroscientist Dr. Jill Bolte Taylor proved that anger's chemical lifespan is only 90 seconds. Everything after that is a choice. Here's the science behind it and how to use it."
-date: "2026-09-01"
+title: >-
+  The 90-Second Rule of Anger: What Neuroscience Reveals About Why You Stay
+  Angry
+description: >-
+  Harvard neuroscientist Dr. Jill Bolte Taylor proved that anger's chemical
+  lifespan is only 90 seconds. Everything after that is a choice. Here's the...
+date: '2026-09-01'
 ---
 
 # The 90-Second Rule of Anger: What Neuroscience Reveals About Why You Stay Angry

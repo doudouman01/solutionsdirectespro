@@ -1,7 +1,9 @@
 ---
-title: "Liberdade financeira: o guia que ninguem te deu sobre independencia economica"
-description: "Liberdade financeira nao e ficar rico — e parar de depender. Descubra o que a ciencia comportamental diz sobre dinheiro, quais habitos realmente funcionam, e como comecar mesmo ganhando pouco."
-date: "2026-09-07"
+title: 'Liberdade financeira: o guia que ninguem te deu sobre independencia economica'
+description: >-
+  Liberdade financeira nao e ficar rico — e parar de depender. Descubra o que a
+  ciencia comportamental diz sobre dinheiro, quais habitos realmente...
+date: '2026-09-07'
 ---
 
 # Liberdade financeira: o guia que ninguem te deu sobre independencia economica

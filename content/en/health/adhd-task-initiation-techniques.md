@@ -1,7 +1,9 @@
 ---
-title: "ADHD Task Initiation: 6 Science-Backed Techniques to Get Unstuck"
-description: "Struggling to start tasks with ADHD? These six evidence-based strategies bypass executive dysfunction and help you go from frozen to focused — no willpower required."
-date: "2026-10-01"
+title: 'ADHD Task Initiation: 6 Science-Backed Techniques to Get Unstuck'
+description: >-
+  Struggling to start tasks with ADHD? These six evidence-based strategies
+  bypass executive dysfunction and help you go from frozen to focused — no...
+date: '2026-10-01'
 ---
 
 # ADHD Task Initiation: 6 Science-Backed Techniques to Get Unstuck

@@ -1,7 +1,11 @@
 ---
-title: "High-Protein Meal Prep for Women Over 40: A Weekly System That Actually Fits Your Life"
-description: "A practical meal prep system for women over 40 focused on high-protein, hormone-friendly nutrition. Covers weekly planning, batch cooking, budget-friendly strategies, and recipes that support weight loss and muscle preservation."
-date: "2026-12-01"
+title: >-
+  High-Protein Meal Prep for Women Over 40: A Weekly System That Actually Fits
+  Your Life
+description: >-
+  A practical meal prep system for women over 40 focused on high-protein,
+  hormone-friendly nutrition. Covers weekly planning, batch cooking...
+date: '2026-12-01'
 ---
 
 # High-Protein Meal Prep for Women Over 40: A Weekly System That Actually Fits Your Life

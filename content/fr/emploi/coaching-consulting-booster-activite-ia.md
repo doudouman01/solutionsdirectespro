@@ -1,7 +1,9 @@
 ---
-title: "Coaching et consulting : comment booster son activité avec l'IA en 2026"
-description: "Coachs et consultants, l'IA peut transformer votre pratique. Découvrez comment automatiser la prospection, personnaliser l'accompagnement et scaler votre cabinet."
-date: "2026-11-29"
+title: 'Coaching et consulting : comment booster son activité avec l''IA en 2026'
+description: >-
+  Coachs et consultants, l'IA peut transformer votre pratique. Découvrez comment
+  automatiser la prospection, personnaliser l'accompagnement et scaler...
+date: '2026-11-29'
 ---
 
 # Coaching et consulting : comment booster son activité avec l'IA en 2026

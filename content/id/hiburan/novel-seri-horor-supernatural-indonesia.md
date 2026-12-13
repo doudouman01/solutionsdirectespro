@@ -1,7 +1,11 @@
 ---
-title: "Novel Seri Horor Supernatural: Mengapa Cerita Terbaik Butuh Lebih dari Satu Buku"
-description: "Dari Dark Tower Stephen King hingga Danur Risa Saraswati, jelajahi mengapa horor paling menghantui datang dalam bentuk seri. Dan mengapa Yang Terbangkitkan dari Beaumont adalah seri horor yang Anda tunggu."
-date: "2026-11-14"
+title: >-
+  Novel Seri Horor Supernatural: Mengapa Cerita Terbaik Butuh Lebih dari Satu
+  Buku
+description: >-
+  Dari Dark Tower Stephen King hingga Danur Risa Saraswati, jelajahi mengapa
+  horor paling menghantui datang dalam bentuk seri. Dan mengapa Yang...
+date: '2026-11-14'
 ---
 
 # Novel Seri Horor Supernatural: Mengapa Cerita Terbaik Butuh Lebih dari Satu Buku

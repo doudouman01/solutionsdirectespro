@@ -1,7 +1,11 @@
 ---
-title: "Polskie kryminaly historyczne z dwiema liniami czasowymi: przeszlosc i terazniejszosc zderzaja sie"
-description: "Dlaczego kryminaly dwuczasowe sa tak wciagajace? Odkryj najlepsze polskie thrillery, w ktorych przeszlosc wybucha w terazniejszosci — od Breslau Krajewskiego po Teczke z Zakopanego."
-date: "2026-11-13"
+title: >-
+  Polskie kryminaly historyczne z dwiema liniami czasowymi: przeszlosc i
+  terazniejszosc zderzaja sie
+description: >-
+  Dlaczego kryminaly dwuczasowe sa tak wciagajace? Odkryj najlepsze polskie
+  thrillery, w ktorych przeszlosc wybucha w terazniejszosci — od Breslau...
+date: '2026-11-13'
 ---
 
 # Polskie kryminały historyczne z dwiema liniami czasowymi: przeszłość i teraźniejszość zderzają się

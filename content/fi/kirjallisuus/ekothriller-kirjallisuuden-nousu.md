@@ -1,7 +1,11 @@
 ---
-title: "Ekotrillerin nousu: kun luonto iskee takaisin — ja miksi genre kasvaa juuri nyt"
-description: "Ekotrillerien myynti on kasvanut 35 % vuodesta 2020. Suomi — 73 % metsää — on täydellinen näyttämö genrelle. Tässä on tiede ilmiön takana, parhaat kirjat ja miksi luonto on uusi päähenkilö."
-date: "2026-09-01"
+title: >-
+  Ekotrillerin nousu: kun luonto iskee takaisin — ja miksi genre kasvaa juuri
+  nyt
+description: >-
+  Ekotrillerien myynti on kasvanut 35 % vuodesta 2020. Suomi — 73 % metsää — on
+  täydellinen näyttämö genrelle. Tässä on tiede ilmiön takana, parhaat...
+date: '2026-09-01'
 ---
 
 # Ekotrillerin nousu: kun luonto iskee takaisin — ja miksi genre kasvaa juuri nyt

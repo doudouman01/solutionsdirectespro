@@ -1,7 +1,11 @@
 ---
-title: "How to Write a Book Series That Keeps Readers Coming Back for Every Installment"
-description: "Read-through rate is the metric that determines whether your series makes money or stalls at book one. Here is how to write books that compel readers to buy the next one — every time."
-date: "2026-09-10"
+title: >-
+  How to Write a Book Series That Keeps Readers Coming Back for Every
+  Installment
+description: >-
+  Read-through rate is the metric that determines whether your series makes
+  money or stalls at book one. Here is how to write books that compel readers...
+date: '2026-09-10'
 ---
 
 # How to Write a Book Series That Keeps Readers Coming Back for Every Installment

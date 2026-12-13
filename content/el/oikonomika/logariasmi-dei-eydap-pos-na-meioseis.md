@@ -1,7 +1,9 @@
 ---
-title: "Pos na Meioseis tous Logariamous DEI kai EYDAP: Praktikos Odigos gia Ellines"
-description: "Praktikes lyseis gia na meioseis tous logariamous reymatos, nerou kai fysikoy aeriou stin Ellada. Nyxterino timologio, KOT, Exoikonomo, exypnos metritis, LED — ola ta vimata."
-date: "2026-11-14"
+title: 'Pos na Meioseis tous Logariamous DEI kai EYDAP: Praktikos Odigos gia Ellines'
+description: >-
+  Praktikes lyseis gia na meioseis tous logariamous reymatos, nerou kai fysikoy
+  aeriou stin Ellada. Nyxterino timologio, KOT, Exoikonomo, exypnos...
+date: '2026-11-14'
 ---
 
 # Πώς να Μειώσεις τους Λογαριασμούς ΔΕΗ και ΕΥΔΑΠ: Πρακτικός Οδηγός για Έλληνες

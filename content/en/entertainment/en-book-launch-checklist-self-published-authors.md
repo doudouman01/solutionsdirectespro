@@ -1,7 +1,12 @@
 ---
-title: "Book Launch Checklist for Self-Published Authors: 40 Steps to a Successful Launch"
-description: "A complete, step-by-step checklist covering everything from pre-launch preparation to post-launch follow-up. Print it, check it off, and never miss a critical launch task again."
-date: "2026-09-10"
+title: >-
+  Book Launch Checklist for Self-Published Authors: 40 Steps to a Successful
+  Launch
+description: >-
+  A complete, step-by-step checklist covering everything from pre-launch
+  preparation to post-launch follow-up. Print it, check it off, and never miss
+  a...
+date: '2026-09-10'
 ---
 
 # Book Launch Checklist for Self-Published Authors: 40 Steps to a Successful Launch

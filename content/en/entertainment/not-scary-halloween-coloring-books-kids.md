@@ -1,7 +1,11 @@
 ---
-title: "Not Scary Halloween Coloring Books: What to Look For When Your Child Is Easily Frightened"
-description: "How to find Halloween coloring books that let sensitive children enjoy the holiday without tears. What design elements make Halloween pages kid-friendly, and why kawaii-style illustrations solve the fear problem."
-date: "2026-10-03"
+title: >-
+  Not Scary Halloween Coloring Books: What to Look For When Your Child Is Easily
+  Frightened
+description: >-
+  How to find Halloween coloring books that let sensitive children enjoy the
+  holiday without tears. What design elements make Halloween pages...
+date: '2026-10-03'
 ---
 
 # Not Scary Halloween Coloring Books: What to Look For When Your Child Is Easily Frightened

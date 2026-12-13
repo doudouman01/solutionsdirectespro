@@ -1,7 +1,9 @@
 ---
-title: "EQ stin Ergasia: Synaisthimatiki Noimosyni gia Igesia, Epikoinonia kai Kariera"
-description: "Pos i synaisthimatiki noimosyni allazei tin kariera sou: 5 dexiotites EQ gia ton elliniko ergasiako choro, apo tin antimetopisi toxikon afentikon mechri tin oikodomi igesias."
-date: "2026-11-14"
+title: 'EQ stin Ergasia: Synaisthimatiki Noimosyni gia Igesia, Epikoinonia kai Kariera'
+description: >-
+  Pos i synaisthimatiki noimosyni allazei tin kariera sou: 5 dexiotites EQ gia
+  ton elliniko ergasiako choro, apo tin antimetopisi toxikon afentikon...
+date: '2026-11-14'
 ---
 
 # EQ στην Εργασία: Συναισθηματική Νοημοσύνη για Ηγεσία, Επικοινωνία και Καριέρα

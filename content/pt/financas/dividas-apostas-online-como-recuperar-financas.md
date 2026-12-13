@@ -1,7 +1,11 @@
 ---
-title: "Dividas de Apostas Online: Como Recuperar Suas Financas Depois do Vicio em Bets"
-description: "Perdeu dinheiro em apostas online? Saiba como fazer um inventario de dividas, negociar com credores, bloquear plataformas e reconstruir sua vida financeira passo a passo."
-date: "2026-11-13"
+title: >-
+  Dividas de Apostas Online: Como Recuperar Suas Financas Depois do Vicio em
+  Bets
+description: >-
+  Perdeu dinheiro em apostas online? Saiba como fazer um inventario de dividas,
+  negociar com credores, bloquear plataformas e reconstruir sua vida...
+date: '2026-11-13'
 ---
 
 # Dívidas de Apostas Online: Como Recuperar Suas Finanças Depois do Vício em Bets

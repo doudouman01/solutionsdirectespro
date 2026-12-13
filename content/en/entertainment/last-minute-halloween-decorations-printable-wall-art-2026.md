@@ -1,7 +1,11 @@
 ---
-title: "Last-Minute Halloween Decorations 2026: Printable Wall Art You Can Download and Frame Tonight"
-description: "Need Halloween decorations fast? Download and print stunning wall art sets tonight - gothic, spooky and haunted designs. No shipping wait, ready in minutes."
-date: "2026-10-24"
+title: >-
+  Last-Minute Halloween Decorations 2026: Printable Wall Art You Can Download
+  and Frame Tonight
+description: >-
+  Need Halloween decorations fast? Download and print stunning wall art sets
+  tonight - gothic, spooky and haunted designs. No shipping wait, ready in...
+date: '2026-10-24'
 ---
 
 # Last-Minute Halloween Decorations 2026: Printable Wall Art You Can Download and Frame Tonight

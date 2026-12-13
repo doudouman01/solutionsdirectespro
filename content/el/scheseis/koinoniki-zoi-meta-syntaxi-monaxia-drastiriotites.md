@@ -1,7 +1,11 @@
 ---
-title: "Koinoniki Zoi meta ti Syntaxi: Pos na Nikisete ti Monaxia kai na Vreste Neo Skopo"
-description: "Praktikos odigos gia koinoniki zoi meta ti syntaxi. Antimetopisi monaxias, ethelontismos, nees filies, drastiriotites gia syntaxiouchous kai pos na vreste skopo stin triti ilikia."
-date: "2026-11-14"
+title: >-
+  Koinoniki Zoi meta ti Syntaxi: Pos na Nikisete ti Monaxia kai na Vreste Neo
+  Skopo
+description: >-
+  Praktikos odigos gia koinoniki zoi meta ti syntaxi. Antimetopisi monaxias,
+  ethelontismos, nees filies, drastiriotites gia syntaxiouchous kai pos na...
+date: '2026-11-14'
 ---
 
 # Κοινωνική Ζωή μετά τη Σύνταξη: Πώς να Νικήσετε τη Μοναξιά και να Βρείτε Νέο Σκοπό

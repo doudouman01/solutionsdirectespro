@@ -1,7 +1,9 @@
 ---
-title: "How to Start a Digital Product Side Hustle With Zero Audience"
-description: "No followers, no email list, no online presence. Here is how real people launch profitable digital products from scratch without waiting to build an audience first."
-date: "2026-10-04"
+title: How to Start a Digital Product Side Hustle With Zero Audience
+description: >-
+  No followers, no email list, no online presence. Here is how real people
+  launch profitable digital products from scratch without waiting to build an...
+date: '2026-10-04'
 ---
 
 # How to Start a Digital Product Side Hustle With Zero Audience

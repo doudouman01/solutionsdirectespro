@@ -1,7 +1,9 @@
 ---
-title: "Amazon Book Description Formatting: HTML Tips Every KDP Author Needs"
-description: "Amazon lets you use HTML in your book description — but most authors either do not know this or get it wrong. Here is exactly which tags work, which do not, and how to format your description for maximum visual impact and conversions."
-date: "2026-09-10"
+title: 'Amazon Book Description Formatting: HTML Tips Every KDP Author Needs'
+description: >-
+  Amazon lets you use HTML in your book description — but most authors either do
+  not know this or get it wrong. Here is exactly which tags work, which do...
+date: '2026-09-10'
 ---
 
 # Amazon Book Description Formatting: HTML Tips Every KDP Author Needs

@@ -1,7 +1,9 @@
 ---
-title: "Nederlandse historische thrillers: wanneer het verleden terugslaat"
-description: "De beste Nederlandse historische thrillers combineren echte geschiedenis met spanning die je bij de keel grijpt. Ontdek waarom dit genre groeit en welke boeken je niet mag missen."
-date: "2026-09-07"
+title: 'Nederlandse historische thrillers: wanneer het verleden terugslaat'
+description: >-
+  De beste Nederlandse historische thrillers combineren echte geschiedenis met
+  spanning die je bij de keel grijpt. Ontdek waarom dit genre groeit en...
+date: '2026-09-07'
 ---
 
 # Nederlandse historische thrillers: wanneer het verleden terugslaat

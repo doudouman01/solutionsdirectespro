@@ -1,7 +1,9 @@
 ---
-title: "Ygeia meta ta 60: O Ellinikos Tropos Zois os Mystiko Makroviotitas"
-description: "Giati oi Ellines zoun perissotero. Mesogeiaki diatrofi, koinoniki zoi, ilios kai kinisi — ta mystika tis ellinikis makroviotitas kai pos na ta axiopoiiseis."
-date: "2026-12-07"
+title: 'Ygeia meta ta 60: O Ellinikos Tropos Zois os Mystiko Makroviotitas'
+description: >-
+  Giati oi Ellines zoun perissotero. Mesogeiaki diatrofi, koinoniki zoi, ilios
+  kai kinisi — ta mystika tis ellinikis makroviotitas kai pos na ta...
+date: '2026-12-07'
 ---
 
 # Υγεία μετά τα 60: Ο Ελληνικός Τρόπος Ζωής ως Μυστικό Μακροζωίας

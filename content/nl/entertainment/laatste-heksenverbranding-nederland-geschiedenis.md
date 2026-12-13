@@ -1,7 +1,12 @@
 ---
-title: "De laatste heksenverbranding in Nederland: Complete geschiedenis van de vervolgingen"
-description: "Wanneer was de laatste heksenverbranding in Nederland? De volledige geschiedenis van heksenvervolgingen, van de eerste processen tot het einde. Met cijfers, vergelijkingen en rehabilitatie."
-date: "2026-11-07"
+title: >-
+  De laatste heksenverbranding in Nederland: Complete geschiedenis van de
+  vervolgingen
+description: >-
+  Wanneer was de laatste heksenverbranding in Nederland? De volledige
+  geschiedenis van heksenvervolgingen, van de eerste processen tot het einde.
+  Met...
+date: '2026-11-07'
 ---
 
 # De laatste heksenverbranding in Nederland: Complete geschiedenis van de vervolgingen

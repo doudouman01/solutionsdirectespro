@@ -1,7 +1,9 @@
 ---
-title: "The No-Shame ADHD Budget Guide: Money Management for Neurodivergent Adults"
-description: "A practical, guilt-free guide to managing money with ADHD. Learn why round numbers beat exact tracking, why fun money is non-negotiable, and how to build a budget your brain won't abandon."
-date: "2026-10-01"
+title: 'The No-Shame ADHD Budget Guide: Money Management for Neurodivergent Adults'
+description: >-
+  A practical, guilt-free guide to managing money with ADHD. Learn why round
+  numbers beat exact tracking, why fun money is non-negotiable, and how to...
+date: '2026-10-01'
 ---
 
 # The No-Shame ADHD Budget Guide: Money Management for Neurodivergent Adults

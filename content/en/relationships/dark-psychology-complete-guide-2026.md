@@ -1,7 +1,11 @@
 ---
-title: "Dark Psychology: The Complete Guide to Understanding and Defending Against Manipulation (2026)"
-description: "The definitive guide to dark psychology in 2026. Understand manipulation tactics, detect lies, recognize gaslighting, master ethical influence, and build an unbreakable defense system."
-date: "2026-11-21"
+title: >-
+  Dark Psychology: The Complete Guide to Understanding and Defending Against
+  Manipulation (2026)
+description: >-
+  The definitive guide to dark psychology in 2026. Understand manipulation
+  tactics, detect lies, recognize gaslighting, master ethical influence, and...
+date: '2026-11-21'
 ---
 
 # Dark Psychology: The Complete Guide to Understanding and Defending Against Manipulation

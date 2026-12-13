@@ -1,7 +1,12 @@
 ---
-title: "Book Blurb Examples by Genre: Templates That Actually Convert Readers into Buyers"
-description: "What does a great book blurb look like in romance, thriller, fantasy, self-help, and memoir? Here are proven blurb structures for every major genre — with breakdowns of why they work and how to adapt them to your book."
-date: "2026-09-10"
+title: >-
+  Book Blurb Examples by Genre: Templates That Actually Convert Readers into
+  Buyers
+description: >-
+  What does a great book blurb look like in romance, thriller, fantasy,
+  self-help, and memoir? Here are proven blurb structures for every major
+  genre...
+date: '2026-09-10'
 ---
 
 # Book Blurb Examples by Genre: Templates That Actually Convert Readers into Buyers

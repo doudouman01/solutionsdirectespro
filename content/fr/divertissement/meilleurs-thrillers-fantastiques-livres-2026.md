@@ -1,7 +1,12 @@
 ---
-title: "Meilleurs thrillers fantastiques : les livres qui mêlent suspense et surnaturel en 2026"
-description: "Découvrez les meilleurs thrillers fantastiques à lire en 2026 : romans français et internationaux mêlant suspense haletant, éléments surnaturels et mystères occultes."
-date: "2026-10-24"
+title: >-
+  Meilleurs thrillers fantastiques : les livres qui mêlent suspense et
+  surnaturel en 2026
+description: >-
+  Découvrez les meilleurs thrillers fantastiques à lire en 2026 : romans
+  français et internationaux mêlant suspense haletant, éléments surnaturels
+  et...
+date: '2026-10-24'
 ---
 
 # Meilleurs thrillers fantastiques : les livres qui mêlent suspense et surnaturel en 2026

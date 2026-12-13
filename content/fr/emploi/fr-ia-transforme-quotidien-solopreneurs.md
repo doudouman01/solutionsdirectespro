@@ -1,7 +1,9 @@
 ---
-title: "Comment l'Intelligence Artificielle Transforme le Quotidien des Solopreneurs"
-description: "Decouvrez comment l'IA permet aux entrepreneurs et solopreneurs de gerer leur business plus efficacement. Applications concretes, gains de temps reels et erreurs a eviter pour integrer l'IA sans jargon technique."
-date: "2026-09-17"
+title: Comment l'Intelligence Artificielle Transforme le Quotidien des Solopreneurs
+description: >-
+  Decouvrez comment l'IA permet aux entrepreneurs et solopreneurs de gerer leur
+  business plus efficacement. Applications concretes, gains de temps reels...
+date: '2026-09-17'
 ---
 
 # Comment l'Intelligence Artificielle Transforme le Quotidien des Solopreneurs

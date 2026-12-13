@@ -1,7 +1,9 @@
 ---
-title: "De bedste nordiske krimiboger i 2026: Din komplette guide"
-description: "Find de bedste nordiske krimiboger i 2026 fra Danmark, Sverige, Norge og Island. Fra danske politivedtaegter til islandsk noir med anbefalinger til alle smag."
-date: "2026-11-07"
+title: 'De bedste nordiske krimiboger i 2026: Din komplette guide'
+description: >-
+  Find de bedste nordiske krimiboger i 2026 fra Danmark, Sverige, Norge og
+  Island. Fra danske politivedtaegter til islandsk noir med anbefalinger til...
+date: '2026-11-07'
 ---
 
 # De bedste nordiske krimibøger i 2026: Din komplette guide

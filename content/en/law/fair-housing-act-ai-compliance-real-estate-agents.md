@@ -1,7 +1,11 @@
 ---
-title: "Fair Housing Act and AI: What Every Real Estate Agent Must Know About Compliance in 2026"
-description: "AI tools can violate the Fair Housing Act without you even knowing. Learn how AI bias works in real estate, the 2024 NAR Settlement implications, state AI disclosure requirements, and how to use artificial intelligence safely and legally."
-date: "2026-11-14"
+title: >-
+  Fair Housing Act and AI: What Every Real Estate Agent Must Know About
+  Compliance in 2026
+description: >-
+  AI tools can violate the Fair Housing Act without you even knowing. Learn how
+  AI bias works in real estate, the 2024 NAR Settlement implications, state...
+date: '2026-11-14'
 ---
 
 # Fair Housing Act and AI: What Every Real Estate Agent Must Know About Compliance in 2026

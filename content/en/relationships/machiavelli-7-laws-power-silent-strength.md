@@ -1,7 +1,10 @@
 ---
-title: "Machiavelli's 7 Laws of Power That Most People Learn Too Late"
-description: "Discover the 7 laws of Machiavelli that separate those who influence from those who are influenced. Strategic silence, emotional control, and invisible power — explained with modern applications."
-date: "2026-11-27"
+title: Machiavelli's 7 Laws of Power That Most People Learn Too Late
+description: >-
+  Discover the 7 laws of Machiavelli that separate those who influence from
+  those who are influenced. Strategic silence, emotional control, and
+  invisible...
+date: '2026-11-27'
 ---
 
 # Machiavelli's 7 Laws of Power That Most People Learn Too Late

@@ -1,7 +1,10 @@
 ---
-title: "Słowiańska mitologia śmierci: mroczne legendy, które kształtowały Polskę"
-description: "Słowiańska mitologia zawiera ponad 400 udokumentowanych istot nadprzyrodzonych, a tradycje pogrzebowe przetrwały do dziś. Oto nauka i historia za Marzanną, Strzygą, Topielcem i Południcą."
-date: "2026-09-01"
+title: 'Słowiańska mitologia śmierci: mroczne legendy, które kształtowały Polskę'
+description: >-
+  Słowiańska mitologia zawiera ponad 400 udokumentowanych istot
+  nadprzyrodzonych, a tradycje pogrzebowe przetrwały do dziś. Oto nauka i
+  historia za...
+date: '2026-09-01'
 ---
 
 # Słowiańska mitologia śmierci: mroczne legendy, które kształtowały Polskę

@@ -1,7 +1,9 @@
 ---
-title: "15 Warm Winter Cocktails That Turn Cold Nights Into Unforgettable Gatherings"
-description: "The best warm winter cocktails for cozy gatherings, date nights, and holiday hosting. 15 complete recipes including mulled wines, hot toddies, spiked hot chocolates, warm coffee cocktails, and hot cider drinks — with batch tips and slow cooker methods."
-date: "2026-10-26"
+title: 15 Warm Winter Cocktails That Turn Cold Nights Into Unforgettable Gatherings
+description: >-
+  The best warm winter cocktails for cozy gatherings, date nights, and holiday
+  hosting. 15 complete recipes including mulled wines, hot toddies, spiked...
+date: '2026-10-26'
 ---
 
 # 15 Warm Winter Cocktails That Turn Cold Nights Into Unforgettable Gatherings
@@ -395,7 +397,7 @@ Most of the base liquids in these recipes can be prepared a day in advance and r
 - [Christmas Cocktail Recipes: Warm, Cold & Mocktail Recipes for the Perfect Holiday](/articles/en/entertainment/christmas-cocktail-recipes-warm-cold-mocktails)
 - [20 Best Christmas Mocktail Recipes for a Festive Alcohol-Free Holiday](/articles/en/health/christmas-mocktail-recipes-alcohol-free-holiday)
 - [How to Host the Perfect Christmas Cocktail Party: Complete Planning Guide](/articles/en/luxury/christmas-cocktail-party-hosting-guide)
-- [Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season](/articles/en/entertainment/signature-christmas-drinks-recipes-2026)
+- [Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season](/articles/en/relationships/signature-christmas-drinks-recipes-2026)
 
 ---
 

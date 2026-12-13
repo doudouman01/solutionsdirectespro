@@ -1,7 +1,9 @@
 ---
-title: "How to Start a Digital Product Side Hustle: From Zero to $5K/Month"
-description: "A complete roadmap to building a profitable digital product business on the side. From choosing your niche to scaling to $5K/month — with real examples, timelines, and proven strategies."
-date: "2026-10-26"
+title: 'How to Start a Digital Product Side Hustle: From Zero to $5K/Month'
+description: >-
+  A complete roadmap to building a profitable digital product business on the
+  side. From choosing your niche to scaling to $5K/month — with real...
+date: '2026-10-26'
 ---
 
 # How to Start a Digital Product Side Hustle: From Zero to $5K/Month

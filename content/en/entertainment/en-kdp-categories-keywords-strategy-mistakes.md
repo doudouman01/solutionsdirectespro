@@ -1,7 +1,9 @@
 ---
-title: "KDP Categories and Keywords: The Strategy Most Authors Get Wrong"
-description: "Most self-published authors waste their keyword fields and choose the wrong categories. Here are the specific mistakes that kill discoverability — and the fixes that unlock Amazon's full recommendation engine."
-date: "2026-09-10"
+title: 'KDP Categories and Keywords: The Strategy Most Authors Get Wrong'
+description: >-
+  Most self-published authors waste their keyword fields and choose the wrong
+  categories. Here are the specific mistakes that kill discoverability — and...
+date: '2026-09-10'
 ---
 
 # KDP Categories and Keywords: The Strategy Most Authors Get Wrong

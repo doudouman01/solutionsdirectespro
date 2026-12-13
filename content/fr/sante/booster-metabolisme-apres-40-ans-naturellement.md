@@ -1,7 +1,10 @@
 ---
-title: "Comment booster son metabolisme apres 40 ans naturellement"
-description: "Votre metabolisme ralentit apres 40 ans ? Decouvrez 7 strategies scientifiquement prouvees pour relancer votre metabolisme naturellement — sans supplements, sans regimes extremes."
-date: "2026-11-27"
+title: Comment booster son metabolisme apres 40 ans naturellement
+description: >-
+  Votre metabolisme ralentit apres 40 ans ? Decouvrez 7 strategies
+  scientifiquement prouvees pour relancer votre metabolisme naturellement —
+  sans...
+date: '2026-11-27'
 ---
 
 # Comment booster son métabolisme après 40 ans naturellement

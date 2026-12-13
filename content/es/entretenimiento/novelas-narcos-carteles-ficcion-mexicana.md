@@ -1,7 +1,10 @@
 ---
-title: "Novelas de Narcos y Carteles: La Ficcion Mexicana que No Puedes Soltar"
-description: "Descubre las mejores novelas sobre narcos y carteles mexicanos. De Elmer Mendoza a la nueva ficcion de dark romance narco, la literatura que explora el mundo mas peligroso de America Latina."
-date: "2026-11-13"
+title: 'Novelas de Narcos y Carteles: La Ficcion Mexicana que No Puedes Soltar'
+description: >-
+  Descubre las mejores novelas sobre narcos y carteles mexicanos. De Elmer
+  Mendoza a la nueva ficcion de dark romance narco, la literatura que explora
+  el...
+date: '2026-11-13'
 ---
 
 # Novelas de Narcos y Carteles: La Ficción Mexicana que No Puedes Soltar

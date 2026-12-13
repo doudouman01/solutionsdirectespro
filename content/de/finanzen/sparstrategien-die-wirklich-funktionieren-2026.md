@@ -1,7 +1,9 @@
 ---
-title: "Sparstrategien die wirklich funktionieren - Der ultimative Guide fur 2026"
-description: "Erprobte Sparstrategien fur jeden Geldbeutel: 50/30/20-Regel, Umschlagmethode, No-Spend-Challenge und mehr. Mit Beispielrechnungen und Schritt-fur-Schritt-Anleitungen."
-date: "2026-11-07"
+title: Sparstrategien die wirklich funktionieren - Der ultimative Guide fur 2026
+description: >-
+  Erprobte Sparstrategien fur jeden Geldbeutel: 50/30/20-Regel, Umschlagmethode,
+  No-Spend-Challenge und mehr. Mit Beispielrechnungen und...
+date: '2026-11-07'
 ---
 
 # Sparstrategien die wirklich funktionieren — Der ultimative Guide für 2026

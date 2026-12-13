@@ -1,7 +1,12 @@
 ---
-title: "AI-Powered Clinical Documentation: How Nurses Save 15+ Hours Per Week on Charting, SOAP Notes, and Handoffs"
-description: "A practical guide for nurses to use AI for clinical documentation — SOAP notes, shift handoffs, care plans, discharge summaries, and incident reports. Includes HIPAA-compliant workflows and time-saving prompts."
-date: "2026-11-24"
+title: >-
+  AI-Powered Clinical Documentation: How Nurses Save 15+ Hours Per Week on
+  Charting, SOAP Notes, and Handoffs
+description: >-
+  A practical guide for nurses to use AI for clinical documentation — SOAP
+  notes, shift handoffs, care plans, discharge summaries, and incident
+  reports...
+date: '2026-11-24'
 ---
 
 # AI-Powered Clinical Documentation: How Nurses Save 15+ Hours Per Week on Charting, SOAP Notes, and Handoffs

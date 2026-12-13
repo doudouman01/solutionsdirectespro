@@ -1,7 +1,9 @@
 ---
-title: "Ficcao brasileira contemporanea: historias que capturam o Brasil real"
-description: "A ficcao brasileira contemporanea esta em alta. Descubra por que os leitores buscam historias ambientadas no Brasil real, o que torna a narrativa brasileira unica, e como encontrar seu proximo livro."
-date: "2026-09-07"
+title: 'Ficcao brasileira contemporanea: historias que capturam o Brasil real'
+description: >-
+  A ficcao brasileira contemporanea esta em alta. Descubra por que os leitores
+  buscam historias ambientadas no Brasil real, o que torna a narrativa...
+date: '2026-09-07'
 ---
 
 # Ficcao brasileira contemporanea: historias que capturam o Brasil real

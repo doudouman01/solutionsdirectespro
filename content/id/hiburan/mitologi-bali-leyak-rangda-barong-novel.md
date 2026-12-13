@@ -1,7 +1,12 @@
 ---
-title: "Mitologi Bali dalam Novel: Leyak, Rangda, Barong, dan Dunia Supernatural Pulau Dewata"
-description: "Jelajahi kekayaan mitologi Bali dalam fiksi modern. Dari leyak dan Rangda hingga Barong dan pertarungan abadi antara kebaikan dan kejahatan yang tidak pernah berakhir."
-date: "2026-11-14"
+title: >-
+  Mitologi Bali dalam Novel: Leyak, Rangda, Barong, dan Dunia Supernatural Pulau
+  Dewata
+description: >-
+  Jelajahi kekayaan mitologi Bali dalam fiksi modern. Dari leyak dan Rangda
+  hingga Barong dan pertarungan abadi antara kebaikan dan kejahatan yang
+  tidak...
+date: '2026-11-14'
 ---
 
 # Mitologi Bali dalam Novel: Leyak, Rangda, Barong, dan Dunia Supernatural Pulau Dewata

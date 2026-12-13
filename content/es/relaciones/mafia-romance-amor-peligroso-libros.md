@@ -1,7 +1,9 @@
 ---
-title: "Mafia Romance: Por Que Nos Enamoran los Hombres Peligrosos en la Ficcion"
-description: "Descubre por que el romance mafioso es el genero mas adictivo de la literatura actual. Desde la psicologia del atractivo del hombre peligroso hasta las mejores novelas de amor y poder en el mundo del crimen organizado."
-date: "2026-11-13"
+title: 'Mafia Romance: Por Que Nos Enamoran los Hombres Peligrosos en la Ficcion'
+description: >-
+  Descubre por que el romance mafioso es el genero mas adictivo de la literatura
+  actual. Desde la psicologia del atractivo del hombre peligroso hasta las...
+date: '2026-11-13'
 ---
 
 # Mafia Romance: Por Qué Nos Enamoran los Hombres Peligrosos en la Ficción

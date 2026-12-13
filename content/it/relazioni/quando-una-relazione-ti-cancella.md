@@ -1,7 +1,9 @@
 ---
-title: "Quando una relazione ti cancella: i segnali che stai perdendo te stessa"
-description: "Il 35 % delle donne italiane ha subito violenza psicologica in coppia. Ecco i 5 segnali che stai scomparendo nella tua relazione, perché succede, e come iniziare a ritrovarti secondo la psicologia."
-date: "2026-08-31"
+title: 'Quando una relazione ti cancella: i segnali che stai perdendo te stessa'
+description: >-
+  Il 35 % delle donne italiane ha subito violenza psicologica in coppia. Ecco i
+  5 segnali che stai scomparendo nella tua relazione, perché succede, e...
+date: '2026-08-31'
 ---
 
 # Quando una relazione ti cancella: i segnali che stai perdendo te stessa

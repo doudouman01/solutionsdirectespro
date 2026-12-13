@@ -1,7 +1,9 @@
 ---
-title: "Pourquoi les gens qui ne reagissent jamais ont plus de pouvoir"
-description: "Le silence strategique est la forme de pouvoir la plus sous-estimee. Decouvrez pourquoi les personnes qui ne reagissent jamais dominent les negociations, les conflits et les relations."
-date: "2026-11-27"
+title: Pourquoi les gens qui ne reagissent jamais ont plus de pouvoir
+description: >-
+  Le silence strategique est la forme de pouvoir la plus sous-estimee. Decouvrez
+  pourquoi les personnes qui ne reagissent jamais dominent les...
+date: '2026-11-27'
 ---
 
 # Pourquoi les gens qui ne réagissent jamais ont plus de pouvoir

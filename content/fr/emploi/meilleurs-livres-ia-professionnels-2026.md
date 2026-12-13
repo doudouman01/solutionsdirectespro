@@ -1,7 +1,9 @@
 ---
-title: "Meilleurs livres IA pour professionnels 2026 : guides pratiques par metier"
-description: "Le classement des meilleurs livres sur l'intelligence artificielle pour les professionnels en 2026. Guides pratiques par metier : comptables, coachs, enseignants, agents immobiliers, solopreneurs."
-date: "2026-11-21"
+title: 'Meilleurs livres IA pour professionnels 2026 : guides pratiques par metier'
+description: >-
+  Le classement des meilleurs livres sur l'intelligence artificielle pour les
+  professionnels en 2026. Guides pratiques par metier : comptables, coachs...
+date: '2026-11-21'
 ---
 
 # Meilleurs livres IA pour professionnels 2026 : guides pratiques par metier

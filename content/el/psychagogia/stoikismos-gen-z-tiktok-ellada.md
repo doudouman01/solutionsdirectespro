@@ -1,7 +1,11 @@
 ---
-title: "Stoikismos kai Gen Z: Giati i Nea Genia stin Ellada Strefetai stin Archaia Filosofia"
-description: "O stoikismos ginetai viral sto TikTok. Giati oi neoi Ellines strefontai stin archaia filosofia ton progonon tous gia na antimetopisoun agchos, avevaiotita kai burnout."
-date: "2026-12-07"
+title: >-
+  Stoikismos kai Gen Z: Giati i Nea Genia stin Ellada Strefetai stin Archaia
+  Filosofia
+description: >-
+  O stoikismos ginetai viral sto TikTok. Giati oi neoi Ellines strefontai stin
+  archaia filosofia ton progonon tous gia na antimetopisoun agchos...
+date: '2026-12-07'
 ---
 
 # Στωικισμός και Gen Z: Γιατί η Νέα Γενιά στην Ελλάδα Στρέφεται στην Αρχαία Φιλοσοφία

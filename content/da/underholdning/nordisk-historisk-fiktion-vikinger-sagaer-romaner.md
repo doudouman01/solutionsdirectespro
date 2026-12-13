@@ -1,7 +1,9 @@
 ---
-title: "Nordisk Historisk Fiktion: Fra Islandske Sagaer til Moderne Vikingeromaner"
-description: "Opdag den nordiske historiske fiktions rige tradition — fra Njals saga og Egils saga til moderne vikingeromaner der genopfinder sagaernes kraft for nutidens laesere."
-date: "2026-11-14"
+title: 'Nordisk Historisk Fiktion: Fra Islandske Sagaer til Moderne Vikingeromaner'
+description: >-
+  Opdag den nordiske historiske fiktions rige tradition — fra Njals saga og
+  Egils saga til moderne vikingeromaner der genopfinder sagaernes kraft for...
+date: '2026-11-14'
 ---
 
 # Nordisk Historisk Fiktion: Fra Islandske Sagaer til Moderne Vikingeromaner

@@ -1,7 +1,9 @@
 ---
-title: "Novel Horor Berlatar Budaya Indonesia: Kearifan Lokal yang Menggerunkan"
-description: "Jelajahi novel horor yang mengangkat kearifan lokal Indonesia — dari mistik Bali hingga legenda Jawa, budaya Nusantara yang menjadi latar cerita seram paling autentik."
-date: "2026-10-27"
+title: 'Novel Horor Berlatar Budaya Indonesia: Kearifan Lokal yang Menggerunkan'
+description: >-
+  Jelajahi novel horor yang mengangkat kearifan lokal Indonesia — dari mistik
+  Bali hingga legenda Jawa, budaya Nusantara yang menjadi latar cerita seram...
+date: '2026-10-27'
 ---
 
 # Novel Horor Berlatar Budaya Indonesia: Kearifan Lokal yang Menggerunkan

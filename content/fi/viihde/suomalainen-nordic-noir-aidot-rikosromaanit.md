@@ -1,7 +1,10 @@
 ---
-title: "Suomalainen Nordic Noir: rikosromaanit jotka tuntuvat aidolta"
-description: "Parasta suomalaista Nordic Noiria etsivien opas. Miksi suomalainen rikoskirjallisuus eroaa ruotsalaisesta ja tanskalaisesta — ja mika tekee siita niin koukuttavaa."
-date: "2026-09-07"
+title: 'Suomalainen Nordic Noir: rikosromaanit jotka tuntuvat aidolta'
+description: >-
+  Parasta suomalaista Nordic Noiria etsivien opas. Miksi suomalainen
+  rikoskirjallisuus eroaa ruotsalaisesta ja tanskalaisesta — ja mika tekee siita
+  niin...
+date: '2026-09-07'
 ---
 
 # Suomalainen Nordic Noir: rikosromaanit jotka tuntuvat aidolta

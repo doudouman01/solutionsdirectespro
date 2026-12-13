@@ -1,7 +1,9 @@
 ---
-title: "Epaggelmatiki Exantlisi: Praktikes Stratigikes gia ton Elliniko Choro Ergasias"
-description: "Pos na antimetopisete to burnout sti douleia: time-blocking, oria, to provlima tis genias ton 700 euro kai pote prepei na fygeite. Praktikos odigos gia Ellines ergazomenous."
-date: "2026-11-14"
+title: 'Epaggelmatiki Exantlisi: Praktikes Stratigikes gia ton Elliniko Choro Ergasias'
+description: >-
+  Pos na antimetopisete to burnout sti douleia: time-blocking, oria, to provlima
+  tis genias ton 700 euro kai pote prepei na fygeite. Praktikos odigos gia...
+date: '2026-11-14'
 ---
 
 # Επαγγελματική Εξάντληση: Πρακτικές Στρατηγικές για τον Ελληνικό Χώρο Εργασίας

@@ -1,7 +1,10 @@
 ---
-title: "Best Stoicism Books for Emotional Control 2026: Master Your Reactions"
-description: "The best stoicism and emotional self-mastery books in 2026. From Marcus Aurelius to modern applied stoicism — practical books that teach you to stop reacting and start choosing."
-date: "2026-11-21"
+title: 'Best Stoicism Books for Emotional Control 2026: Master Your Reactions'
+description: >-
+  The best stoicism and emotional self-mastery books in 2026. From Marcus
+  Aurelius to modern applied stoicism — practical books that teach you to
+  stop...
+date: '2026-11-21'
 ---
 
 # Best Stoicism Books for Emotional Control 2026: Master Your Reactions

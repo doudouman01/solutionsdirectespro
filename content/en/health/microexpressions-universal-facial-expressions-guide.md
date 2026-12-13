@@ -1,7 +1,11 @@
 ---
-title: "Microexpressions: How to Read the 7 Universal Facial Expressions in Under a Second"
-description: "Master the science of microexpressions — the involuntary facial expressions that reveal hidden emotions in 1/25th of a second. Based on Paul Ekman's FACS research and universality studies."
-date: "2026-10-26"
+title: >-
+  Microexpressions: How to Read the 7 Universal Facial Expressions in Under a
+  Second
+description: >-
+  Master the science of microexpressions — the involuntary facial expressions
+  that reveal hidden emotions in 1/25th of a second. Based on Paul Ekman's...
+date: '2026-10-26'
 ---
 
 # Microexpressions: How to Read the 7 Universal Facial Expressions in Under a Second

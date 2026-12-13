@@ -1,7 +1,11 @@
 ---
-title: "Burnout en 2026 : reconnaître les signes, prévenir l'épuisement et se reconstruire durablement"
-description: "55 % des salariés français sont en suspicion de burnout. Découvrez les signaux d'alerte, les stratégies de prévention et les clés pour se reconstruire après un épuisement professionnel."
-date: "2026-11-29"
+title: >-
+  Burnout en 2026 : reconnaître les signes, prévenir l'épuisement et se
+  reconstruire durablement
+description: >-
+  55 % des salariés français sont en suspicion de burnout. Découvrez les signaux
+  d'alerte, les stratégies de prévention et les clés pour se reconstruire...
+date: '2026-11-29'
 ---
 
 # Burnout en 2026 : reconnaître les signes, prévenir l'épuisement et se reconstruire durablement

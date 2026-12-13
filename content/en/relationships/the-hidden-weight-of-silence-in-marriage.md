@@ -1,7 +1,9 @@
 ---
-title: "The Hidden Weight of Silence in Marriage: Why Women Stay and What It Costs"
-description: "Emotional silence in marriage affects 1 in 3 women in the U.S. Here's what the research says about why women stay in unhappy marriages, the physical toll of chronic hypervigilance, and how silence passes to the next generation."
-date: "2026-08-31"
+title: 'The Hidden Weight of Silence in Marriage: Why Women Stay and What It Costs'
+description: >-
+  Emotional silence in marriage affects 1 in 3 women in the U.S. Here's what the
+  research says about why women stay in unhappy marriages, the physical...
+date: '2026-08-31'
 ---
 
 # The Hidden Weight of Silence in Marriage: Why Women Stay and What It Costs

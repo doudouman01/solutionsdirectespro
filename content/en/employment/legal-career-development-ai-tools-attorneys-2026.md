@@ -1,7 +1,12 @@
 ---
-title: "Legal Career Development with AI: How Attorneys Build Stronger Practices, Win More Clients, and Advance Faster"
-description: "How lawyers use AI for business development, client acquisition, CLE preparation, thought leadership, networking, and career advancement. A practical guide for associates, partners, and solo practitioners."
-date: "2026-11-24"
+title: >-
+  Legal Career Development with AI: How Attorneys Build Stronger Practices, Win
+  More Clients, and Advance Faster
+description: >-
+  How lawyers use AI for business development, client acquisition, CLE
+  preparation, thought leadership, networking, and career advancement. A
+  practical...
+date: '2026-11-24'
 ---
 
 # Legal Career Development with AI: How Attorneys Build Stronger Practices, Win More Clients, and Advance Faster

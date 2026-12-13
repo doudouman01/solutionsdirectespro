@@ -1,7 +1,9 @@
 ---
-title: "Academie de magie et romance : les 15 meilleurs livres a devorer"
-description: "Les meilleurs livres d'academie de magie avec romance — dark academia, ecoles de sorciers, rivalites et tensions romantiques. Guide complet par ambiance et niveau de romance."
-date: "2026-11-07"
+title: 'Academie de magie et romance : les 15 meilleurs livres a devorer'
+description: >-
+  Les meilleurs livres d'academie de magie avec romance — dark academia, ecoles
+  de sorciers, rivalites et tensions romantiques. Guide complet par...
+date: '2026-11-07'
 ---
 
 # Académie de magie et romance : les 15 meilleurs livres à dévorer

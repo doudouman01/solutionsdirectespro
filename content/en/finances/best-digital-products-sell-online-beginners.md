@@ -1,7 +1,10 @@
 ---
-title: "7 Digital Products That Beginners Can Build and Sell This Month"
-description: "Not sure what to create? These seven digital product types are beginner-friendly, low-cost to produce, and already proven to sell on platforms like Gumroad and Etsy."
-date: "2026-10-04"
+title: 7 Digital Products That Beginners Can Build and Sell This Month
+description: >-
+  Not sure what to create? These seven digital product types are
+  beginner-friendly, low-cost to produce, and already proven to sell on
+  platforms like...
+date: '2026-10-04'
 ---
 
 # 7 Digital Products That Beginners Can Build and Sell This Month

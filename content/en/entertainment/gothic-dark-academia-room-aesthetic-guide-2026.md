@@ -1,7 +1,10 @@
 ---
-title: "How to Create the Perfect Gothic Dark Academia Room Aesthetic in 2026"
-description: "Transform your space with the gothic dark academia aesthetic. A complete room-by-room guide to moody color palettes, vintage furniture, bookish decor, and scholarly atmosphere on any budget."
-date: "2026-10-24"
+title: How to Create the Perfect Gothic Dark Academia Room Aesthetic in 2026
+description: >-
+  Transform your space with the gothic dark academia aesthetic. A complete
+  room-by-room guide to moody color palettes, vintage furniture, bookish
+  decor...
+date: '2026-10-24'
 ---
 
 # How to Create the Perfect Gothic Dark Academia Room Aesthetic in 2026

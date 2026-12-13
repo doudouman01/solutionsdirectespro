@@ -1,7 +1,11 @@
 ---
-title: "A Amazonia na Ficcao Brasileira: A Floresta como Personagem, Misterio e Destino"
-description: "Descubra os melhores livros ambientados na Amazonia brasileira. Da ficcao literaria ao thriller, a floresta como protagonista silenciosa que guarda segredos milenares."
-date: "2026-11-13"
+title: >-
+  A Amazonia na Ficcao Brasileira: A Floresta como Personagem, Misterio e
+  Destino
+description: >-
+  Descubra os melhores livros ambientados na Amazonia brasileira. Da ficcao
+  literaria ao thriller, a floresta como protagonista silenciosa que guarda...
+date: '2026-11-13'
 ---
 
 # A Amazônia na Ficção Brasileira: A Floresta como Personagem, Mistério e Destino

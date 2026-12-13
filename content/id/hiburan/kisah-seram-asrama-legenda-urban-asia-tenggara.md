@@ -1,7 +1,9 @@
 ---
-title: "Kisah Seram Asrama dan Legenda Urban Asia Tenggara: Novel yang Menghantui"
-description: "Jelajahi kisah seram asrama, kos, dan legenda urban paling menakutkan di Asia Tenggara — dari cerita nyata hingga novel horor yang terinspirasi tempat-tempat berhantu."
-date: "2026-10-27"
+title: 'Kisah Seram Asrama dan Legenda Urban Asia Tenggara: Novel yang Menghantui'
+description: >-
+  Jelajahi kisah seram asrama, kos, dan legenda urban paling menakutkan di Asia
+  Tenggara — dari cerita nyata hingga novel horor yang terinspirasi...
+date: '2026-10-27'
 ---
 
 # Kisah Seram Asrama dan Legenda Urban Asia Tenggara: Novel yang Menghantui

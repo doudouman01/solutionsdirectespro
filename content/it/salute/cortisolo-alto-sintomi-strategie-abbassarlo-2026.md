@@ -1,7 +1,9 @@
 ---
-title: "Cortisolo alto: sintomi da non ignorare e strategie naturali per abbassarlo"
-description: "Un lavoratore italiano su tre soffre di stress e burnout. Scopri i segnali del cortisolo alto e le strategie scientifiche per ritrovare l'equilibrio nel 2026."
-date: "2026-11-29"
+title: 'Cortisolo alto: sintomi da non ignorare e strategie naturali per abbassarlo'
+description: >-
+  Un lavoratore italiano su tre soffre di stress e burnout. Scopri i segnali del
+  cortisolo alto e le strategie scientifiche per ritrovare l'equilibrio...
+date: '2026-11-29'
 ---
 
 # Cortisolo alto: sintomi da non ignorare e strategie naturali per abbassarlo

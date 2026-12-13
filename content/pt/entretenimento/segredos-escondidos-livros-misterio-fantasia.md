@@ -1,7 +1,9 @@
 ---
-title: "Segredos Escondidos na Ficcao: Livros Onde Uma Unica Descoberta Muda Tudo"
-description: "De O Codigo Da Vinci a Harry Potter, os melhores livros onde um segredo antigo transforma a realidade. Descubra por que amamos historias onde uma unica revelacao destroi tudo o que acreditavamos."
-date: "2026-11-13"
+title: 'Segredos Escondidos na Ficcao: Livros Onde Uma Unica Descoberta Muda Tudo'
+description: >-
+  De O Codigo Da Vinci a Harry Potter, os melhores livros onde um segredo antigo
+  transforma a realidade. Descubra por que amamos historias onde uma unica...
+date: '2026-11-13'
 ---
 
 # Segredos Escondidos na Ficção: Livros Onde Uma Única Descoberta Muda Tudo

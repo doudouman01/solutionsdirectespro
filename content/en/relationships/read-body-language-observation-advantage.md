@@ -1,7 +1,11 @@
 ---
-title: "How to Read Body Language Like a Strategist: The Observation Advantage That Changes Everything"
-description: "Learn how to read body language as a strategic skill — not just science, but a power tool. The Law of Observation teaches you to decode micro-expressions, gestures, posture, and voice tone to gain a decisive advantage in negotiations, relationships, and leadership."
-date: "2026-10-26"
+title: >-
+  How to Read Body Language Like a Strategist: The Observation Advantage That
+  Changes Everything
+description: >-
+  Learn how to read body language as a strategic skill — not just science, but a
+  power tool. The Law of Observation teaches you to decode...
+date: '2026-10-26'
 ---
 
 # How to Read Body Language Like a Strategist: The Observation Advantage That Changes Everything

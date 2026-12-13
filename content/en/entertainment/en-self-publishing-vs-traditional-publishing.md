@@ -1,7 +1,11 @@
 ---
-title: "Self-Publishing vs Traditional Publishing: Which Path Is Right for You in 2026?"
-description: "The publishing landscape has changed forever. Here is an honest, data-driven comparison of self-publishing and traditional publishing — covering money, control, speed, and career sustainability — so you can choose the right path for your goals."
-date: "2026-09-10"
+title: >-
+  Self-Publishing vs Traditional Publishing: Which Path Is Right for You in
+  2026?
+description: >-
+  The publishing landscape has changed forever. Here is an honest, data-driven
+  comparison of self-publishing and traditional publishing — covering money...
+date: '2026-09-10'
 ---
 
 # Self-Publishing vs Traditional Publishing: Which Path Is Right for You in 2026?

@@ -1,7 +1,9 @@
 ---
-title: "AI Compliance for Financial Advisors: Navigating SEC and FINRA Requirements"
-description: "A practical compliance guide for financial advisors using AI tools like ChatGPT. Covers SEC marketing rules, FINRA supervisory requirements, record-keeping obligations, and how to build an AI policy that keeps your practice audit-ready."
-date: "2026-10-26"
+title: 'AI Compliance for Financial Advisors: Navigating SEC and FINRA Requirements'
+description: >-
+  A practical compliance guide for financial advisors using AI tools like
+  ChatGPT. Covers SEC marketing rules, FINRA supervisory requirements...
+date: '2026-10-26'
 ---
 
 # AI Compliance for Financial Advisors: Navigating SEC and FINRA Requirements

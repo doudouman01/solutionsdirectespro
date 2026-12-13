@@ -1,7 +1,9 @@
 ---
-title: "10 conseils pour réussir votre entretien d'embauche"
-description: "Les recruteurs décident dans les 7 premières minutes. Voici 10 conseils concrets pour préparer, réussir et assurer le suivi de votre entretien d'embauche, avec les données de la recherche en recrutement."
-date: "2026-08-31"
+title: 10 conseils pour réussir votre entretien d'embauche
+description: >-
+  Les recruteurs décident dans les 7 premières minutes. Voici 10 conseils
+  concrets pour préparer, réussir et assurer le suivi de votre entretien...
+date: '2026-08-31'
 ---
 
 # 10 conseils pour réussir votre entretien d'embauche

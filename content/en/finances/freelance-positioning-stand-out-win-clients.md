@@ -1,7 +1,9 @@
 ---
-title: "How to Position Yourself as a Premium Freelancer and Attract Better Clients"
-description: "Competing on price attracts budget clients. Competing on positioning attracts the ones who pay well, respect timelines, and come back for more. Here is how to shift the playing field."
-date: "2026-10-04"
+title: How to Position Yourself as a Premium Freelancer and Attract Better Clients
+description: >-
+  Competing on price attracts budget clients. Competing on positioning attracts
+  the ones who pay well, respect timelines, and come back for more. Here is...
+date: '2026-10-04'
 ---
 
 # How to Position Yourself as a Premium Freelancer and Attract Better Clients

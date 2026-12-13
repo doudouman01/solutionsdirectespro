@@ -1,7 +1,9 @@
 ---
-title: "Cortisol and Weight Gain After 40: How Stress Is Making You Fat"
-description: "Cortisol — the stress hormone — directly targets belly fat storage, and women over 40 are especially vulnerable. Learn how the stress-cortisol-fat cycle works and 6 proven strategies to break it."
-date: "2026-11-27"
+title: 'Cortisol and Weight Gain After 40: How Stress Is Making You Fat'
+description: >-
+  Cortisol — the stress hormone — directly targets belly fat storage, and women
+  over 40 are especially vulnerable. Learn how the stress-cortisol-fat...
+date: '2026-11-27'
 ---
 
 # Cortisol and Weight Gain After 40: How Stress Is Making You Fat

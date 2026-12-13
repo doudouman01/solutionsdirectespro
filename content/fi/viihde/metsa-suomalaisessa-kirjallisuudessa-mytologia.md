@@ -1,7 +1,11 @@
 ---
-title: "Metsa suomalaisessa kirjallisuudessa ja mytologiassa: Kalevalasta nykyfantasiaan"
-description: "Miten metsa on muovannut suomalaista kirjallisuutta Kalevalasta nykykauhun? Tapio, Mielikki, metsanpeitto ja metsanvaki - suomalainen metsamytologia elaa kirjallisuudessa."
-date: "2026-11-14"
+title: >-
+  Metsa suomalaisessa kirjallisuudessa ja mytologiassa: Kalevalasta
+  nykyfantasiaan
+description: >-
+  Miten metsa on muovannut suomalaista kirjallisuutta Kalevalasta nykykauhun?
+  Tapio, Mielikki, metsanpeitto ja metsanvaki - suomalainen metsamytologia...
+date: '2026-11-14'
 ---
 
 # Metsä suomalaisessa kirjallisuudessa ja mytologiassa: Kalevalasta nykyfantasiaan

@@ -1,7 +1,11 @@
 ---
-title: "Emotional Eating After 40: How to Break the Cycle Without Willpower, Restriction, or Guilt"
-description: "Why emotional eating intensifies after 40, the hormonal and psychological drivers behind it, and practical strategies to break the pattern. Covers stress eating, comfort food cravings, binge-restrict cycles, and building a healthier relationship with food."
-date: "2026-12-01"
+title: >-
+  Emotional Eating After 40: How to Break the Cycle Without Willpower,
+  Restriction, or Guilt
+description: >-
+  Why emotional eating intensifies after 40, the hormonal and psychological
+  drivers behind it, and practical strategies to break the pattern. Covers...
+date: '2026-12-01'
 ---
 
 # Emotional Eating After 40: How to Break the Cycle Without Willpower, Restriction, or Guilt

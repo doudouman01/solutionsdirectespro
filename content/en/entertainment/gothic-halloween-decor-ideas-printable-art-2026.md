@@ -1,7 +1,11 @@
 ---
-title: "Gothic Halloween Decor Ideas 2026: Dark and Elegant Printable Art for a Hauntingly Beautiful Home"
-description: "Explore gothic Halloween decor ideas for 2026. Dark, elegant printable wall art sets - haunted mansions, skulls, headless horseman and atmospheric prints for a sophisticated Halloween aesthetic."
-date: "2026-10-24"
+title: >-
+  Gothic Halloween Decor Ideas 2026: Dark and Elegant Printable Art for a
+  Hauntingly Beautiful Home
+description: >-
+  Explore gothic Halloween decor ideas for 2026. Dark, elegant printable wall
+  art sets - haunted mansions, skulls, headless horseman and atmospheric...
+date: '2026-10-24'
 ---
 
 # Gothic Halloween Decor Ideas 2026: Dark and Elegant Printable Art for a Hauntingly Beautiful Home

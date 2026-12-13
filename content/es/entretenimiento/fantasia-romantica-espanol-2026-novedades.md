@@ -1,7 +1,10 @@
 ---
-title: "Fantasia Romantica en Espanol 2026: Las Novedades Que No Te Puedes Perder"
-description: "El romantasy en espanol esta explotando en 2026. Descubre las mejores novedades de fantasia romantica escritas originalmente en espanol, los tropos que dominan BookTok y por que La Ladrona de Estrellas es la obsesion del momento."
-date: "2026-11-13"
+title: 'Fantasia Romantica en Espanol 2026: Las Novedades Que No Te Puedes Perder'
+description: >-
+  El romantasy en espanol esta explotando en 2026. Descubre las mejores
+  novedades de fantasia romantica escritas originalmente en espanol, los tropos
+  que...
+date: '2026-11-13'
 ---
 
 # Fantasía Romántica en Español 2026: Las Novedades Que No Te Puedes Perder

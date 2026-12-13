@@ -1,7 +1,9 @@
 ---
-title: "Best ChatGPT Prompts for Financial Advisors: 20 Ready-to-Use Templates"
-description: "20 copy-paste ChatGPT prompts built for financial advisors — covering client communication, financial planning, marketing, compliance documentation, and practice management. All designed with SEC/FINRA compliance in mind."
-date: "2026-10-26"
+title: 'Best ChatGPT Prompts for Financial Advisors: 20 Ready-to-Use Templates'
+description: >-
+  20 copy-paste ChatGPT prompts built for financial advisors — covering client
+  communication, financial planning, marketing, compliance documentation...
+date: '2026-10-26'
 ---
 
 # Best ChatGPT Prompts for Financial Advisors: 20 Ready-to-Use Templates

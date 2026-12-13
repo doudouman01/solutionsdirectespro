@@ -1,7 +1,9 @@
 ---
-title: "Paranormal romance in italiano: i migliori libri del genere nel 2026"
-description: "Patti soprannaturali, amori proibiti tra mondi diversi, connessioni che sfidano la morte — la paranormal romance torna alla grande. I titoli da non perdere."
-date: "2026-11-29"
+title: 'Paranormal romance in italiano: i migliori libri del genere nel 2026'
+description: >-
+  Patti soprannaturali, amori proibiti tra mondi diversi, connessioni che
+  sfidano la morte — la paranormal romance torna alla grande. I titoli da non...
+date: '2026-11-29'
 ---
 
 # Paranormal romance in italiano: i migliori libri del genere nel 2026

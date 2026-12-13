@@ -1,7 +1,9 @@
 ---
-title: "How to Build a Repeatable AI Automation System for Your Business"
-description: "Individual AI tricks save minutes. A connected automation system saves entire workdays. Here is how to design, build, and maintain one that runs your operations on autopilot."
-date: "2026-10-04"
+title: How to Build a Repeatable AI Automation System for Your Business
+description: >-
+  Individual AI tricks save minutes. A connected automation system saves entire
+  workdays. Here is how to design, build, and maintain one that runs your...
+date: '2026-10-04'
 ---
 
 # How to Build a Repeatable AI Automation System for Your Business

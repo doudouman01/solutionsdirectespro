@@ -1,7 +1,9 @@
 ---
-title: "Signature Christmas Drinks: Create Your Holiday Cocktail Tradition"
-description: "Why every household needs a signature Christmas cocktail — and how to create, name, and perfect yours. From choosing a base spirit to building family tradition around a single festive drink."
-date: "2026-10-01"
+title: 'Signature Christmas Drinks: Create Your Holiday Cocktail Tradition'
+description: >-
+  Why every household needs a signature Christmas cocktail — and how to create,
+  name, and perfect yours. From choosing a base spirit to building family...
+date: '2026-10-01'
 ---
 
 # Signature Christmas Drinks: Create Your Holiday Cocktail Tradition

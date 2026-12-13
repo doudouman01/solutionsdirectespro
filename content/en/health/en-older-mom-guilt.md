@@ -1,7 +1,9 @@
 ---
-title: "Older Mom Guilt: Why You Feel Like You're Already Behind (And Why You're Not)"
-description: "87% of mothers over 35 report age-related guilt, yet research shows older mothers raise children with better outcomes. Here's where the guilt comes from and how to let it go."
-date: "2026-08-31"
+title: 'Older Mom Guilt: Why You Feel Like You''re Already Behind (And Why You''re Not)'
+description: >-
+  87% of mothers over 35 report age-related guilt, yet research shows older
+  mothers raise children with better outcomes. Here's where the guilt comes...
+date: '2026-08-31'
 ---
 
 # Older Mom Guilt: Why You Feel Like You're Already Behind (And Why You're Not)

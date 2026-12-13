@@ -1,7 +1,10 @@
 ---
-title: "Best ADHD Planners and Tools 2026: Practical Systems That Actually Work"
-description: "The best ADHD planners, dopamine tools, and brain dump systems for 2026. Tested systems designed for neurodivergent brains — not generic productivity advice."
-date: "2026-11-21"
+title: 'Best ADHD Planners and Tools 2026: Practical Systems That Actually Work'
+description: >-
+  The best ADHD planners, dopamine tools, and brain dump systems for 2026.
+  Tested systems designed for neurodivergent brains — not generic
+  productivity...
+date: '2026-11-21'
 ---
 
 # Best ADHD Planners and Tools 2026: Practical Systems That Actually Work

@@ -1,7 +1,9 @@
 ---
-title: "Paranormal Romance Tropes: Why Readers Are Completely Obsessed"
-description: "Explore the most addictive paranormal romance tropes — fated mates, forbidden bonds, enemies-to-lovers, and more. Understand why these story patterns captivate millions of readers worldwide."
-date: "2026-11-05"
+title: 'Paranormal Romance Tropes: Why Readers Are Completely Obsessed'
+description: >-
+  Explore the most addictive paranormal romance tropes — fated mates, forbidden
+  bonds, enemies-to-lovers, and more. Understand why these story patterns...
+date: '2026-11-05'
 ---
 
 # Paranormal Romance Tropes: Why Readers Are Completely Obsessed

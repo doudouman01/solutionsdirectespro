@@ -1,7 +1,9 @@
 ---
-title: "Strigoi în Literatura Română: Mit, Legendă și Ficțiune Modernă"
-description: "O explorare fascinantă a strigoiului în literatura română — de la mitologia străveche la ficțiunea contemporană. Cum a evoluat cel mai temut personaj al folclorului românesc."
-date: "2026-10-27"
+title: 'Strigoi în Literatura Română: Mit, Legendă și Ficțiune Modernă'
+description: >-
+  O explorare fascinantă a strigoiului în literatura română — de la mitologia
+  străveche la ficțiunea contemporană. Cum a evoluat cel mai temut personaj...
+date: '2026-10-27'
 ---
 
 # Strigoi în Literatura Română: Mit, Legendă și Ficțiune Modernă

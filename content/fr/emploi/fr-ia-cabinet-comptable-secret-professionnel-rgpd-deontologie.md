@@ -1,7 +1,9 @@
 ---
-title: "IA en Cabinet Comptable : Secret Professionnel, RGPD et Deontologie"
-description: "Guide complet sur l'utilisation ethique et legale de l'IA en cabinet comptable. Secret professionnel, protection des donnees clients, RGPD, responsabilite de l'expert-comptable et recommandations de l'Ordre : cadre pratique pour une integration conforme."
-date: "2026-09-17"
+title: 'IA en Cabinet Comptable : Secret Professionnel, RGPD et Deontologie'
+description: >-
+  Guide complet sur l'utilisation ethique et legale de l'IA en cabinet
+  comptable. Secret professionnel, protection des donnees clients, RGPD...
+date: '2026-09-17'
 ---
 
 # IA en Cabinet Comptable : Secret Professionnel, RGPD et Déontologie

@@ -1,7 +1,11 @@
 ---
-title: "How to Host a Supernatural-Themed Dinner Party That Your Guests Will Never Forget"
-description: "A complete guide to hosting a gothic, supernatural-themed dinner party with themed cocktails, atmospheric decor, spooky activities, and menus that set the perfect eerie mood."
-date: "2026-11-07"
+title: >-
+  How to Host a Supernatural-Themed Dinner Party That Your Guests Will Never
+  Forget
+description: >-
+  A complete guide to hosting a gothic, supernatural-themed dinner party with
+  themed cocktails, atmospheric decor, spooky activities, and menus that set...
+date: '2026-11-07'
 ---
 
 # How to Host a Supernatural-Themed Dinner Party That Your Guests Will Never Forget

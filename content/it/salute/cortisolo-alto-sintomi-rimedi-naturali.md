@@ -1,7 +1,10 @@
 ---
-title: "Cortisolo alto: sintomi, cause e rimedi naturali per ridurlo"
-description: "Il 75 % degli adulti sperimenta stress cronico, e il cortisolo elevato è collegato a grasso addominale, insonnia e immunodeficienza. Ecco i sintomi, le cause e 7 rimedi naturali basati sulla scienza."
-date: "2026-08-31"
+title: 'Cortisolo alto: sintomi, cause e rimedi naturali per ridurlo'
+description: >-
+  Il 75 % degli adulti sperimenta stress cronico, e il cortisolo elevato è
+  collegato a grasso addominale, insonnia e immunodeficienza. Ecco i sintomi,
+  le...
+date: '2026-08-31'
 ---
 
 # Cortisolo alto: sintomi, cause e rimedi naturali per ridurlo

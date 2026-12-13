@@ -1,7 +1,10 @@
 ---
-title: "Romantasy: El Genero que Esta Conquistando Latinoamerica en 2026"
-description: "Descubre que es el romantasy, por que arrasa en BookTok y cuales son las mejores novelas de romance y fantasia en espanol. La nueva ola latinoamericana que mezcla mitologia inca, azteca y caribena con historias de amor epicas."
-date: "2026-11-13"
+title: 'Romantasy: El Genero que Esta Conquistando Latinoamerica en 2026'
+description: >-
+  Descubre que es el romantasy, por que arrasa en BookTok y cuales son las
+  mejores novelas de romance y fantasia en espanol. La nueva ola
+  latinoamericana...
+date: '2026-11-13'
 ---
 
 # Romantasy: El Género que Está Conquistando Latinoamérica en 2026

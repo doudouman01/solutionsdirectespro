@@ -1,7 +1,11 @@
 ---
-title: "Halloween Coloring Pages for Toddlers: How to Choose Pages Young Children Can Actually Finish"
-description: "What makes a Halloween coloring page appropriate for toddlers and young preschoolers. How bold outlines, simple shapes, and kawaii designs help children ages 3-4 build motor skills and confidence."
-date: "2026-10-03"
+title: >-
+  Halloween Coloring Pages for Toddlers: How to Choose Pages Young Children Can
+  Actually Finish
+description: >-
+  What makes a Halloween coloring page appropriate for toddlers and young
+  preschoolers. How bold outlines, simple shapes, and kawaii designs help...
+date: '2026-10-03'
 ---
 
 # Halloween Coloring Pages for Toddlers: How to Choose Pages Young Children Can Actually Finish

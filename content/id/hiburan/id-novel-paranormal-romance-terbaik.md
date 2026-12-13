@@ -1,7 +1,9 @@
 ---
-title: "Novel Paranormal Romance Terbaik: Kisah Cinta yang Melampaui Batas Dunia"
-description: "Paranormal romance menggabungkan ketegangan cinta dengan kekuatan supernatural — menghasilkan cerita yang lebih intens, lebih berbahaya, dan lebih tak terlupakan dari romance biasa. Inilah mengapa genre ini terus mendominasi."
-date: "2026-09-10"
+title: 'Novel Paranormal Romance Terbaik: Kisah Cinta yang Melampaui Batas Dunia'
+description: >-
+  Paranormal romance menggabungkan ketegangan cinta dengan kekuatan supernatural
+  — menghasilkan cerita yang lebih intens, lebih berbahaya, dan lebih tak...
+date: '2026-09-10'
 ---
 
 # Novel Paranormal Romance Terbaik: Kisah Cinta yang Melampaui Batas Dunia

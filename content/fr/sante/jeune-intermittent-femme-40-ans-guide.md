@@ -1,7 +1,11 @@
 ---
-title: "Jeune intermittent apres 40 ans : pourquoi le 16/8 ne marche pas pour les femmes"
-description: "Le jeune intermittent classique 16/8 peut nuire aux femmes de plus de 40 ans. Decouvrez pourquoi et comment adapter la methode a vos hormones, votre metabolisme et votre age."
-date: "2026-11-27"
+title: >-
+  Jeune intermittent apres 40 ans : pourquoi le 16/8 ne marche pas pour les
+  femmes
+description: >-
+  Le jeune intermittent classique 16/8 peut nuire aux femmes de plus de 40 ans.
+  Decouvrez pourquoi et comment adapter la methode a vos hormones, votre...
+date: '2026-11-27'
 ---
 
 # Jeûne intermittent après 40 ans : pourquoi le 16/8 ne marche pas pour les femmes

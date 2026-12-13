@@ -1,7 +1,10 @@
 ---
-title: "Self-Publishing on Amazon KDP: The Complete Guide for 2026"
-description: "From manuscript to first sale — everything you need to know about self-publishing on Amazon KDP in 2026. Keywords, covers, pricing, marketing, and mistakes to avoid."
-date: "2026-11-29"
+title: 'Self-Publishing on Amazon KDP: The Complete Guide for 2026'
+description: >-
+  From manuscript to first sale — everything you need to know about
+  self-publishing on Amazon KDP in 2026. Keywords, covers, pricing, marketing,
+  and...
+date: '2026-11-29'
 ---
 
 # Self-Publishing on Amazon KDP: The Complete Guide for 2026

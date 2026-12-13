@@ -1,7 +1,9 @@
 ---
-title: "27 Digital Product Ideas That Actually Generate Passive Income in 2026"
-description: "Proven digital product ideas organized by effort, income potential, and best platform. Real examples from creators earning $500 to $10,000+ per month selling digital products online."
-date: "2026-11-05"
+title: 27 Digital Product Ideas That Actually Generate Passive Income in 2026
+description: >-
+  Proven digital product ideas organized by effort, income potential, and best
+  platform. Real examples from creators earning $500 to $10,000+ per month...
+date: '2026-11-05'
 ---
 
 # 27 Digital Product Ideas That Actually Generate Passive Income in 2026

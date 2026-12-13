@@ -134,4 +134,4 @@ Set out recycling bags and trash bags before the party. At the end of the night,
 
 Want a complete recipe book for your holiday entertaining? The Christmas Cocktail Bible features dozens of signature cocktails, batch recipes, non-alcoholic alternatives, and food pairing guides for the entire season.
 
-**[>>> Get the guide: The Christmas Cocktail Bible <<<](/boutique/en/christmas-cocktail-bible)**
+**[>>> Get the guide: The Christmas Cocktail Bible <<<](/boutique/en/the-christmas-cocktail-bible)**

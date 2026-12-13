@@ -1,7 +1,12 @@
 ---
-title: "Best Dark Psychology Books 2026: 10 Books That Actually Teach You to Defend Yourself"
-description: "The definitive ranking of the best dark psychology books in 2026. From manipulation detection to persuasion science and emotional self-defense — these are the books worth reading."
-date: "2026-11-21"
+title: >-
+  Best Dark Psychology Books 2026: 10 Books That Actually Teach You to Defend
+  Yourself
+description: >-
+  The definitive ranking of the best dark psychology books in 2026. From
+  manipulation detection to persuasion science and emotional self-defense —
+  these...
+date: '2026-11-21'
 ---
 
 # Best Dark Psychology Books 2026: 10 Books That Actually Teach You to Defend Yourself

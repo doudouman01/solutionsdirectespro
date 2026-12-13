@@ -1,7 +1,11 @@
 ---
-title: "Vahvat naisetsivat suomalaisessa rikoskirjallisuudessa: Maria Kalliosta Mira Korhoseen"
-description: "Suomalaisen rikoskirjallisuuden naisetsivat eivat ole supersankareita. He ovat vasyneita, itsepintaisia ja todellisia. Tutustu perinteeseen Lehtolaisen Maria Kalliosta Jaan alla -romaanin Mira Korhoseen."
-date: "2026-11-13"
+title: >-
+  Vahvat naisetsivat suomalaisessa rikoskirjallisuudessa: Maria Kalliosta Mira
+  Korhoseen
+description: >-
+  Suomalaisen rikoskirjallisuuden naisetsivat eivat ole supersankareita. He ovat
+  vasyneita, itsepintaisia ja todellisia. Tutustu perinteeseen Lehtolaisen...
+date: '2026-11-13'
 ---
 
 # Vahvat naisetsivät suomalaisessa rikoskirjallisuudessa: Maria Kalliosta Mira Korhoseen

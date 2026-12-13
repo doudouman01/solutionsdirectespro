@@ -1,7 +1,11 @@
 ---
-title: "E-Discovery and AI: How Document Review Is Being Transformed by Artificial Intelligence in 2026"
-description: "How AI is revolutionizing e-discovery document review — reducing costs by 70%, improving accuracy, and transforming litigation strategy. Covers TAR, predictive coding, privilege review, and proportionality analysis."
-date: "2026-11-24"
+title: >-
+  E-Discovery and AI: How Document Review Is Being Transformed by Artificial
+  Intelligence in 2026
+description: >-
+  How AI is revolutionizing e-discovery document review — reducing costs by 70%,
+  improving accuracy, and transforming litigation strategy. Covers TAR...
+date: '2026-11-24'
 ---
 
 # E-Discovery and AI: How Document Review Is Being Transformed by Artificial Intelligence in 2026

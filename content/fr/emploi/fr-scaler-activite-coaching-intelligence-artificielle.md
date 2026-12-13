@@ -1,7 +1,9 @@
 ---
-title: "Scaler son Activite de Coaching grace a l'Intelligence Artificielle"
-description: "Comment utiliser l'intelligence artificielle pour developper et scaler votre activite de coaching au-dela de l'accompagnement individuel. Programmes de groupe, formations en ligne, offres passives et strategies de croissance assistees par l'IA."
-date: "2026-09-17"
+title: Scaler son Activite de Coaching grace a l'Intelligence Artificielle
+description: >-
+  Comment utiliser l'intelligence artificielle pour developper et scaler votre
+  activite de coaching au-dela de l'accompagnement individuel. Programmes de...
+date: '2026-09-17'
 ---
 
 # Scaler son Activité de Coaching grâce à l'Intelligence Artificielle

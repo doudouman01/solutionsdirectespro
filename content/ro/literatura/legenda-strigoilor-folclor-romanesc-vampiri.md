@@ -1,10 +1,14 @@
 ---
-title: "Legenda Strigoilor - Folclorul Romanesc vs. Miturile Occidentale despre Vampiri"
-description: "Strigoi vii si strigoi morti, ritualuri de protectie, semne ale revenirii -- descopera adevarata legenda a strigoilor din folclorul romanesc si cum difera radical de vampirii lui Bram Stoker si Hollywood."
-date: "2026-11-14"
-category: "literatura"
-slug: "legenda-strigoilor-folclor-romanesc-vampiri"
-lang: "ro"
+title: >-
+  Legenda Strigoilor - Folclorul Romanesc vs. Miturile Occidentale despre
+  Vampiri
+description: >-
+  Strigoi vii si strigoi morti, ritualuri de protectie, semne ale revenirii --
+  descopera adevarata legenda a strigoilor din folclorul romanesc si cum...
+date: '2026-11-14'
+category: literatura
+slug: legenda-strigoilor-folclor-romanesc-vampiri
+lang: ro
 ---
 
 # Legenda Strigoilor: Folclorul Românesc vs. Miturile Occidentale despre Vampiri

@@ -1,7 +1,11 @@
 ---
-title: "The 90-Day Weight Loss Plan for Women Over 40: A Week-by-Week Transformation Guide"
-description: "A structured 90-day weight loss plan designed for women over 40. Covers three phases — Foundation, Acceleration, Integration — with weekly goals for nutrition, exercise, sleep, and mindset. Science-backed, hormone-aware, and realistic."
-date: "2026-12-01"
+title: >-
+  The 90-Day Weight Loss Plan for Women Over 40: A Week-by-Week Transformation
+  Guide
+description: >-
+  A structured 90-day weight loss plan designed for women over 40. Covers three
+  phases — Foundation, Acceleration, Integration — with weekly goals for...
+date: '2026-12-01'
 ---
 
 # The 90-Day Weight Loss Plan for Women Over 40: A Week-by-Week Transformation Guide

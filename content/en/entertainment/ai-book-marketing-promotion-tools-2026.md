@@ -1,7 +1,9 @@
 ---
-title: "AI-Powered Book Marketing and Promotion Tools Every Author Needs in 2026"
-description: "The complete guide to AI book marketing tools in 2026 — from cover design to launch campaigns. Practical tools and strategies indie authors are using right now to sell more books."
-date: "2026-11-05"
+title: AI-Powered Book Marketing and Promotion Tools Every Author Needs in 2026
+description: >-
+  The complete guide to AI book marketing tools in 2026 — from cover design to
+  launch campaigns. Practical tools and strategies indie authors are using...
+date: '2026-11-05'
 ---
 
 # AI-Powered Book Marketing and Promotion Tools Every Author Needs in 2026

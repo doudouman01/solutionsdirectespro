@@ -1,7 +1,9 @@
 ---
-title: "Best Christmas Cocktail Recipes 2026: The Complete Holiday Entertaining Guide"
-description: "Discover the best Christmas cocktail recipes for 2026 - from classic hot toddies to elegant champagne cocktails. Hot, iced and non-alcoholic holiday drinks with pro hosting tips."
-date: "2026-10-24"
+title: 'Best Christmas Cocktail Recipes 2026: The Complete Holiday Entertaining Guide'
+description: >-
+  Discover the best Christmas cocktail recipes for 2026 - from classic hot
+  toddies to elegant champagne cocktails. Hot, iced and non-alcoholic holiday...
+date: '2026-10-24'
 ---
 
 # Best Christmas Cocktail Recipes 2026: The Complete Holiday Entertaining Guide
@@ -114,7 +116,7 @@ This Christmas, skip the stress. Pick your recipes, batch what you can, set up y
 
 **Related reads:**
 
-- [Signature Christmas Drinks You Can Master at Home](/articles/en/entertainment/signature-christmas-drinks-recipes-2026)
+- [Signature Christmas Drinks You Can Master at Home](/articles/en/relationships/signature-christmas-drinks-recipes-2026)
 - [Best Paranormal Romance Books 2026](/articles/en/entertainment/best-paranormal-romance-books-2026)
 
 ---

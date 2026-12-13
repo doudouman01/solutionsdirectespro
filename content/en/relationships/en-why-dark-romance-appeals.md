@@ -1,7 +1,11 @@
 ---
-title: "Why Dark Romance Is the Fastest-Growing Book Genre (And Why Readers Can't Stop)"
-description: "Dark romance sales grew 200% between 2020 and 2025. Here's the psychology behind the genre's explosion, why readers are drawn to morally complex love stories, and what defines the best dark romances."
-date: "2026-08-31"
+title: >-
+  Why Dark Romance Is the Fastest-Growing Book Genre (And Why Readers Can't
+  Stop)
+description: >-
+  Dark romance sales grew 200% between 2020 and 2025. Here's the psychology
+  behind the genre's explosion, why readers are drawn to morally complex love...
+date: '2026-08-31'
 ---
 
 # Why Dark Romance Is the Fastest-Growing Book Genre (And Why Readers Can't Stop)

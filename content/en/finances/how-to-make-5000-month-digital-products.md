@@ -1,7 +1,9 @@
 ---
-title: "From First Sale to $5,000 a Month Selling Digital Products"
-description: "Your first product earned a few dollars. Now what? This scaling roadmap shows how digital product sellers grow from pocket money to a real monthly income stream."
-date: "2026-10-04"
+title: 'From First Sale to $5,000 a Month Selling Digital Products'
+description: >-
+  Your first product earned a few dollars. Now what? This scaling roadmap shows
+  how digital product sellers grow from pocket money to a real monthly...
+date: '2026-10-04'
 ---
 
 # From First Sale to $5,000 a Month Selling Digital Products

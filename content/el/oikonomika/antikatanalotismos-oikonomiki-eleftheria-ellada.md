@@ -1,7 +1,11 @@
 ---
-title: "Antikatanalotismos kai Oikonomiki Eleftheria stin Ellada: Pos na Xodeyeis Ligotera kai na Zeis Perissotero"
-description: "Pos o minimalismos ginetai i kalyteri oikonomiki stratigiki stin Ellada tou 2026. Antikatanalotismos, exypnes agores, programma apotamiefsis kai oikonomiki eleftheria."
-date: "2026-11-14"
+title: >-
+  Antikatanalotismos kai Oikonomiki Eleftheria stin Ellada: Pos na Xodeyeis
+  Ligotera kai na Zeis Perissotero
+description: >-
+  Pos o minimalismos ginetai i kalyteri oikonomiki stratigiki stin Ellada tou
+  2026. Antikatanalotismos, exypnes agores, programma apotamiefsis kai...
+date: '2026-11-14'
 ---
 
 # Αντικαταναλωτισμός και Οικονομική Ελευθερία στην Ελλάδα: Πώς να Ξοδεύεις Λιγότερα και να Ζεις Περισσότερο

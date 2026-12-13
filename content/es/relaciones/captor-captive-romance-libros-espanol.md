@@ -1,7 +1,9 @@
 ---
-title: "Captor-Captive Romance: Cuando la Jaula Se Convierte en Hogar"
-description: "El romance de captor y cautiva explicado: por que funciona, que lo hace irresistible y cuales son las mejores novelas del genero en espanol. De la psicologia del tropo a los libros que no puedes soltar."
-date: "2026-11-13"
+title: 'Captor-Captive Romance: Cuando la Jaula Se Convierte en Hogar'
+description: >-
+  El romance de captor y cautiva explicado: por que funciona, que lo hace
+  irresistible y cuales son las mejores novelas del genero en espanol. De la...
+date: '2026-11-13'
 ---
 
 # Captor-Captive Romance: Cuando la Jaula Se Convierte en Hogar

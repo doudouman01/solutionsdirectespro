@@ -1,7 +1,10 @@
 ---
-title: "Cómo ahorrar dinero cada mes: 10 estrategias que realmente funcionan"
-description: "El hogar español medio puede ahorrar entre 2.000 y 4.000 euros al año optimizando gastos fijos y hábitos de consumo. Aquí tienes 10 estrategias con cifras concretas y respaldo científico."
-date: "2026-08-31"
+title: 'Cómo ahorrar dinero cada mes: 10 estrategias que realmente funcionan'
+description: >-
+  El hogar español medio puede ahorrar entre 2.000 y 4.000 euros al año
+  optimizando gastos fijos y hábitos de consumo. Aquí tienes 10 estrategias
+  con...
+date: '2026-08-31'
 ---
 
 # Cómo ahorrar dinero cada mes: 10 estrategias que realmente funcionan

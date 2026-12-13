@@ -1,7 +1,12 @@
 ---
-title: "AI for Immigration Lawyers: Streamlining Visa Petitions, Case Research, and Client Communication"
-description: "How immigration attorneys use AI for visa petition preparation, country condition research, case law updates, RFE responses, client communication in multiple languages, and practice efficiency. Practical guide with USCIS compliance."
-date: "2026-11-24"
+title: >-
+  AI for Immigration Lawyers: Streamlining Visa Petitions, Case Research, and
+  Client Communication
+description: >-
+  How immigration attorneys use AI for visa petition preparation, country
+  condition research, case law updates, RFE responses, client communication
+  in...
+date: '2026-11-24'
 ---
 
 # AI for Immigration Lawyers: Streamlining Visa Petitions, Case Research, and Client Communication

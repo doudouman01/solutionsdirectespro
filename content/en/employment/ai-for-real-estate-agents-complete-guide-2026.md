@@ -1,7 +1,12 @@
 ---
-title: "AI for Real Estate Agents: The Complete Guide to Dominating Your Market in 2026"
-description: "How real estate agents are using artificial intelligence to generate more leads, write better listings, close more deals, and scale their business. The complete 2026 guide with prompts, workflows, and compliance."
-date: "2026-11-14"
+title: >-
+  AI for Real Estate Agents: The Complete Guide to Dominating Your Market in
+  2026
+description: >-
+  How real estate agents are using artificial intelligence to generate more
+  leads, write better listings, close more deals, and scale their business.
+  The...
+date: '2026-11-14'
 ---
 
 # AI for Real Estate Agents: The Complete Guide to Dominating Your Market in 2026

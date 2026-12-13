@@ -1,7 +1,11 @@
 ---
-title: "De Bedste Danske Krimier og Spionromaner i 2026: Fra Adler-Olsen til en Ny Bolgae af Spaending"
-description: "Opdag de bedste danske krimier og spionromaner i 2026. Fra Jussi Adler-Olsens Afdeling Q til nye spaendingsromaner med PET-agenter, besaettelseshemmeligheder og oeers moerke fortid."
-date: "2026-11-14"
+title: >-
+  De Bedste Danske Krimier og Spionromaner i 2026: Fra Adler-Olsen til en Ny
+  Bolgae af Spaending
+description: >-
+  Opdag de bedste danske krimier og spionromaner i 2026. Fra Jussi Adler-Olsens
+  Afdeling Q til nye spaendingsromaner med PET-agenter...
+date: '2026-11-14'
 ---
 
 # De Bedste Danske Krimier og Spionromaner i 2026: Fra Adler-Olsen til en Ny Bølge af Spænding

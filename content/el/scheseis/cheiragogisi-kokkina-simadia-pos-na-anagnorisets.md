@@ -1,7 +1,9 @@
 ---
-title: "Cheiragogisi: 30 Kokkina Simadia pou Kapoios se Cheiragorei"
-description: "Pos na anagnorisets oti kapoios se cheiragorei. Ta 30 kokkina simadia, oi 5 typoi cheiragoron kai giati ta thymata den vlepoun tin alitheia -- me elliniko plaisio."
-date: "2026-11-14"
+title: 'Cheiragogisi: 30 Kokkina Simadia pou Kapoios se Cheiragorei'
+description: >-
+  Pos na anagnorisets oti kapoios se cheiragorei. Ta 30 kokkina simadia, oi 5
+  typoi cheiragoron kai giati ta thymata den vlepoun tin alitheia -- me...
+date: '2026-11-14'
 ---
 
 # Χειραγώγηση: 30 Κόκκινα Σημάδια ότι Κάποιος σε Χειραγωγεί

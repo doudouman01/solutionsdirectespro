@@ -1,7 +1,11 @@
 ---
-title: "Employee Retention Strategies That Actually Work in 2026: Data-Driven Approaches to Keep Your Best People"
-description: "Why employees leave and what HR professionals can do about it. Evidence-based retention strategies covering compensation, career development, management quality, flexibility, and AI-powered early warning systems."
-date: "2026-11-24"
+title: >-
+  Employee Retention Strategies That Actually Work in 2026: Data-Driven
+  Approaches to Keep Your Best People
+description: >-
+  Why employees leave and what HR professionals can do about it. Evidence-based
+  retention strategies covering compensation, career development...
+date: '2026-11-24'
 ---
 
 # Employee Retention Strategies That Actually Work in 2026: Data-Driven Approaches to Keep Your Best People

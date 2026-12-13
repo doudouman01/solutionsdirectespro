@@ -1,7 +1,9 @@
 ---
-title: "How to Raise Your Freelance Rates Without Losing Clients"
-description: "Knowing your rate should be higher is not the hard part. Communicating the increase to existing clients without damaging the relationship is. Here is the framework that makes rate conversations painless."
-date: "2026-10-04"
+title: How to Raise Your Freelance Rates Without Losing Clients
+description: >-
+  Knowing your rate should be higher is not the hard part. Communicating the
+  increase to existing clients without damaging the relationship is. Here is...
+date: '2026-10-04'
 ---
 
 # How to Raise Your Freelance Rates Without Losing Clients

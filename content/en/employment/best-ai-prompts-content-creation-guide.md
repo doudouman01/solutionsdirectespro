@@ -1,7 +1,9 @@
 ---
-title: "Best AI Prompts for Content Creation: 50+ Ready-to-Use Templates for 2026"
-description: "The ultimate collection of AI prompts for content creation — blog posts, social media, emails, video scripts, and more. Copy-paste templates that actually work with ChatGPT, Claude, and Gemini."
-date: "2026-10-26"
+title: 'Best AI Prompts for Content Creation: 50+ Ready-to-Use Templates for 2026'
+description: >-
+  The ultimate collection of AI prompts for content creation — blog posts,
+  social media, emails, video scripts, and more. Copy-paste templates that...
+date: '2026-10-26'
 ---
 
 # Best AI Prompts for Content Creation: 50+ Ready-to-Use Templates for 2026

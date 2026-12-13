@@ -1,7 +1,11 @@
 ---
-title: "Cute Monster Coloring Pages for Kids: Why Children Are Obsessed With Friendly Monsters"
-description: "Why kids ages 3-7 are drawn to cute monster characters, how monster coloring pages support emotional development, and what makes kawaii-style monsters the perfect coloring subject for young children."
-date: "2026-10-03"
+title: >-
+  Cute Monster Coloring Pages for Kids: Why Children Are Obsessed With Friendly
+  Monsters
+description: >-
+  Why kids ages 3-7 are drawn to cute monster characters, how monster coloring
+  pages support emotional development, and what makes kawaii-style monsters...
+date: '2026-10-03'
 ---
 
 # Cute Monster Coloring Pages for Kids: Why Children Are Obsessed With Friendly Monsters

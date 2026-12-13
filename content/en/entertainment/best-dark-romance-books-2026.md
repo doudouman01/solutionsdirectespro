@@ -1,7 +1,9 @@
 ---
-title: "Best Dark Romance Books to Read in 2026: Intense, Addictive, Unforgettable"
-description: "Looking for dark romance books that will keep you up all night? Here are the most gripping dark romance reads of 2026 — from cartel sagas to gothic suspense and psychological thrillers."
-date: "2026-09-02"
+title: 'Best Dark Romance Books to Read in 2026: Intense, Addictive, Unforgettable'
+description: >-
+  Looking for dark romance books that will keep you up all night? Here are the
+  most gripping dark romance reads of 2026 — from cartel sagas to gothic...
+date: '2026-09-02'
 ---
 
 # Best Dark Romance Books to Read in 2026: Intense, Addictive, Unforgettable

@@ -1,7 +1,9 @@
 ---
-title: "Les 7 Lois de Machiavel pour Reprendre le Pouvoir Silencieux : Guide Complet"
-description: "Découvrez les 7 Lois du pouvoir silencieux inspirées de Machiavel, validées par les neurosciences modernes. Silence, Opacité, Indifférence Stratégique, Miroir Froid, Observation, Timing et Présence — un système complet pour dominer chaque interaction sans dire un mot."
-date: "2026-10-26"
+title: 'Les 7 Lois de Machiavel pour Reprendre le Pouvoir Silencieux : Guide Complet'
+description: >-
+  Découvrez les 7 Lois du pouvoir silencieux inspirées de Machiavel, validées
+  par les neurosciences modernes. Silence, Opacité, Indifférence Stratégique...
+date: '2026-10-26'
 ---
 
 # Les 7 Lois de Machiavel pour Reprendre le Pouvoir Silencieux : Guide Complet

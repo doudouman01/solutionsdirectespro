@@ -1,7 +1,11 @@
 ---
-title: "Automatiser les Taches Administratives Medicales avec l'IA : Gagner du Temps sans Sacrifier la Qualite"
-description: "Comment utiliser l'IA pour automatiser les taches administratives en cabinet medical : courriers, comptes rendus, protocoles ALD, workflows complets et methode d'integration progressive CREA."
-date: "2026-10-01"
+title: >-
+  Automatiser les Taches Administratives Medicales avec l'IA : Gagner du Temps
+  sans Sacrifier la Qualite
+description: >-
+  Comment utiliser l'IA pour automatiser les taches administratives en cabinet
+  medical : courriers, comptes rendus, protocoles ALD, workflows complets et...
+date: '2026-10-01'
 ---
 
 # Automatiser les Tâches Administratives Médicales avec l'IA : Gagner du Temps sans Sacrifier la Qualité

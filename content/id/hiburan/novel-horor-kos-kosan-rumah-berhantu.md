@@ -1,7 +1,9 @@
 ---
-title: "Novel Horor Kos-Kosan dan Rumah Berhantu Terbaik 2026"
-description: "Senarai novel horor terbaik berlatar kos-kosan, asrama, dan rumah berhantu — cerita seram yang membuatkan anda takut tidur sendirian. Rekomendasi lengkap untuk pencinta horor."
-date: "2026-10-27"
+title: Novel Horor Kos-Kosan dan Rumah Berhantu Terbaik 2026
+description: >-
+  Senarai novel horor terbaik berlatar kos-kosan, asrama, dan rumah berhantu —
+  cerita seram yang membuatkan anda takut tidur sendirian. Rekomendasi...
+date: '2026-10-27'
 ---
 
 # Novel Horor Kos-Kosan dan Rumah Berhantu Terbaik 2026: Cerita Seram yang Menghantui Anda Selepas Membaca

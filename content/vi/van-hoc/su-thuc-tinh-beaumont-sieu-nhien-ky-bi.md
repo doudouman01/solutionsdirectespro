@@ -1,9 +1,16 @@
 ---
-title: "Su Thuc Tinh Beaumont - Khi Nguoi Binh Thuong Kham Pha Quyen Nang Sieu Nhien"
-description: "Kham pha the gioi bi an cua Beaumont, noi nhung nguoi binh thuong thuc tinh voi suc manh sieu nhien. Tieu thuyet ky bi dau tien cua loat truyen gay can khong roi mat."
-date: "2026-11-14"
-category: "van-hoc"
-tags: ["su thuc tinh", "sieu nhien", "beaumont", "tieu thuyet ky bi", "nguoi thuc tinh"]
+title: Su Thuc Tinh Beaumont - Khi Nguoi Binh Thuong Kham Pha Quyen Nang Sieu Nhien
+description: >-
+  Kham pha the gioi bi an cua Beaumont, noi nhung nguoi binh thuong thuc tinh
+  voi suc manh sieu nhien. Tieu thuyet ky bi dau tien cua loat truyen gay can...
+date: '2026-11-14'
+category: van-hoc
+tags:
+  - su thuc tinh
+  - sieu nhien
+  - beaumont
+  - tieu thuyet ky bi
+  - nguoi thuc tinh
 ---
 
 # Sự Thức Tỉnh Beaumont — Khi Người Bình Thường Khám Phá Quyền Năng Siêu Nhiên

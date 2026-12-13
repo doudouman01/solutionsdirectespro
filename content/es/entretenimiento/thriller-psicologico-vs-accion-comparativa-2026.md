@@ -1,7 +1,11 @@
 ---
-title: "Thriller psicológico vs thriller de acción: ¿cuál es la diferencia y cuál te conviene leer?"
-description: "Descubre las diferencias clave entre el thriller psicológico y el thriller de acción, sus subgéneros emergentes y cómo elegir el tipo de novela que mejor se adapta a tus gustos en 2026."
-date: "2026-10-24"
+title: >-
+  Thriller psicológico vs thriller de acción: ¿cuál es la diferencia y cuál te
+  conviene leer?
+description: >-
+  Descubre las diferencias clave entre el thriller psicológico y el thriller de
+  acción, sus subgéneros emergentes y cómo elegir el tipo de novela que...
+date: '2026-10-24'
 ---
 
 # Thriller psicológico vs thriller de acción: ¿cuál es la diferencia y cuál te conviene leer?

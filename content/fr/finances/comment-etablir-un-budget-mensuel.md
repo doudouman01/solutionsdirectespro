@@ -1,7 +1,9 @@
 ---
-title: "Comment établir un budget mensuel efficace"
-description: "La méthode 50/30/20 est le moyen le plus simple d'établir un budget mensuel. Voici comment la mettre en place étape par étape, avec des chiffres concrets et des outils gratuits."
-date: "2026-08-31"
+title: Comment établir un budget mensuel efficace
+description: >-
+  La méthode 50/30/20 est le moyen le plus simple d'établir un budget mensuel.
+  Voici comment la mettre en place étape par étape, avec des chiffres...
+date: '2026-08-31'
 ---
 
 # Comment établir un budget mensuel efficace

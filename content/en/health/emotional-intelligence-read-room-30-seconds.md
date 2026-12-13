@@ -1,7 +1,9 @@
 ---
-title: "Emotional Intelligence at Work: How to Read Any Room in 30 Seconds"
-description: "The best leaders don't walk into rooms blind — they read them. Learn the 5 signals to decode any room in 30 seconds: energy, power, tension, alliances, and emotional temperature."
-date: "2026-11-27"
+title: 'Emotional Intelligence at Work: How to Read Any Room in 30 Seconds'
+description: >-
+  The best leaders don't walk into rooms blind — they read them. Learn the 5
+  signals to decode any room in 30 seconds: energy, power, tension, alliances...
+date: '2026-11-27'
 ---
 
 # Emotional Intelligence at Work: How to Read Any Room in 30 Seconds

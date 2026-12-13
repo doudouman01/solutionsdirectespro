@@ -1,7 +1,9 @@
 ---
-title: "How to Build a Real Estate Personal Brand with AI in 2026"
-description: "Your personal brand is what gets you chosen before the first meeting. Learn how real estate agents use AI to build authority, create consistent content, and dominate their local market in 2026."
-date: "2026-11-27"
+title: How to Build a Real Estate Personal Brand with AI in 2026
+description: >-
+  Your personal brand is what gets you chosen before the first meeting. Learn
+  how real estate agents use AI to build authority, create consistent...
+date: '2026-11-27'
 ---
 
 # How to Build a Real Estate Personal Brand with AI in 2026

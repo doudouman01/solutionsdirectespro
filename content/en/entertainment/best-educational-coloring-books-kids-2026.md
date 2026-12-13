@@ -1,7 +1,11 @@
 ---
-title: "Best Educational Coloring Books for Kids in 2026: A Parent's Guide by Age Group"
-description: "Discover the best educational coloring books for toddlers, preschoolers, and elementary kids in 2026. Learn how coloring builds fine motor skills, focus, and creativity at every age."
-date: "2026-11-07"
+title: >-
+  Best Educational Coloring Books for Kids in 2026: A Parent's Guide by Age
+  Group
+description: >-
+  Discover the best educational coloring books for toddlers, preschoolers, and
+  elementary kids in 2026. Learn how coloring builds fine motor skills...
+date: '2026-11-07'
 ---
 
 # Best Educational Coloring Books for Kids in 2026: A Parent's Guide by Age Group

@@ -1,9 +1,18 @@
 ---
-title: "Truyen Sieu Nhien Hay Nhat - The Loai Nguoi Thuc Tinh va Suc Hut Vuot Thoi Gian"
-description: "Kham pha the loai nguoi thuc tinh trong van hoc sieu nhien - tu X-Men den The Matrix va su xuat hien cua Su Thuc Tinh, tieng noi moi cho van hoc sieu nhien tieng Viet."
-date: "2026-11-14"
-category: "van-hoc"
-tags: ["truyen sieu nhien", "nguoi thuc tinh", "sach hay", "tieu thuyet ky ao", "van hoc viet"]
+title: >-
+  Truyen Sieu Nhien Hay Nhat - The Loai Nguoi Thuc Tinh va Suc Hut Vuot Thoi
+  Gian
+description: >-
+  Kham pha the loai nguoi thuc tinh trong van hoc sieu nhien - tu X-Men den The
+  Matrix va su xuat hien cua Su Thuc Tinh, tieng noi moi cho van hoc sieu...
+date: '2026-11-14'
+category: van-hoc
+tags:
+  - truyen sieu nhien
+  - nguoi thuc tinh
+  - sach hay
+  - tieu thuyet ky ao
+  - van hoc viet
 ---
 
 # Truyện Siêu Nhiên Hay Nhất — Thể Loại "Người Thức Tỉnh" và Sức Hút Vượt Thời Gian

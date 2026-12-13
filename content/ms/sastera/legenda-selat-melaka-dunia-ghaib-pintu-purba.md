@@ -1,10 +1,12 @@
 ---
-title: "Legenda Selat Melaka: Pintu Purba Antara Dunia Nyata dan Alam Ghaib"
-description: "Selat Melaka bukan sekadar laluan perkapalan. Dalam kepercayaan Melayu, ia adalah sempadan antara dunia nyata dan alam ghaib. Temui legenda pintu purba, tradisi penjaga, dan rahsia bomoh Selat."
-date: "2026-11-14"
-category: "sastera"
-slug: "legenda-selat-melaka-dunia-ghaib-pintu-purba"
-lang: "ms"
+title: 'Legenda Selat Melaka: Pintu Purba Antara Dunia Nyata dan Alam Ghaib'
+description: >-
+  Selat Melaka bukan sekadar laluan perkapalan. Dalam kepercayaan Melayu, ia
+  adalah sempadan antara dunia nyata dan alam ghaib. Temui legenda pintu...
+date: '2026-11-14'
+category: sastera
+slug: legenda-selat-melaka-dunia-ghaib-pintu-purba
+lang: ms
 ---
 
 # Legenda Selat Melaka: Pintu Purba Antara Dunia Nyata dan Alam Ghaib

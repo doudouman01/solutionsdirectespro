@@ -1,7 +1,11 @@
 ---
-title: "Color by Number for Preschoolers: How It Builds Number Skills While Kids Think They Are Just Coloring"
-description: "The educational benefits of color-by-number activities for children ages 3-6. How matching numbers to colors develops number recognition, concentration, following directions, and fine motor control simultaneously."
-date: "2026-10-03"
+title: >-
+  Color by Number for Preschoolers: How It Builds Number Skills While Kids Think
+  They Are Just Coloring
+description: >-
+  The educational benefits of color-by-number activities for children ages 3-6.
+  How matching numbers to colors develops number recognition...
+date: '2026-10-03'
 ---
 
 # Color by Number for Preschoolers: How It Builds Number Skills While Kids Think They Are Just Coloring

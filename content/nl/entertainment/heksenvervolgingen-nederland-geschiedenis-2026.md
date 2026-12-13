@@ -1,7 +1,12 @@
 ---
-title: "Heksenvervolgingen in Nederland: de vergeten geschiedenis van hekserij en vervolging"
-description: "Ontdek de geschiedenis van heksenvervolgingen in Nederland, van de brandstapels in Roermond tot de Heksenwaag in Oudewater. Een compleet overzicht van hekserij, slachtoffers en de strijd om eerherstel."
-date: "2026-10-24"
+title: >-
+  Heksenvervolgingen in Nederland: de vergeten geschiedenis van hekserij en
+  vervolging
+description: >-
+  Ontdek de geschiedenis van heksenvervolgingen in Nederland, van de
+  brandstapels in Roermond tot de Heksenwaag in Oudewater. Een compleet
+  overzicht van...
+date: '2026-10-24'
 ---
 
 # Heksenvervolgingen in Nederland: de vergeten geschiedenis van hekserij en vervolging

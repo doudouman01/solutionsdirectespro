@@ -1,7 +1,9 @@
 ---
-title: "Fae Romantasy: De basta bockerna om alskande och farliga fe-hov 2026"
-description: "Upptack fae romantasy — genren dar karlek mots i dodliga fe-hov. Fran ACOTAR till svenska originaler som En skuld betald i manljus. De basta bockerna for dig som alskar morka sagor, blodskulder och forbjuden romans."
-date: "2026-11-13"
+title: 'Fae Romantasy: De basta bockerna om alskande och farliga fe-hov 2026'
+description: >-
+  Upptack fae romantasy — genren dar karlek mots i dodliga fe-hov. Fran ACOTAR
+  till svenska originaler som En skuld betald i manljus. De basta bockerna...
+date: '2026-11-13'
 ---
 
 # Fae Romantasy: De bästa böckerna om älskande och farliga fe-hov 2026

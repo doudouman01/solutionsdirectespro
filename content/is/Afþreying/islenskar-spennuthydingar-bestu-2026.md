@@ -1,7 +1,10 @@
 ---
-title: "Bestu islenskar spennuthydingar 2026: Islensk glaepasogubok"
-description: "Uppgotvadu bestu islenskar spennuthydingarnar og glaepasoguboekurnar arsi 2026. Fra Arnaldur Indridason til Ragnar Jonasson og nyjar raddir i islenskri bokmenntahefdi."
-date: "2026-11-07"
+title: 'Bestu islenskar spennuthydingar 2026: Islensk glaepasogubok'
+description: >-
+  Uppgotvadu bestu islenskar spennuthydingarnar og glaepasoguboekurnar arsi
+  2026. Fra Arnaldur Indridason til Ragnar Jonasson og nyjar raddir i
+  islenskri...
+date: '2026-11-07'
 ---
 
 # Bestu íslensku spennutýðingarnar 2026: Íslensk glæpasögubók

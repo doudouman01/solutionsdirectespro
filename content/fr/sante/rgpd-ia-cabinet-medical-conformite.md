@@ -1,7 +1,9 @@
 ---
-title: "RGPD et IA en Cabinet Medical : Le Guide de Conformite pour les Soignants"
-description: "Guide pratique de conformite RGPD pour l'utilisation de l'IA en cabinet medical : obligations legales, secret medical, hebergement HDS, AI Act et checklist actionnable."
-date: "2026-10-01"
+title: 'RGPD et IA en Cabinet Medical : Le Guide de Conformite pour les Soignants'
+description: >-
+  Guide pratique de conformite RGPD pour l'utilisation de l'IA en cabinet
+  medical : obligations legales, secret medical, hebergement HDS, AI Act et...
+date: '2026-10-01'
 ---
 
 # RGPD et IA en Cabinet Médical : Le Guide de Conformité pour les Soignants

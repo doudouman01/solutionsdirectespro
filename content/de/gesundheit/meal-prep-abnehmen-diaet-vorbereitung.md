@@ -1,7 +1,9 @@
 ---
-title: "Meal Prep zum Abnehmen: warum Vorbereitung wichtiger ist als jede Diaet"
-description: "Meal Prep ist die effektivste Strategie zum Abnehmen — nicht weil es magisch ist, sondern weil es die haeufigste Ursache fuer Scheitern eliminiert: fehlende Planung. So funktioniert es wirklich."
-date: "2026-09-07"
+title: 'Meal Prep zum Abnehmen: warum Vorbereitung wichtiger ist als jede Diaet'
+description: >-
+  Meal Prep ist die effektivste Strategie zum Abnehmen — nicht weil es magisch
+  ist, sondern weil es die haeufigste Ursache fuer Scheitern eliminiert...
+date: '2026-09-07'
 ---
 
 # Meal Prep zum Abnehmen: warum Vorbereitung wichtiger ist als jede Diaet

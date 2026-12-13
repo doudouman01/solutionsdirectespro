@@ -1,7 +1,11 @@
 ---
-title: "AI for Financial Advisors: How to Transform Your Practice Without Breaking Compliance"
-description: "A comprehensive guide to AI adoption for financial advisors — covering the 8 areas AI transforms, SEC/FINRA compliance requirements, the CREA Method framework, and a 7-Day Action Plan to get started."
-date: "2026-10-26"
+title: >-
+  AI for Financial Advisors: How to Transform Your Practice Without Breaking
+  Compliance
+description: >-
+  A comprehensive guide to AI adoption for financial advisors — covering the 8
+  areas AI transforms, SEC/FINRA compliance requirements, the CREA Method...
+date: '2026-10-26'
 ---
 
 # AI for Financial Advisors: How to Transform Your Practice Without Breaking Compliance

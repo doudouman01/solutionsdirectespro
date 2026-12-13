@@ -1,7 +1,10 @@
 ---
-title: "Chronic Inflammation and Aging: The Silent Force That Makes Your Body Old"
-description: "Chronic low-grade inflammation — 'inflammaging' — is now recognized as a primary driver of biological aging. Here's what causes it, how to measure it, and what the science says about reducing it."
-date: "2026-09-02"
+title: 'Chronic Inflammation and Aging: The Silent Force That Makes Your Body Old'
+description: >-
+  Chronic low-grade inflammation — 'inflammaging' — is now recognized as a
+  primary driver of biological aging. Here's what causes it, how to measure
+  it...
+date: '2026-09-02'
 ---
 
 # Chronic Inflammation and Aging: The Silent Force That Makes Your Body Old

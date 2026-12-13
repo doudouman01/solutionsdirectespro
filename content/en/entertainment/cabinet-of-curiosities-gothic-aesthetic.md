@@ -1,7 +1,9 @@
 ---
-title: "Cabinet of Curiosities: The Gothic Aesthetic of Collected Wonders"
-description: "From Renaissance Wunderkammern to modern dark decor — explore the cabinet of curiosities tradition and how to bring its gothic aesthetic of collected wonders into your home."
-date: "2026-10-01"
+title: 'Cabinet of Curiosities: The Gothic Aesthetic of Collected Wonders'
+description: >-
+  From Renaissance Wunderkammern to modern dark decor — explore the cabinet of
+  curiosities tradition and how to bring its gothic aesthetic of collected...
+date: '2026-10-01'
 ---
 
 # Cabinet of Curiosities: The Gothic Aesthetic of Collected Wonders

@@ -1,7 +1,11 @@
 ---
-title: "Trick or Treat Coloring Pages for Kids: Why This Halloween Theme Is the One Children Love Most"
-description: "Why trick-or-treat themed coloring pages captivate kids ages 3-7 more than generic Halloween designs. How costumes, candy, and door-to-door excitement translate into coloring pages children want to finish."
-date: "2026-10-03"
+title: >-
+  Trick or Treat Coloring Pages for Kids: Why This Halloween Theme Is the One
+  Children Love Most
+description: >-
+  Why trick-or-treat themed coloring pages captivate kids ages 3-7 more than
+  generic Halloween designs. How costumes, candy, and door-to-door excitement...
+date: '2026-10-03'
 ---
 
 # Trick or Treat Coloring Pages for Kids: Why This Halloween Theme Is the One Children Love Most

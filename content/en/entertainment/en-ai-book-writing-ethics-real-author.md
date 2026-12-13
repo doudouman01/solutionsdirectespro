@@ -1,7 +1,10 @@
 ---
-title: "AI Book Writing: Can You Use AI and Still Be a Real Author?"
-description: "The most heated debate in publishing right now: is using AI to write books legitimate or lazy? Here is a nuanced, honest look at the ethics, the reader perspective, the platform rules, and where the line actually is."
-date: "2026-09-10"
+title: 'AI Book Writing: Can You Use AI and Still Be a Real Author?'
+description: >-
+  The most heated debate in publishing right now: is using AI to write books
+  legitimate or lazy? Here is a nuanced, honest look at the ethics, the
+  reader...
+date: '2026-09-10'
 ---
 
 # AI Book Writing: Can You Use AI and Still Be a Real Author?

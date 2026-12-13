@@ -1,7 +1,11 @@
 ---
-title: "Freelance Client Onboarding Checklist: The Complete Process to Start Every Project Right in 2026"
-description: "Master the freelance client onboarding process with this step-by-step checklist covering discovery calls, contracts, payment terms, communication boundaries, and project kickoff for 2026."
-date: "2026-10-24"
+title: >-
+  Freelance Client Onboarding Checklist: The Complete Process to Start Every
+  Project Right in 2026
+description: >-
+  Master the freelance client onboarding process with this step-by-step
+  checklist covering discovery calls, contracts, payment terms, communication...
+date: '2026-10-24'
 ---
 
 # Freelance Client Onboarding Checklist: The Complete Process to Start Every Project Right in 2026

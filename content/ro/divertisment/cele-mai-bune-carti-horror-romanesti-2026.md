@@ -1,7 +1,9 @@
 ---
-title: "Cele Mai Bune Cărți Horror Românești de Citit în 2026"
-description: "Descoperă cele mai bune romane horror românești — de la clasici ai literaturii la voci noi care reinventează genul. Ghid complet cu recomandări pentru iubitorii de groază."
-date: "2026-10-27"
+title: Cele Mai Bune Cărți Horror Românești de Citit în 2026
+description: >-
+  Descoperă cele mai bune romane horror românești — de la clasici ai literaturii
+  la voci noi care reinventează genul. Ghid complet cu recomandări pentru...
+date: '2026-10-27'
 ---
 
 # Cele Mai Bune Cărți Horror Românești de Citit în 2026

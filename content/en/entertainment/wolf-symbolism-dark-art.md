@@ -1,7 +1,10 @@
 ---
-title: "Wolf Symbolism in Dark Art: Why the Beast Still Calls to Us"
-description: "From Norse mythology to modern gothic decor — explore the wolf's enduring symbolism in dark art and how lunar wolf imagery creates powerful atmosphere in home decor."
-date: "2026-10-01"
+title: 'Wolf Symbolism in Dark Art: Why the Beast Still Calls to Us'
+description: >-
+  From Norse mythology to modern gothic decor — explore the wolf's enduring
+  symbolism in dark art and how lunar wolf imagery creates powerful
+  atmosphere...
+date: '2026-10-01'
 ---
 
 # Wolf Symbolism in Dark Art: Why the Beast Still Calls to Us

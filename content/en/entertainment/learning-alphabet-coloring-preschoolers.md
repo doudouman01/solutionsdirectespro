@@ -1,7 +1,9 @@
 ---
-title: "Learning the Alphabet Through Coloring: Why It Works for Preschoolers"
-description: "How coloring pages help preschoolers learn letter recognition, phonics, and pre-writing skills. The science behind visual-motor learning and practical strategies for parents and teachers."
-date: "2026-10-03"
+title: 'Learning the Alphabet Through Coloring: Why It Works for Preschoolers'
+description: >-
+  How coloring pages help preschoolers learn letter recognition, phonics, and
+  pre-writing skills. The science behind visual-motor learning and practical...
+date: '2026-10-03'
 ---
 
 # Learning the Alphabet Through Coloring: Why It Works for Preschoolers

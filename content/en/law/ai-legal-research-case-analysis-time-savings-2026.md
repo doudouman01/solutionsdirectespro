@@ -1,7 +1,11 @@
 ---
-title: "AI-Powered Legal Research: How to Cut Case Analysis Time by 70% Without Sacrificing Accuracy"
-description: "A practical guide for attorneys to use AI for case law research, statutory analysis, research memorandum drafting, and precedent mapping. Includes citation verification protocols and prompt engineering for legal research."
-date: "2026-11-24"
+title: >-
+  AI-Powered Legal Research: How to Cut Case Analysis Time by 70% Without
+  Sacrificing Accuracy
+description: >-
+  A practical guide for attorneys to use AI for case law research, statutory
+  analysis, research memorandum drafting, and precedent mapping. Includes...
+date: '2026-11-24'
 ---
 
 # AI-Powered Legal Research: How to Cut Case Analysis Time by 70% Without Sacrificing Accuracy

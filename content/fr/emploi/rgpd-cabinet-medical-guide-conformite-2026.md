@@ -1,7 +1,11 @@
 ---
-title: "RGPD cabinet médical : le guide complet de conformité pour les médecins en 2026"
-description: "Guide pratique RGPD pour les cabinets médicaux en 2026 : obligations légales, registre des traitements, hébergeur HDS v2, consentement patient, durée de conservation et sanctions CNIL."
-date: "2026-10-24"
+title: >-
+  RGPD cabinet médical : le guide complet de conformité pour les médecins en
+  2026
+description: >-
+  Guide pratique RGPD pour les cabinets médicaux en 2026 : obligations légales,
+  registre des traitements, hébergeur HDS v2, consentement patient, durée...
+date: '2026-10-24'
 ---
 
 # RGPD cabinet médical : le guide complet de conformité pour les médecins en 2026

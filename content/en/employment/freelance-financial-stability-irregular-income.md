@@ -1,7 +1,9 @@
 ---
-title: "How to Build Financial Stability as a Freelancer With Irregular Income"
-description: "A paycheck that changes every month is not a financial death sentence. It is a cash flow problem with a proven solution. Here is the budgeting framework built for income that refuses to stay predictable."
-date: "2026-10-04"
+title: How to Build Financial Stability as a Freelancer With Irregular Income
+description: >-
+  A paycheck that changes every month is not a financial death sentence. It is a
+  cash flow problem with a proven solution. Here is the budgeting...
+date: '2026-10-04'
 ---
 
 # How to Build Financial Stability as a Freelancer With Irregular Income

@@ -1,7 +1,11 @@
 ---
-title: "Mulheres Invisiveis de Poder: Como Elas Controlam Sistemas nas Sombras no Brasil e na Literatura"
-description: "Explore o fenomeno das mulheres que exercem poder enorme sem visibilidade publica no Brasil e na literatura brasileira. Das Damas do Ouro Verde a Clarice Lispector, o poder feminino oculto revelado."
-date: "2026-11-13"
+title: >-
+  Mulheres Invisiveis de Poder: Como Elas Controlam Sistemas nas Sombras no
+  Brasil e na Literatura
+description: >-
+  Explore o fenomeno das mulheres que exercem poder enorme sem visibilidade
+  publica no Brasil e na literatura brasileira. Das Damas do Ouro Verde a...
+date: '2026-11-13'
 ---
 
 # Mulheres Invisíveis de Poder: Como Elas Controlam Sistemas nas Sombras no Brasil e na Literatura

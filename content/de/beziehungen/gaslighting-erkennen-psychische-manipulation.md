@@ -1,7 +1,11 @@
 ---
-title: "Gaslighting erkennen: Wenn dein Partner dich an deinem eigenen Verstand zweifeln lässt"
-description: "Gaslighting betrifft schätzungsweise 30 % aller Beziehungen mit emotionalem Missbrauch. Hier erfährst du, wie du die Muster erkennst, warum Opfer so lange bleiben, und wie du dich befreien kannst."
-date: "2026-08-31"
+title: >-
+  Gaslighting erkennen: Wenn dein Partner dich an deinem eigenen Verstand
+  zweifeln lässt
+description: >-
+  Gaslighting betrifft schätzungsweise 30 % aller Beziehungen mit emotionalem
+  Missbrauch. Hier erfährst du, wie du die Muster erkennst, warum Opfer so...
+date: '2026-08-31'
 ---
 
 # Gaslighting erkennen: Wenn dein Partner dich an deinem eigenen Verstand zweifeln lässt

@@ -1,7 +1,9 @@
 ---
-title: "ADHD-Friendly Recipes: Easy Meals That Work With Your Brain, Not Against It"
-description: "Discover what makes a recipe truly ADHD-friendly, why simple meals prevent burnout, and how a 5-ingredient approach can transform the way adults with ADHD eat every day."
-date: "2026-10-01"
+title: 'ADHD-Friendly Recipes: Easy Meals That Work With Your Brain, Not Against It'
+description: >-
+  Discover what makes a recipe truly ADHD-friendly, why simple meals prevent
+  burnout, and how a 5-ingredient approach can transform the way adults with...
+date: '2026-10-01'
 ---
 
 # ADHD-Friendly Recipes: Easy Meals That Work With Your Brain, Not Against It

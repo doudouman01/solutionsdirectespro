@@ -1,7 +1,9 @@
 ---
-title: "Hekserij in Nederland: 15 mysterieuze plekken om te bezoeken"
-description: "Gids voor hekserij-gerelateerde locaties in Nederland: musea, historische plekken, occulte winkels en spooklocaties. Per regio georganiseerd, perfect voor een dagtrip."
-date: "2026-11-07"
+title: 'Hekserij in Nederland: 15 mysterieuze plekken om te bezoeken'
+description: >-
+  Gids voor hekserij-gerelateerde locaties in Nederland: musea, historische
+  plekken, occulte winkels en spooklocaties. Per regio georganiseerd, perfect...
+date: '2026-11-07'
 ---
 
 # Hekserij in Nederland: 15 mysterieuze plekken om te bezoeken

@@ -1,7 +1,10 @@
 ---
-title: "Vício em apostas online: Como reconhecer e vencer o ciclo em 2026"
-description: "O vício em apostas online cresce no Brasil. Sinais de alerta, impacto financeiro e emocional, e estratégias comprovadas para reconquistar o controle da sua vida."
-date: "2026-11-29"
+title: 'Vício em apostas online: Como reconhecer e vencer o ciclo em 2026'
+description: >-
+  O vício em apostas online cresce no Brasil. Sinais de alerta, impacto
+  financeiro e emocional, e estratégias comprovadas para reconquistar o controle
+  da...
+date: '2026-11-29'
 ---
 
 # Vício em apostas online: Como reconhecer e vencer o ciclo em 2026

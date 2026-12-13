@@ -1,7 +1,9 @@
 ---
-title: "Vikingetidens glemte jarler: magtens pris i det gamle Norden"
-description: "Vikingetidens jarler regerede over liv og død — men deres magt var aldrig garanteret. Her er hvad historien og arkæologien fortæller os om magtens pris, de usynlige krige og kvindernes skjulte rolle."
-date: "2026-09-01"
+title: 'Vikingetidens glemte jarler: magtens pris i det gamle Norden'
+description: >-
+  Vikingetidens jarler regerede over liv og død — men deres magt var aldrig
+  garanteret. Her er hvad historien og arkæologien fortæller os om magtens...
+date: '2026-09-01'
 ---
 
 # Vikingetidens glemte jarler: magtens pris i det gamle Norden

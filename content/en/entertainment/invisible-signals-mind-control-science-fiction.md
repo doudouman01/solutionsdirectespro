@@ -1,7 +1,9 @@
 ---
-title: "Can Invisible Signals Control Your Mind? The Science Behind the Fiction"
-description: "Electromagnetic signals can already stimulate the brain — and real government programs have explored weaponizing frequencies. Here's where the science ends and the fiction begins."
-date: "2026-08-31"
+title: Can Invisible Signals Control Your Mind? The Science Behind the Fiction
+description: >-
+  Electromagnetic signals can already stimulate the brain — and real government
+  programs have explored weaponizing frequencies. Here's where the science...
+date: '2026-08-31'
 ---
 
 # Can Invisible Signals Control Your Mind? The Science Behind the Fiction

@@ -1,7 +1,12 @@
 ---
-title: "Halloween Color by Number for Kids: The Activity That Turns Coloring Into a Game"
-description: "Why Halloween color-by-number pages captivate kids ages 3-6 in ways that regular coloring pages do not. How the number-matching format adds challenge, structure, and learning to every page."
-date: "2026-10-03"
+title: >-
+  Halloween Color by Number for Kids: The Activity That Turns Coloring Into a
+  Game
+description: >-
+  Why Halloween color-by-number pages captivate kids ages 3-6 in ways that
+  regular coloring pages do not. How the number-matching format adds
+  challenge...
+date: '2026-10-03'
 ---
 
 # Halloween Color by Number for Kids: The Activity That Turns Coloring Into a Game

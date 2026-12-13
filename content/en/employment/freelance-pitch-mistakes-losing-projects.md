@@ -1,7 +1,11 @@
 ---
-title: "7 Freelance Pitch Mistakes That Kill Your Chances Before the Client Reads Page Two"
-description: "You are not losing projects because someone cheaper applied. You are losing them because your pitch triggers the same red flags that make clients stop reading within seconds."
-date: "2026-10-04"
+title: >-
+  7 Freelance Pitch Mistakes That Kill Your Chances Before the Client Reads Page
+  Two
+description: >-
+  You are not losing projects because someone cheaper applied. You are losing
+  them because your pitch triggers the same red flags that make clients stop...
+date: '2026-10-04'
 ---
 
 # 7 Freelance Pitch Mistakes That Kill Your Chances Before the Client Reads Page Two

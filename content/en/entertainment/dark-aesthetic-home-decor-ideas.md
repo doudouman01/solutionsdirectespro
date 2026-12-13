@@ -1,7 +1,10 @@
 ---
-title: "Dark Aesthetic Home Decor Ideas for Every Room"
-description: "Transform your home with dark aesthetic decor — from moody living rooms to gothic bedrooms. Practical ideas for wall art, lighting, textures, and color palettes that embrace the dark side of design."
-date: "2026-10-01"
+title: Dark Aesthetic Home Decor Ideas for Every Room
+description: >-
+  Transform your home with dark aesthetic decor — from moody living rooms to
+  gothic bedrooms. Practical ideas for wall art, lighting, textures, and
+  color...
+date: '2026-10-01'
 ---
 
 # Dark Aesthetic Home Decor Ideas for Every Room

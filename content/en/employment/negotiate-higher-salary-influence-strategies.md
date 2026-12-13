@@ -1,7 +1,10 @@
 ---
-title: "How to Negotiate a Higher Salary: The Influence Strategies That Actually Work"
-description: "Master salary negotiation using the 7 laws of influence. Science-backed scripts, anchoring psychology, and proven counter-tactics for every employer objection — from first offer to final handshake."
-date: "2026-10-26"
+title: 'How to Negotiate a Higher Salary: The Influence Strategies That Actually Work'
+description: >-
+  Master salary negotiation using the 7 laws of influence. Science-backed
+  scripts, anchoring psychology, and proven counter-tactics for every
+  employer...
+date: '2026-10-26'
 ---
 
 # How to Negotiate a Higher Salary: The Influence Strategies That Actually Work

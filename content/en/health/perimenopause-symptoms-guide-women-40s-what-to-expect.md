@@ -1,7 +1,11 @@
 ---
-title: "Perimenopause Symptoms: What Women in Their 40s Need to Know and What Actually Helps"
-description: "Complete guide to perimenopause symptoms for women in their 40s. Covers hot flashes, weight gain, mood changes, sleep disruption, brain fog, irregular periods, and evidence-based strategies for managing each symptom."
-date: "2026-12-01"
+title: >-
+  Perimenopause Symptoms: What Women in Their 40s Need to Know and What Actually
+  Helps
+description: >-
+  Complete guide to perimenopause symptoms for women in their 40s. Covers hot
+  flashes, weight gain, mood changes, sleep disruption, brain fog, irregular...
+date: '2026-12-01'
 ---
 
 # Perimenopause Symptoms: What Women in Their 40s Need to Know and What Actually Helps

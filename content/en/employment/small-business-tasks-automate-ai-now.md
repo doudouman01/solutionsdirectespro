@@ -1,7 +1,9 @@
 ---
-title: "9 Small Business Tasks You Should Be Automating With AI Right Now"
-description: "Still doing invoicing reminders, customer FAQ replies, and data entry by hand? These nine operational tasks are costing you hours every week and AI handles them all."
-date: "2026-10-04"
+title: 9 Small Business Tasks You Should Be Automating With AI Right Now
+description: >-
+  Still doing invoicing reminders, customer FAQ replies, and data entry by hand?
+  These nine operational tasks are costing you hours every week and AI...
+date: '2026-10-04'
 ---
 
 # 9 Small Business Tasks You Should Be Automating With AI Right Now

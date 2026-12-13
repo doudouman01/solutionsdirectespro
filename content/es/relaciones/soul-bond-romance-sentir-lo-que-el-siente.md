@@ -1,7 +1,9 @@
 ---
-title: "Soul Bond Romance: Sentir Lo Que El Siente — Por Que Este Tropo Nos Atrapa"
-description: "Descubre por que las novelas de vinculo de almas nos fascinan tanto. La psicologia detras de sentir lo que el otro siente, los mejores libros del genero y por que La Ladrona de Estrellas redefine el soul bond romance."
-date: "2026-11-13"
+title: 'Soul Bond Romance: Sentir Lo Que El Siente — Por Que Este Tropo Nos Atrapa'
+description: >-
+  Descubre por que las novelas de vinculo de almas nos fascinan tanto. La
+  psicologia detras de sentir lo que el otro siente, los mejores libros del...
+date: '2026-11-13'
 ---
 
 # Soul Bond Romance: Sentir Lo Que Él Siente — Por Qué Este Tropo Nos Atrapa

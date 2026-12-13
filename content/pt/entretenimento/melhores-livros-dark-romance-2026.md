@@ -1,7 +1,10 @@
 ---
-title: "Melhores Livros de Dark Romance para Ler em 2026 — Guia Completo"
-description: "Descubra os melhores livros de dark romance para 2026, dos classicos internacionais aos autores brasileiros. Lista organizada por nivel de intensidade com dicas de onde encontrar."
-date: "2026-11-07"
+title: Melhores Livros de Dark Romance para Ler em 2026 — Guia Completo
+description: >-
+  Descubra os melhores livros de dark romance para 2026, dos classicos
+  internacionais aos autores brasileiros. Lista organizada por nivel de
+  intensidade...
+date: '2026-11-07'
 ---
 
 # Melhores Livros de Dark Romance para Ler em 2026 — Guia Completo

@@ -1,7 +1,9 @@
 ---
-title: "Romantasy en Francais : Les Meilleurs Livres pour les Fans du Genre"
-description: "Decouvrez les meilleurs livres de romantasy en francais : romance, magie, intrigues politiques et heros inoubliables. Guide complet du genre qui enflamme BookTok."
-date: "2026-10-01"
+title: 'Romantasy en Francais : Les Meilleurs Livres pour les Fans du Genre'
+description: >-
+  Decouvrez les meilleurs livres de romantasy en francais : romance, magie,
+  intrigues politiques et heros inoubliables. Guide complet du genre qui...
+date: '2026-10-01'
 ---
 
 # Romantasy en Francais : Les Meilleurs Livres pour les Fans du Genre

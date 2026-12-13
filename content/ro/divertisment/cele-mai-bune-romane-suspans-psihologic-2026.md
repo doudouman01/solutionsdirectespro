@@ -1,7 +1,9 @@
 ---
-title: "Cele mai bune romane de suspans psihologic de citit în 2026"
-description: "Descoperă cele mai captivante romane de suspans psihologic din 2026: thrillere cu răsturnări de situație, naratori nesiguri și atmosfere care te țin treaz toată noaptea."
-date: "2026-10-24"
+title: Cele mai bune romane de suspans psihologic de citit în 2026
+description: >-
+  Descoperă cele mai captivante romane de suspans psihologic din 2026: thrillere
+  cu răsturnări de situație, naratori nesiguri și atmosfere care te țin...
+date: '2026-10-24'
 ---
 
 # Cele mai bune romane de suspans psihologic de citit în 2026

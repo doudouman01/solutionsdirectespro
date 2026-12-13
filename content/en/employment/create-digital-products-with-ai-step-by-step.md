@@ -1,7 +1,9 @@
 ---
-title: "How to Create Digital Products With AI Prompts (Step-by-Step)"
-description: "Learn the exact process to go from a blank page to a finished digital product using AI. This step-by-step method works for ebooks, templates, courses, and more."
-date: "2026-10-04"
+title: How to Create Digital Products With AI Prompts (Step-by-Step)
+description: >-
+  Learn the exact process to go from a blank page to a finished digital product
+  using AI. This step-by-step method works for ebooks, templates, courses...
+date: '2026-10-04'
 ---
 
 # How to Create Digital Products With AI Prompts (Step-by-Step)

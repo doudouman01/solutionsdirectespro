@@ -1,7 +1,11 @@
 ---
-title: "How to Deal With a Manipulator at Work: 7 Non-Reaction Strategies That Neutralize Toxic Coworkers"
-description: "Learn how to identify and neutralize workplace manipulators using non-reaction strategies. Covers narcissistic bosses, passive-aggressive colleagues, credit thieves, gaslighters, and charming predators — with step-by-step defense techniques."
-date: "2026-10-26"
+title: >-
+  How to Deal With a Manipulator at Work: 7 Non-Reaction Strategies That
+  Neutralize Toxic Coworkers
+description: >-
+  Learn how to identify and neutralize workplace manipulators using non-reaction
+  strategies. Covers narcissistic bosses, passive-aggressive colleagues...
+date: '2026-10-26'
 ---
 
 # How to Deal With a Manipulator at Work: 7 Non-Reaction Strategies That Neutralize Toxic Coworkers

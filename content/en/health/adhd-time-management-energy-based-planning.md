@@ -1,7 +1,9 @@
 ---
-title: "Why Time-Based Planning Fails for ADHD (And What to Do Instead)"
-description: "Time blocks, hourly schedules and rigid planners don't work for ADHD brains. Discover why energy-based planning is the system neurodivergent adults actually stick with."
-date: "2026-10-01"
+title: Why Time-Based Planning Fails for ADHD (And What to Do Instead)
+description: >-
+  Time blocks, hourly schedules and rigid planners don't work for ADHD brains.
+  Discover why energy-based planning is the system neurodivergent adults...
+date: '2026-10-01'
 ---
 
 # Why Time-Based Planning Fails for ADHD (And What to Do Instead)

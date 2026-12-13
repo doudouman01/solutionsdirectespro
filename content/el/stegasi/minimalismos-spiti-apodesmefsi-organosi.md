@@ -1,7 +1,12 @@
 ---
-title: "Minimalismos sto Spiti: Pos na Apodesmeftheis kai na Organiseis to Elliniko sou Spiti"
-description: "Praktikos odigos apodesmefsis kai organosis gia ellinika spitia. Apo tin kouzina eos to balkoni, mathainte pos na dimiourgisete choro, taxis kai iremia se mikra diamerisma."
-date: "2026-11-14"
+title: >-
+  Minimalismos sto Spiti: Pos na Apodesmeftheis kai na Organiseis to Elliniko
+  sou Spiti
+description: >-
+  Praktikos odigos apodesmefsis kai organosis gia ellinika spitia. Apo tin
+  kouzina eos to balkoni, mathainte pos na dimiourgisete choro, taxis kai
+  iremia...
+date: '2026-11-14'
 ---
 
 # Μινιμαλισμός στο Σπίτι: Πώς να Αποδεσμευτείς και να Οργανώσεις το Ελληνικό σου Σπίτι

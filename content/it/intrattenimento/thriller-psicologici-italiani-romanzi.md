@@ -1,7 +1,9 @@
 ---
-title: "Thriller psicologici italiani: romanzi che non ti lasciano dormire"
-description: "I thriller psicologici sono il genere in piu rapida crescita nella narrativa. Scopri cosa rende un thriller psicologico impossibile da posare, quali elementi cercare, e i titoli che stanno conquistando i lettori italiani."
-date: "2026-09-07"
+title: 'Thriller psicologici italiani: romanzi che non ti lasciano dormire'
+description: >-
+  I thriller psicologici sono il genere in piu rapida crescita nella narrativa.
+  Scopri cosa rende un thriller psicologico impossibile da posare, quali...
+date: '2026-09-07'
 ---
 
 # Thriller psicologici italiani: romanzi che non ti lasciano dormire

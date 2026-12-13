@@ -1,7 +1,12 @@
 ---
-title: "Los mejores thrillers psicológicos en español para 2026: novelas que no podrás soltar"
-description: "Descubre los thrillers psicológicos más impactantes de 2026 en español: narradores poco fiables, giros inesperados, suspense doméstico y autores que están redefiniendo el género."
-date: "2026-10-24"
+title: >-
+  Los mejores thrillers psicológicos en español para 2026: novelas que no podrás
+  soltar
+description: >-
+  Descubre los thrillers psicológicos más impactantes de 2026 en español:
+  narradores poco fiables, giros inesperados, suspense doméstico y autores
+  que...
+date: '2026-10-24'
 ---
 
 # Los mejores thrillers psicológicos en español para 2026: novelas que no podrás soltar

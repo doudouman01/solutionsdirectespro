@@ -1,7 +1,9 @@
 ---
-title: "5 signes que quelqu'un vous manipule au quotidien (et comment vous proteger)"
-description: "Decouvrez les 5 signes les plus courants de manipulation psychologique au quotidien. Apprenez a reconnaitre le gaslighting, le chantage emotionnel et les tactiques de controle — et comment vous en proteger."
-date: "2026-11-27"
+title: 5 signes que quelqu'un vous manipule au quotidien (et comment vous proteger)
+description: >-
+  Decouvrez les 5 signes les plus courants de manipulation psychologique au
+  quotidien. Apprenez a reconnaitre le gaslighting, le chantage emotionnel et...
+date: '2026-11-27'
 ---
 
 # 5 signes que quelqu'un vous manipule au quotidien (et comment vous protéger)

@@ -1,7 +1,9 @@
 ---
-title: "Romance Subgenres Explained: Where the Readers and the Money Are in 2026"
-description: "From contemporary to dark romance, from romantasy to sweet — every romance subgenre has different readers, conventions, and revenue potential. Here is the map that shows you where to write."
-date: "2026-09-10"
+title: 'Romance Subgenres Explained: Where the Readers and the Money Are in 2026'
+description: >-
+  From contemporary to dark romance, from romantasy to sweet — every romance
+  subgenre has different readers, conventions, and revenue potential. Here is...
+date: '2026-09-10'
 ---
 
 # Romance Subgenres Explained: Where the Readers and the Money Are in 2026

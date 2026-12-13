@@ -1,7 +1,9 @@
 ---
-title: "Novel Fantasi Bali: Ketika Dunia Niskala dan Sekala Bertemu dalam Sastra"
-description: "Jelajahi dunia fantasi yang berakar pada kosmologi Bali — keseimbangan antara sekala dan niskala, penjaga tak terlihat, dan Ubud sebagai pusat kekuatan spiritual yang menyimpan rahasia ribuan tahun."
-date: "2026-11-14"
+title: 'Novel Fantasi Bali: Ketika Dunia Niskala dan Sekala Bertemu dalam Sastra'
+description: >-
+  Jelajahi dunia fantasi yang berakar pada kosmologi Bali — keseimbangan antara
+  sekala dan niskala, penjaga tak terlihat, dan Ubud sebagai pusat kekuatan...
+date: '2026-11-14'
 ---
 
 # Novel Fantasi Bali: Ketika Dunia Niskala dan Sekala Bertemu dalam Sastra

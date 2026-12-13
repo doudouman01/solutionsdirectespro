@@ -1,7 +1,12 @@
 ---
-title: "DEI Hiring Strategies: How AI Can Reduce Bias in Recruitment Without Compromising Quality"
-description: "How to use artificial intelligence to build more diverse, equitable, and inclusive hiring practices. Covers bias detection, inclusive job descriptions, diverse sourcing, structured interviews, and compliance with EEOC and Local Law 144."
-date: "2026-11-24"
+title: >-
+  DEI Hiring Strategies: How AI Can Reduce Bias in Recruitment Without
+  Compromising Quality
+description: >-
+  How to use artificial intelligence to build more diverse, equitable, and
+  inclusive hiring practices. Covers bias detection, inclusive job
+  descriptions...
+date: '2026-11-24'
 ---
 
 # DEI Hiring Strategies: How AI Can Reduce Bias in Recruitment Without Compromising Quality

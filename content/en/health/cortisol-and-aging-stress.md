@@ -1,7 +1,9 @@
 ---
-title: "Cortisol and Aging: How Chronic Stress Ages Your Body Faster Than Time"
-description: "Chronic stress doesn't just feel bad — it accelerates biological aging at the cellular level. Here's what the research says about cortisol, telomeres, and why stress management is an anti-aging strategy."
-date: "2026-09-02"
+title: 'Cortisol and Aging: How Chronic Stress Ages Your Body Faster Than Time'
+description: >-
+  Chronic stress doesn't just feel bad — it accelerates biological aging at the
+  cellular level. Here's what the research says about cortisol, telomeres...
+date: '2026-09-02'
 ---
 
 # Cortisol and Aging: How Chronic Stress Ages Your Body Faster Than Time

@@ -1,7 +1,9 @@
 ---
-title: "Fantasia Urbana en Espanol: Los Mejores Libros para Leer en 2026"
-description: "Descubre los mejores libros de fantasia urbana en espanol en 2026. Vampiros, hombres lobo, detectives sobrenaturales y ciudades donde la magia se esconde a plena vista."
-date: "2026-11-13"
+title: 'Fantasia Urbana en Espanol: Los Mejores Libros para Leer en 2026'
+description: >-
+  Descubre los mejores libros de fantasia urbana en espanol en 2026. Vampiros,
+  hombres lobo, detectives sobrenaturales y ciudades donde la magia se...
+date: '2026-11-13'
 ---
 
 # Fantasía Urbana en Español: Los Mejores Libros para Leer en 2026

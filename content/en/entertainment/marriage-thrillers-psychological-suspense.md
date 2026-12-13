@@ -1,7 +1,9 @@
 ---
-title: "Marriage Thrillers: Books Where the Biggest Threat Is the Person You Married"
-description: "Marriage thrillers turn the most intimate relationship into a psychological battlefield. Here's why novels about toxic marriages, secret lives, and weaponized trust dominate bestseller lists."
-date: "2026-09-02"
+title: 'Marriage Thrillers: Books Where the Biggest Threat Is the Person You Married'
+description: >-
+  Marriage thrillers turn the most intimate relationship into a psychological
+  battlefield. Here's why novels about toxic marriages, secret lives, and...
+date: '2026-09-02'
 ---
 
 # Marriage Thrillers: Books Where the Biggest Threat Is the Person You Married

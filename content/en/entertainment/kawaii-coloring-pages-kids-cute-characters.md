@@ -1,7 +1,11 @@
 ---
-title: "Kawaii Coloring Pages for Kids: Why Cute Characters Keep Children Engaged Longer"
-description: "Discover why kawaii-style coloring pages captivate young children, how cute characters support focus and creativity, and what makes the kawaii aesthetic uniquely effective for ages 3-7."
-date: "2026-10-03"
+title: >-
+  Kawaii Coloring Pages for Kids: Why Cute Characters Keep Children Engaged
+  Longer
+description: >-
+  Discover why kawaii-style coloring pages captivate young children, how cute
+  characters support focus and creativity, and what makes the kawaii...
+date: '2026-10-03'
 ---
 
 # Kawaii Coloring Pages for Kids: Why Cute Characters Keep Children Engaged Longer

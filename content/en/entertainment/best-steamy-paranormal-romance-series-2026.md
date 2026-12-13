@@ -1,7 +1,9 @@
 ---
-title: "Best Steamy Paranormal Romance Series to Devour in 2026"
-description: "Discover the best steamy paranormal romance series of 2026 — from shifter sagas and vampire dynasties to monster romance and gargoyle love stories. Your next obsession starts here."
-date: "2026-10-24"
+title: Best Steamy Paranormal Romance Series to Devour in 2026
+description: >-
+  Discover the best steamy paranormal romance series of 2026 — from shifter
+  sagas and vampire dynasties to monster romance and gargoyle love stories...
+date: '2026-10-24'
 ---
 
 # Best Steamy Paranormal Romance Series to Devour in 2026

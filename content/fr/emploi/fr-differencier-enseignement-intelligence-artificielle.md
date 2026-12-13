@@ -1,7 +1,9 @@
 ---
-title: "Differencier l'Enseignement grace a l'Intelligence Artificielle"
-description: "Comment utiliser l'IA pour differencier efficacement en classe. Exercices adaptes par niveau, parcours personnalises, supports varies : methodes concretes pour repondre aux besoins de chaque eleve sans multiplier votre charge de travail."
-date: "2026-09-17"
+title: Differencier l'Enseignement grace a l'Intelligence Artificielle
+description: >-
+  Comment utiliser l'IA pour differencier efficacement en classe. Exercices
+  adaptes par niveau, parcours personnalises, supports varies : methodes...
+date: '2026-09-17'
 ---
 
 # Différencier l'Enseignement grâce à l'Intelligence Artificielle

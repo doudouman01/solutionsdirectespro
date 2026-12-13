@@ -1,7 +1,11 @@
 ---
-title: "How to Read Body Language: The Science-Backed Guide to Reading People Like a Pro"
-description: "Learn how to read body language accurately using the cluster method, baseline technique, and 5 Golden Rules. A science-backed guide grounded in the research of Paul Ekman and Joe Navarro."
-date: "2026-10-26"
+title: >-
+  How to Read Body Language: The Science-Backed Guide to Reading People Like a
+  Pro
+description: >-
+  Learn how to read body language accurately using the cluster method, baseline
+  technique, and 5 Golden Rules. A science-backed guide grounded in the...
+date: '2026-10-26'
 ---
 
 # How to Read Body Language: The Science-Backed Guide to Reading People Like a Pro

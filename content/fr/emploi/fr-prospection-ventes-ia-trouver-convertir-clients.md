@@ -1,7 +1,9 @@
 ---
-title: "Prospection et Ventes : Utiliser l'IA pour Trouver et Convertir des Clients"
-description: "Comment utiliser l'intelligence artificielle pour ameliorer votre prospection et vos ventes en tant que solopreneur. Recherche de prospects, messages personnalises, propositions commerciales et suivi client assistes par l'IA."
-date: "2026-09-17"
+title: 'Prospection et Ventes : Utiliser l''IA pour Trouver et Convertir des Clients'
+description: >-
+  Comment utiliser l'intelligence artificielle pour ameliorer votre prospection
+  et vos ventes en tant que solopreneur. Recherche de prospects, messages...
+date: '2026-09-17'
 ---
 
 # Prospection et Ventes : Utiliser l'IA pour Trouver et Convertir des Clients

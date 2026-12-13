@@ -1,7 +1,10 @@
 ---
-title: "Vikingehistorie i moderne litteratur: hvorfor vi stadig er fascinerede"
-description: "Vikingelitteratur er steget med 45 % i salg siden 2020. Her er den videnskabelige forklaring på vores fascination, hvad historien faktisk fortæller os, og hvorfor de bedste vikingeromaner handler om mere end kamp."
-date: "2026-09-01"
+title: 'Vikingehistorie i moderne litteratur: hvorfor vi stadig er fascinerede'
+description: >-
+  Vikingelitteratur er steget med 45 % i salg siden 2020. Her er den
+  videnskabelige forklaring på vores fascination, hvad historien faktisk
+  fortæller os...
+date: '2026-09-01'
 ---
 
 # Vikingehistorie i moderne litteratur: hvorfor vi stadig er fascinerede

@@ -1,7 +1,11 @@
 ---
-title: "Diacheirisi Thymou: Technikes gia Ellines pou Ekrignyontai kai Meta Metanionoyn"
-description: "Praktikes technikes diacheirisis thymou gia tin elliniki pragmatikotita. Apo tin ekrixi ston elegcho: to protokolo 4 vimaton, technikes geiosis kai i epistimi piso apo ton thymo."
-date: "2026-11-14"
+title: >-
+  Diacheirisi Thymou: Technikes gia Ellines pou Ekrignyontai kai Meta
+  Metanionoyn
+description: >-
+  Praktikes technikes diacheirisis thymou gia tin elliniki pragmatikotita. Apo
+  tin ekrixi ston elegcho: to protokolo 4 vimaton, technikes geiosis kai i...
+date: '2026-11-14'
 ---
 
 # Διαχείριση Θυμού: Τεχνικές για Έλληνες που Εκρήγνυνται και Μετά Μετανιώνουν

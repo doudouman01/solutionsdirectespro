@@ -1,7 +1,11 @@
 ---
-title: "Why Baltimore Makes the Perfect Setting for Crime Fiction (And 5 Reasons You Can't Look Away)"
-description: "Baltimore has one of the highest homicide rates in the U.S. and has produced some of the most acclaimed crime fiction in English. Here's why the city's contradictions make it the ultimate crime setting."
-date: "2026-08-31"
+title: >-
+  Why Baltimore Makes the Perfect Setting for Crime Fiction (And 5 Reasons You
+  Can't Look Away)
+description: >-
+  Baltimore has one of the highest homicide rates in the U.S. and has produced
+  some of the most acclaimed crime fiction in English. Here's why the city's...
+date: '2026-08-31'
 ---
 
 # Why Baltimore Makes the Perfect Setting for Crime Fiction (And 5 Reasons You Can't Look Away)

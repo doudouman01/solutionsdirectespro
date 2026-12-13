@@ -1,7 +1,11 @@
 ---
-title: "The Best Exercises for Women Over 40 Who Hate the Gym: Home Workouts That Actually Burn Fat and Build Strength"
-description: "Practical exercise guide for women over 40 who want to lose weight and build strength without a gym membership. Covers bodyweight workouts, resistance bands, HIIT adapted for 40+, walking programs, and how to start with zero experience."
-date: "2026-12-01"
+title: >-
+  The Best Exercises for Women Over 40 Who Hate the Gym: Home Workouts That
+  Actually Burn Fat and Build Strength
+description: >-
+  Practical exercise guide for women over 40 who want to lose weight and build
+  strength without a gym membership. Covers bodyweight workouts, resistance...
+date: '2026-12-01'
 ---
 
 # The Best Exercises for Women Over 40 Who Hate the Gym: Home Workouts That Actually Burn Fat and Build Strength

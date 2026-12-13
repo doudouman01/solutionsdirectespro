@@ -1,7 +1,11 @@
 ---
-title: "AI Lead Generation for Real Estate: Tools and Strategies That Actually Work in 2026"
-description: "Stop buying overpriced leads from portals. Learn how real estate agents are using AI to generate qualified leads through predictive prospecting, automated outreach, expired listing conversion, and FSBO systems."
-date: "2026-11-14"
+title: >-
+  AI Lead Generation for Real Estate: Tools and Strategies That Actually Work in
+  2026
+description: >-
+  Stop buying overpriced leads from portals. Learn how real estate agents are
+  using AI to generate qualified leads through predictive prospecting...
+date: '2026-11-14'
 ---
 
 # AI Lead Generation for Real Estate: Tools and Strategies That Actually Work in 2026

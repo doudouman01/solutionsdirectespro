@@ -1,7 +1,12 @@
 ---
-title: "De bedste danske thrillere i 2026: nordisk noir, historisk drama og nye stemmer"
-description: "Nordisk noir genererer over 1,5 milliarder kroner i årligt salg på verdensplan. Her er hvad der gør genren unik, hvorfor den vokser i 2026, og hvilke bøger der fortjener din opmærksomhed."
-date: "2026-09-01"
+title: >-
+  De bedste danske thrillere i 2026: nordisk noir, historisk drama og nye
+  stemmer
+description: >-
+  Nordisk noir genererer over 1,5 milliarder kroner i årligt salg på
+  verdensplan. Her er hvad der gør genren unik, hvorfor den vokser i 2026, og
+  hvilke...
+date: '2026-09-01'
 ---
 
 # De bedste danske thrillere i 2026: nordisk noir, historisk drama og nye stemmer

@@ -1,7 +1,9 @@
 ---
-title: "Stoicism and Anger Management: The Art of Never Reacting"
-description: "Marcus Aurelius controlled an empire without losing his temper. Learn how Stoic philosophy can help you master anger, reduce stress, and respond instead of reacting."
-date: "2026-11-29"
+title: 'Stoicism and Anger Management: The Art of Never Reacting'
+description: >-
+  Marcus Aurelius controlled an empire without losing his temper. Learn how
+  Stoic philosophy can help you master anger, reduce stress, and respond...
+date: '2026-11-29'
 ---
 
 # Stoicism and Anger Management: The Art of Never Reacting

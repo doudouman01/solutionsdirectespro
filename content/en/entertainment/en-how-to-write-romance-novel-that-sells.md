@@ -1,7 +1,11 @@
 ---
-title: "How to Write a Romance Novel That Actually Sells: The Complete Guide for New Authors"
-description: "Writing romance is not about inspiration — it is about understanding what readers want and delivering it with skill. This guide covers structure, tropes, characters, pacing, and the business decisions that separate selling authors from struggling ones."
-date: "2026-09-10"
+title: >-
+  How to Write a Romance Novel That Actually Sells: The Complete Guide for New
+  Authors
+description: >-
+  Writing romance is not about inspiration — it is about understanding what
+  readers want and delivering it with skill. This guide covers structure...
+date: '2026-09-10'
 ---
 
 # How to Write a Romance Novel That Actually Sells: The Complete Guide for New Authors

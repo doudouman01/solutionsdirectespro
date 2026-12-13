@@ -1,7 +1,9 @@
 ---
-title: "Best AI Prompts to Make Money Online in 2026"
-description: "Discover how the right AI prompts can help you build real income streams. From digital products to freelance services, here are proven prompt strategies that pay off."
-date: "2026-10-04"
+title: Best AI Prompts to Make Money Online in 2026
+description: >-
+  Discover how the right AI prompts can help you build real income streams. From
+  digital products to freelance services, here are proven prompt...
+date: '2026-10-04'
 ---
 
 # Best AI Prompts to Make Money Online in 2026

@@ -1,7 +1,11 @@
 ---
-title: "Christmas Mocktail Recipes: 10 Alcohol-Free Holiday Drinks That Belong on Every Table"
-description: "Elevate your holiday gatherings with these 10 stunning Christmas mocktail recipes — warm, cold, sparkling, and creamy options that prove alcohol-free drinks can be the star of the party. Full recipes with ingredients, instructions, batch prep, and presentation tips."
-date: "2026-10-26"
+title: >-
+  Christmas Mocktail Recipes: 10 Alcohol-Free Holiday Drinks That Belong on
+  Every Table
+description: >-
+  Elevate your holiday gatherings with these 10 stunning Christmas mocktail
+  recipes — warm, cold, sparkling, and creamy options that prove alcohol-free...
+date: '2026-10-26'
 ---
 
 # Christmas Mocktail Recipes: 10 Alcohol-Free Holiday Drinks That Belong on Every Table
@@ -286,8 +290,8 @@ For a larger party of 20 or more, add the Sparkling Cranberry Ginger Fizz and th
 **Also read:**
 - [Christmas Cocktail Recipes: Warm, Cold & Mocktail Recipes for the Perfect Holiday](/articles/en/entertainment/christmas-cocktail-recipes-warm-cold-mocktails)
 - [How to Host the Perfect Christmas Cocktail Party: Complete Planning Guide](/articles/en/luxury/christmas-cocktail-party-hosting-guide)
-- [Warm Winter Cocktails: 15 Recipes That Turn Cold Nights Into Celebrations](/articles/en/relationships/warm-winter-cocktails-recipes-cold-nights)
-- [Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season](/articles/en/entertainment/signature-christmas-drinks-recipes-2026)
+- [Warm Winter Cocktails: 15 Recipes That Turn Cold Nights Into Celebrations](/articles/en/entertainment/warm-winter-cocktails-recipes-cold-nights)
+- [Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season](/articles/en/relationships/signature-christmas-drinks-recipes-2026)
 
 ---
 

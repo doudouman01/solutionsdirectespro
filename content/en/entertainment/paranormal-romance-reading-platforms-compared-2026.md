@@ -1,7 +1,9 @@
 ---
-title: "Where to Read Paranormal Romance in 2026: Every Platform Compared"
-description: "Discover the best platforms for reading paranormal romance in 2026, from Kindle Unlimited to Kobo Plus, with tips on finding free PNR books, ARC reading, and the biggest catalogs for shifter, vampire, and fae romance."
-date: "2026-10-24"
+title: 'Where to Read Paranormal Romance in 2026: Every Platform Compared'
+description: >-
+  Discover the best platforms for reading paranormal romance in 2026, from
+  Kindle Unlimited to Kobo Plus, with tips on finding free PNR books, ARC...
+date: '2026-10-24'
 ---
 
 # Where to Read Paranormal Romance in 2026: Every Platform Compared

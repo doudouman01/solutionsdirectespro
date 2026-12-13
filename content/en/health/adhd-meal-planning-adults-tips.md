@@ -1,7 +1,9 @@
 ---
-title: "ADHD Meal Planning for Adults: How to Feed Yourself Without the Overwhelm"
-description: "Practical ADHD meal planning strategies for adults who struggle with executive function, decision fatigue, and time blindness. Simplify cooking with structure that works with your brain."
-date: "2026-10-01"
+title: 'ADHD Meal Planning for Adults: How to Feed Yourself Without the Overwhelm'
+description: >-
+  Practical ADHD meal planning strategies for adults who struggle with executive
+  function, decision fatigue, and time blindness. Simplify cooking with...
+date: '2026-10-01'
 ---
 
 # ADHD Meal Planning for Adults: How to Feed Yourself Without the Overwhelm

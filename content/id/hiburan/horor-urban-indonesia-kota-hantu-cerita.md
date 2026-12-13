@@ -1,7 +1,10 @@
 ---
-title: "Horor Urban Indonesia: Ketika Hantu Tidak Tinggal di Desa, Tapi di Apartemenmu"
-description: "Gelombang baru horor Indonesia berpindah dari desa ke kota. Dari kos-kosan Jakarta hingga apartemen Bandung, inilah mengapa horor urban Indonesia lebih menakutkan dari yang kamu kira."
-date: "2026-11-14"
+title: 'Horor Urban Indonesia: Ketika Hantu Tidak Tinggal di Desa, Tapi di Apartemenmu'
+description: >-
+  Gelombang baru horor Indonesia berpindah dari desa ke kota. Dari kos-kosan
+  Jakarta hingga apartemen Bandung, inilah mengapa horor urban Indonesia
+  lebih...
+date: '2026-11-14'
 ---
 
 # Horor Urban Indonesia: Ketika Hantu Tidak Tinggal di Desa, Tapi di Apartemenmu

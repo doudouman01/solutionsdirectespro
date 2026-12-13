@@ -1,7 +1,11 @@
 ---
-title: "Comment Neutraliser un Manipulateur au Travail : Techniques, Droits et Stratégies de Défense"
-description: "Guide complet pour identifier et neutraliser un manipulateur au travail. Types de manipulateurs, red flags, techniques de défense (gray rock, miroir froid, indifférence stratégique), protection juridique selon le droit du travail français, et plan de reconstruction."
-date: "2026-10-26"
+title: >-
+  Comment Neutraliser un Manipulateur au Travail : Techniques, Droits et
+  Stratégies de Défense
+description: >-
+  Guide complet pour identifier et neutraliser un manipulateur au travail. Types
+  de manipulateurs, red flags, techniques de défense (gray rock, miroir...
+date: '2026-10-26'
 ---
 
 # Comment Neutraliser un Manipulateur au Travail : Techniques, Droits et Stratégies de Défense

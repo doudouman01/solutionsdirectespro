@@ -1,7 +1,11 @@
 ---
-title: "L'IA menace les métiers comptables : comment s'adapter et rester indispensable en 2026"
-description: "Aides-comptables et experts-comptables figurent parmi les métiers les plus fragilisés par l'IA. Voici comment transformer cette menace en opportunité pour votre carrière."
-date: "2026-11-29"
+title: >-
+  L'IA menace les métiers comptables : comment s'adapter et rester indispensable
+  en 2026
+description: >-
+  Aides-comptables et experts-comptables figurent parmi les métiers les plus
+  fragilisés par l'IA. Voici comment transformer cette menace en opportunité...
+date: '2026-11-29'
 ---
 
 # L'IA menace les métiers comptables : comment s'adapter et rester indispensable en 2026

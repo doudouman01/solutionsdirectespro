@@ -1,7 +1,12 @@
 ---
-title: "Novels About Family Secrets and Generational Curses: Fiction That Explores What Families Hide"
-description: "The best novels about family secrets explore generational trauma, hidden pasts, and the price of silence. Here's why readers are drawn to fiction built on what families refuse to say."
-date: "2026-09-02"
+title: >-
+  Novels About Family Secrets and Generational Curses: Fiction That Explores
+  What Families Hide
+description: >-
+  The best novels about family secrets explore generational trauma, hidden
+  pasts, and the price of silence. Here's why readers are drawn to fiction
+  built...
+date: '2026-09-02'
 ---
 
 # Novels About Family Secrets and Generational Curses: Fiction That Explores What Families Hide

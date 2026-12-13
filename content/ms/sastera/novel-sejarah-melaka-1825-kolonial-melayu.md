@@ -1,9 +1,20 @@
 ---
-title: "Novel Sejarah Melaka 1825: Apabila Fiksyen Menghidupkan Semula Era Kolonial Melalui Mata Melayu"
-description: "Temui bagaimana novel Pelabuhan Melaka menghidupkan semula era peralihan kuasa 1825 di Melaka -- dari perspektif Melayu yang jarang diceritakan dalam sastera moden."
-date: "2026-11-14"
-category: "sastera"
-tags: ["novel sejarah Melaka", "sejarah Melaka 1825", "era kolonial Melayu", "novel sastera Melayu", "fiksyen sejarah Malaysia", "Perjanjian Inggeris-Belanda 1824", "sastera Melayu moden"]
+title: >-
+  Novel Sejarah Melaka 1825: Apabila Fiksyen Menghidupkan Semula Era Kolonial
+  Melalui Mata Melayu
+description: >-
+  Temui bagaimana novel Pelabuhan Melaka menghidupkan semula era peralihan kuasa
+  1825 di Melaka -- dari perspektif Melayu yang jarang diceritakan dalam...
+date: '2026-11-14'
+category: sastera
+tags:
+  - novel sejarah Melaka
+  - sejarah Melaka 1825
+  - era kolonial Melayu
+  - novel sastera Melayu
+  - fiksyen sejarah Malaysia
+  - Perjanjian Inggeris-Belanda 1824
+  - sastera Melayu moden
 ---
 
 # Novel Sejarah Melaka 1825: Apabila Fiksyen Menghidupkan Semula Era Kolonial Melalui Mata Melayu

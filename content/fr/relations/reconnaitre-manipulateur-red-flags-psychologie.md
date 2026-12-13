@@ -1,7 +1,9 @@
 ---
-title: "Comment reconnaître un manipulateur : les red flags à ne jamais ignorer"
-description: "Gaslighting, love bombing, triangulation... Apprenez à identifier les 12 tactiques des manipulateurs et à vous en protéger grâce à la psychologie comportementale."
-date: "2026-11-29"
+title: 'Comment reconnaître un manipulateur : les red flags à ne jamais ignorer'
+description: >-
+  Gaslighting, love bombing, triangulation... Apprenez à identifier les 12
+  tactiques des manipulateurs et à vous en protéger grâce à la psychologie...
+date: '2026-11-29'
 ---
 
 # Comment reconnaître un manipulateur : les red flags à ne jamais ignorer

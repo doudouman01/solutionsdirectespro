@@ -1,7 +1,11 @@
 ---
-title: "The Sleep-Weight Loss Connection: Why Women Over 40 Can't Lose Weight Without Fixing Their Sleep"
-description: "How poor sleep sabotages weight loss after 40. Covers the science of sleep and metabolism, hormonal disruption, cortisol, insulin resistance, practical sleep strategies for perimenopausal women, and how to fix night sweats and insomnia."
-date: "2026-12-01"
+title: >-
+  The Sleep-Weight Loss Connection: Why Women Over 40 Can't Lose Weight Without
+  Fixing Their Sleep
+description: >-
+  How poor sleep sabotages weight loss after 40. Covers the science of sleep and
+  metabolism, hormonal disruption, cortisol, insulin resistance, practical...
+date: '2026-12-01'
 ---
 
 # The Sleep-Weight Loss Connection: Why Women Over 40 Can't Lose Weight Without Fixing Their Sleep

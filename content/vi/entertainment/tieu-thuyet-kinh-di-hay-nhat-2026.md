@@ -1,7 +1,9 @@
 ---
-title: "Top Tiểu Thuyết Kinh Dị Hay Nhất Nên Đọc Năm 2026"
-description: "Khám phá những tiểu thuyết kinh dị hay nhất năm 2026 — từ kinh điển thế giới đến những tác phẩm mới đầy ám ảnh. Danh sách đọc hoàn chỉnh cho người yêu thể loại kinh dị."
-date: "2026-10-27"
+title: Top Tiểu Thuyết Kinh Dị Hay Nhất Nên Đọc Năm 2026
+description: >-
+  Khám phá những tiểu thuyết kinh dị hay nhất năm 2026 — từ kinh điển thế giới
+  đến những tác phẩm mới đầy ám ảnh. Danh sách đọc hoàn chỉnh cho người yêu...
+date: '2026-10-27'
 ---
 
 # Top Tiểu Thuyết Kinh Dị Hay Nhất Nên Đọc Năm 2026

@@ -1,7 +1,9 @@
 ---
-title: "Kryminał z Zakopanego: Polskie zagadki kryminalne w górskim krajobrazie"
-description: "Mroczne tajemnice w Tatrach — kryminały z Zakopanego i polskich gór. Najlepsze polskie kryminały z regionalnym klimatem, które wciągają od pierwszej strony."
-date: "2026-11-29"
+title: 'Kryminał z Zakopanego: Polskie zagadki kryminalne w górskim krajobrazie'
+description: >-
+  Mroczne tajemnice w Tatrach — kryminały z Zakopanego i polskich gór. Najlepsze
+  polskie kryminały z regionalnym klimatem, które wciągają od pierwszej...
+date: '2026-11-29'
 ---
 
 # Kryminał z Zakopanego: Polskie zagadki kryminalne w górskim krajobrazie

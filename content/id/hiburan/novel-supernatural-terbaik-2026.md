@@ -1,7 +1,9 @@
 ---
-title: "Novel Supernatural Terbaik tentang Kebangkitan dan Dunia Ghaib 2026"
-description: "Senarai novel supernatural terbaik 2026 — cerita seram, misteri, dan dunia ghaib yang wajib dibaca. Dari karya klasik hingga penulis baharu yang menggemparkan."
-date: "2026-10-27"
+title: Novel Supernatural Terbaik tentang Kebangkitan dan Dunia Ghaib 2026
+description: >-
+  Senarai novel supernatural terbaik 2026 — cerita seram, misteri, dan dunia
+  ghaib yang wajib dibaca. Dari karya klasik hingga penulis baharu yang...
+date: '2026-10-27'
 ---
 
 # Novel Supernatural Terbaik 2026: Panduan Lengkap Pencinta Cerita Ghaib, Seram dan Misteri

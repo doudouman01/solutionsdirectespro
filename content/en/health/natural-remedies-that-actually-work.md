@@ -1,7 +1,11 @@
 ---
-title: "Natural Remedies That Actually Work: What Science Supports and What's Just Hype"
-description: "The global herbal supplement market is worth $130 billion, but only a fraction of remedies have clinical evidence. Here are the 5 that work, the 4 that don't, and how to use them safely."
-date: "2026-08-31"
+title: >-
+  Natural Remedies That Actually Work: What Science Supports and What's Just
+  Hype
+description: >-
+  The global herbal supplement market is worth $130 billion, but only a fraction
+  of remedies have clinical evidence. Here are the 5 that work, the 4 that...
+date: '2026-08-31'
 ---
 
 # Natural Remedies That Actually Work: What Science Supports and What's Just Hype

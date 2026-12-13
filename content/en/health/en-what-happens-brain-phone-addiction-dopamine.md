@@ -1,7 +1,9 @@
 ---
-title: "What Happens to Your Brain When You Can't Stop Checking Your Phone"
-description: "The neuroscience behind phone addiction explained. How dopamine, the Default Mode Network, and receptor desensitization keep you scrolling, and what science says about reversing the cycle."
-date: "2026-09-17"
+title: What Happens to Your Brain When You Can't Stop Checking Your Phone
+description: >-
+  The neuroscience behind phone addiction explained. How dopamine, the Default
+  Mode Network, and receptor desensitization keep you scrolling, and what...
+date: '2026-09-17'
 ---
 
 # What Happens to Your Brain When You Can't Stop Checking Your Phone

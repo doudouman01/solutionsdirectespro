@@ -1,7 +1,9 @@
 ---
-title: "Gotische thrillers uit Nederland: duistere verhalen van water en geheimen"
-description: "De gotische thriller combineert atmosfeer, mysterie en een setting die zelf een personage is. Ontdek waarom het Nederlandse landschap — water, polders, oude dorpen — perfect is voor dit genre."
-date: "2026-09-07"
+title: 'Gotische thrillers uit Nederland: duistere verhalen van water en geheimen'
+description: >-
+  De gotische thriller combineert atmosfeer, mysterie en een setting die zelf
+  een personage is. Ontdek waarom het Nederlandse landschap — water, polders...
+date: '2026-09-07'
 ---
 
 # Gotische thrillers uit Nederland: duistere verhalen van water en geheimen

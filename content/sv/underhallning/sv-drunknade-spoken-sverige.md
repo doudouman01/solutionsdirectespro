@@ -1,7 +1,9 @@
 ---
-title: "De dränkta och deras hemligheter: Sveriges mörkaste vattenlegender"
-description: "Sverige har över 100.000 insjöar och en av världens rikaste traditioner av vattenfolklore. Här är vetenskapen och historien bakom näcken, sjörået och gasterna — och varför vi fortfarande berättar dessa historier."
-date: "2026-09-01"
+title: 'De dränkta och deras hemligheter: Sveriges mörkaste vattenlegender'
+description: >-
+  Sverige har över 100.000 insjöar och en av världens rikaste traditioner av
+  vattenfolklore. Här är vetenskapen och historien bakom näcken, sjörået och...
+date: '2026-09-01'
 ---
 
 # De dränkta och deras hemligheter: Sveriges mörkaste vattenlegender

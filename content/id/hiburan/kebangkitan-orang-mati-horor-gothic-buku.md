@@ -1,7 +1,10 @@
 ---
-title: "Kebangkitan Orang Mati dalam Horor Gothic: Ketika yang Kembali Membawa Sesuatu"
-description: "Mengapa cerita tentang orang mati yang hidup kembali adalah horor paling menakutkan? Dari Pet Sematary hingga pocong, dari Frankenstein hingga Beaumont — eksplorasi trope kebangkitan dalam sastra horor."
-date: "2026-11-14"
+title: 'Kebangkitan Orang Mati dalam Horor Gothic: Ketika yang Kembali Membawa Sesuatu'
+description: >-
+  Mengapa cerita tentang orang mati yang hidup kembali adalah horor paling
+  menakutkan? Dari Pet Sematary hingga pocong, dari Frankenstein hingga
+  Beaumont...
+date: '2026-11-14'
 ---
 
 # Kebangkitan Orang Mati dalam Horor Gothic: Ketika yang Kembali Membawa Sesuatu

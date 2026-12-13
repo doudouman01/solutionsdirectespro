@@ -1,7 +1,12 @@
 ---
-title: "Screen Time Effects on Children's Brain: What the Science Actually Says About Development"
-description: "What does screen time really do to your child's developing brain? A science-backed guide covering the NIH ABCD study, dopamine loops, attention span research, age-specific impacts, and evidence-based guidelines from toddler through teenager."
-date: "2026-10-26"
+title: >-
+  Screen Time Effects on Children's Brain: What the Science Actually Says About
+  Development
+description: >-
+  What does screen time really do to your child's developing brain? A
+  science-backed guide covering the NIH ABCD study, dopamine loops, attention
+  span...
+date: '2026-10-26'
 ---
 
 # Screen Time Effects on Children's Brain: What the Science Actually Says About Development

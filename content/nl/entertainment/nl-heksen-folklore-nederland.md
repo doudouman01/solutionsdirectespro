@@ -1,7 +1,9 @@
 ---
-title: "Heksen in Nederland: de duistere geschiedenis die we liever vergeten"
-description: "Tussen 1450 en 1750 werden minstens 200 mensen in Nederland geëxecuteerd op beschuldiging van hekserij. Hier is de werkelijke geschiedenis, de wetenschap achter de hysterie, en waarom het ons vandaag nog raakt."
-date: "2026-09-01"
+title: 'Heksen in Nederland: de duistere geschiedenis die we liever vergeten'
+description: >-
+  Tussen 1450 en 1750 werden minstens 200 mensen in Nederland geëxecuteerd op
+  beschuldiging van hekserij. Hier is de werkelijke geschiedenis, de...
+date: '2026-09-01'
 ---
 
 # Heksen in Nederland: de duistere geschiedenis die we liever vergeten

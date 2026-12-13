@@ -1,7 +1,11 @@
 ---
-title: "Comment Ne Pas Réagir aux Provocations : Le Guide Complet pour Reprendre le Contrôle"
-description: "Découvrez pourquoi vous réagissez impulsivement aux provocations et comment arrêter. Neuroscience, techniques stoïciennes, pause stratégique et exercices pratiques pour garder votre calme en toute situation."
-date: "2026-10-26"
+title: >-
+  Comment Ne Pas Réagir aux Provocations : Le Guide Complet pour Reprendre le
+  Contrôle
+description: >-
+  Découvrez pourquoi vous réagissez impulsivement aux provocations et comment
+  arrêter. Neuroscience, techniques stoïciennes, pause stratégique et...
+date: '2026-10-26'
 ---
 
 # Comment Ne Pas Réagir aux Provocations : Le Guide Complet pour Reprendre le Contrôle

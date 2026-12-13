@@ -1,7 +1,9 @@
 ---
-title: "Cerita Seram Melayu: Novel Misteri dan Supernatural yang Wajib Dibaca"
-description: "Panduan lengkap cerita seram Melayu — novel misteri, supernatural, dan horor terbaik dari dunia Melayu dan Nusantara. Dari legenda lama hingga penulis moden yang menggerunkan."
-date: "2026-10-27"
+title: 'Cerita Seram Melayu: Novel Misteri dan Supernatural yang Wajib Dibaca'
+description: >-
+  Panduan lengkap cerita seram Melayu — novel misteri, supernatural, dan horor
+  terbaik dari dunia Melayu dan Nusantara. Dari legenda lama hingga penulis...
+date: '2026-10-27'
 ---
 
 # Cerita Seram Melayu: Novel Misteri dan Supernatural yang Wajib Dibaca

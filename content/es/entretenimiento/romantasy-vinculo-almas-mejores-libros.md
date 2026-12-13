@@ -1,7 +1,11 @@
 ---
-title: "Vinculo de Almas en Romantasy: Los Mejores Libros Donde Dos Personas Estan Magicamente Conectadas"
-description: "Descubre los mejores libros de romantasy con vinculo de almas, soul bond y conexion magica. Desde ACOTAR hasta La Ladrona de Estrellas, novelas donde sentir lo que el otro siente lo cambia todo."
-date: "2026-11-13"
+title: >-
+  Vinculo de Almas en Romantasy: Los Mejores Libros Donde Dos Personas Estan
+  Magicamente Conectadas
+description: >-
+  Descubre los mejores libros de romantasy con vinculo de almas, soul bond y
+  conexion magica. Desde ACOTAR hasta La Ladrona de Estrellas, novelas donde...
+date: '2026-11-13'
 ---
 
 # Vínculo de Almas en Romantasy: Los Mejores Libros Donde Dos Personas Están Mágicamente Conectadas

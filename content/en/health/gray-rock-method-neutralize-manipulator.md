@@ -1,7 +1,10 @@
 ---
-title: "The Gray Rock Method: How to Neutralize a Manipulator Without a Fight"
-description: "Learn the Gray Rock Method — the evidence-based technique for disarming narcissists and manipulators by becoming emotionally uninteresting. Includes step-by-step implementation, the JADE Trap, BIFF communication, and when to use (or avoid) this strategy."
-date: "2026-10-26"
+title: 'The Gray Rock Method: How to Neutralize a Manipulator Without a Fight'
+description: >-
+  Learn the Gray Rock Method — the evidence-based technique for disarming
+  narcissists and manipulators by becoming emotionally uninteresting.
+  Includes...
+date: '2026-10-26'
 ---
 
 # The Gray Rock Method: How to Neutralize a Manipulator Without a Fight

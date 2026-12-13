@@ -1,7 +1,11 @@
 ---
-title: "BookTok España: el fenómeno que está transformando la industria del libro en 2026"
-description: "6,3 millones de ejemplares y 116 millones de euros. BookTok ha cambiado las reglas del juego editorial en España. Descubre cómo y qué leer según las tendencias."
-date: "2026-11-29"
+title: >-
+  BookTok España: el fenómeno que está transformando la industria del libro en
+  2026
+description: >-
+  6,3 millones de ejemplares y 116 millones de euros. BookTok ha cambiado las
+  reglas del juego editorial en España. Descubre cómo y qué leer según las...
+date: '2026-11-29'
 ---
 
 # BookTok España: el fenómeno que está transformando la industria del libro en 2026

@@ -1,7 +1,11 @@
 ---
-title: "Tajemnice PRL w literaturze polskiej: kiedy fikcja odkrywa to, co historia ukrywa"
-description: "Jak polska literatura mierzy sie z tajemnicami epoki komunistycznej. Od teczek SB po ukryte dokumenty — ksiazki, ktore pokazuja prawde o PRL, ktorej nie znajdziesz w podrecznikach."
-date: "2026-11-13"
+title: >-
+  Tajemnice PRL w literaturze polskiej: kiedy fikcja odkrywa to, co historia
+  ukrywa
+description: >-
+  Jak polska literatura mierzy sie z tajemnicami epoki komunistycznej. Od teczek
+  SB po ukryte dokumenty — ksiazki, ktore pokazuja prawde o PRL, ktorej...
+date: '2026-11-13'
 ---
 
 # Tajemnice PRL w literaturze polskiej: kiedy fikcja odkrywa to, co historia ukrywa

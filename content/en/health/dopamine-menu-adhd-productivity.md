@@ -1,7 +1,9 @@
 ---
-title: "The Dopamine Menu: How to Hack Your ADHD Brain for Productivity"
-description: "Learn how the Dopamine Menu system turns ADHD's reward-seeking nature into a productivity advantage. Plan around energy, not time, and make your brain work with you."
-date: "2026-10-01"
+title: 'The Dopamine Menu: How to Hack Your ADHD Brain for Productivity'
+description: >-
+  Learn how the Dopamine Menu system turns ADHD's reward-seeking nature into a
+  productivity advantage. Plan around energy, not time, and make your brain...
+date: '2026-10-01'
 ---
 
 # The Dopamine Menu: How to Hack Your ADHD Brain for Productivity

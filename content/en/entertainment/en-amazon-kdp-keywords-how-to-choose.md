@@ -1,7 +1,9 @@
 ---
-title: "Amazon KDP Keywords: How to Choose the Right 7 for Your Book"
-description: "Amazon gives you exactly 7 keyword fields. Each one is a strategic slot that determines which readers find your book. Here is the research process, the selection criteria, and the system for filling all seven with keywords that actually drive sales."
-date: "2026-09-10"
+title: 'Amazon KDP Keywords: How to Choose the Right 7 for Your Book'
+description: >-
+  Amazon gives you exactly 7 keyword fields. Each one is a strategic slot that
+  determines which readers find your book. Here is the research process, the...
+date: '2026-09-10'
 ---
 
 # Amazon KDP Keywords: How to Choose the Right 7 for Your Book

@@ -1,7 +1,11 @@
 ---
-title: "Dark Wood Furniture and Gothic Aesthetic: The Interior Design Trend Defining 2026"
-description: "Discover why dark wood furniture and gothic aesthetics are the defining interior design trend of 2026, from walnut bedroom sets to dark academia reading nooks and old money living rooms."
-date: "2026-10-24"
+title: >-
+  Dark Wood Furniture and Gothic Aesthetic: The Interior Design Trend Defining
+  2026
+description: >-
+  Discover why dark wood furniture and gothic aesthetics are the defining
+  interior design trend of 2026, from walnut bedroom sets to dark academia...
+date: '2026-10-24'
 ---
 
 # Dark Wood Furniture and Gothic Aesthetic: The Interior Design Trend Defining 2026

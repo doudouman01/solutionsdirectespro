@@ -1,7 +1,9 @@
 ---
-title: "Menopause et prise de poids : 5 erreurs que toutes les femmes font"
-description: "La menopause ne condamne pas a grossir. Decouvrez les 5 erreurs les plus courantes qui sabotent la perte de poids a la menopause et comment les corriger pour retrouver le controle de votre silhouette."
-date: "2026-11-27"
+title: 'Menopause et prise de poids : 5 erreurs que toutes les femmes font'
+description: >-
+  La menopause ne condamne pas a grossir. Decouvrez les 5 erreurs les plus
+  courantes qui sabotent la perte de poids a la menopause et comment les...
+date: '2026-11-27'
 ---
 
 # Ménopause et prise de poids : 5 erreurs que toutes les femmes font

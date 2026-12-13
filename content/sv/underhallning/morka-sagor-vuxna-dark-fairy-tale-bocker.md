@@ -1,7 +1,11 @@
 ---
-title: "Morka Sagor for Vuxna: Nar de Ursprungliga Berattelserna Far Tillbaka Sina Tander"
-description: "Fran Grimms grymma original till modern dark fairy tale fantasy -- utforska bocker dar sagor ar farliga, vackra och aldrig trygga. For lasare som vill ha magi med konsekvenser."
-date: "2026-11-13"
+title: >-
+  Morka Sagor for Vuxna: Nar de Ursprungliga Berattelserna Far Tillbaka Sina
+  Tander
+description: >-
+  Fran Grimms grymma original till modern dark fairy tale fantasy -- utforska
+  bocker dar sagor ar farliga, vackra och aldrig trygga. For lasare som vill...
+date: '2026-11-13'
 ---
 
 # Mörka Sagor för Vuxna: När de Ursprungliga Berättelserna Får Tillbaka Sina Tänder

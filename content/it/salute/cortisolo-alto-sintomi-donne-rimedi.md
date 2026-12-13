@@ -1,7 +1,12 @@
 ---
-title: "Cortisolo alto nelle donne: 10 sintomi che stai ignorando e come abbassarlo naturalmente"
-description: "Le donne producono il 40 % in più di cortisolo rispetto agli uomini in condizioni di stress. Ecco i 10 sintomi più comuni, perché le diete peggiorano le cose, e un protocollo in 4 pilastri per riequilibrarti."
-date: "2026-08-31"
+title: >-
+  Cortisolo alto nelle donne: 10 sintomi che stai ignorando e come abbassarlo
+  naturalmente
+description: >-
+  Le donne producono il 40 % in più di cortisolo rispetto agli uomini in
+  condizioni di stress. Ecco i 10 sintomi più comuni, perché le diete
+  peggiorano...
+date: '2026-08-31'
 ---
 
 # Cortisolo alto nelle donne: 10 sintomi che stai ignorando e come abbassarlo naturalmente

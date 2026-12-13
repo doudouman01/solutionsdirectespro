@@ -1,7 +1,9 @@
 ---
-title: "Tiểu Thuyết Lãng Mạn Siêu Nhiên Hay Nhất Nên Đọc Năm 2026"
-description: "Từ ma cà rồng đến phù thủy, từ gia tộc bí ẩn đến sức mạnh thức tỉnh — thể loại lãng mạn siêu nhiên đang bùng nổ. Khám phá những yếu tố làm nên một cuốn tiểu thuyết siêu nhiên xuất sắc và tại sao thể loại này khiến hàng triệu độc giả không thể đặt sách xuống."
-date: "2026-09-10"
+title: Tiểu Thuyết Lãng Mạn Siêu Nhiên Hay Nhất Nên Đọc Năm 2026
+description: >-
+  Từ ma cà rồng đến phù thủy, từ gia tộc bí ẩn đến sức mạnh thức tỉnh — thể loại
+  lãng mạn siêu nhiên đang bùng nổ. Khám phá những yếu tố làm nên một cuốn...
+date: '2026-09-10'
 ---
 
 # Tiểu Thuyết Lãng Mạn Siêu Nhiên Hay Nhất Nên Đọc Năm 2026

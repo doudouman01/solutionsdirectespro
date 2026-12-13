@@ -1,7 +1,11 @@
 ---
-title: "Les 7 meilleurs livres de developpement personnel pour reprendre le controle de votre vie"
-description: "Decouvrez les 7 livres de developpement personnel les plus impactants pour reprendre le controle de vos emotions, vos relations et votre carriere — du stoicisme a la psychologie moderne."
-date: "2026-11-27"
+title: >-
+  Les 7 meilleurs livres de developpement personnel pour reprendre le controle
+  de votre vie
+description: >-
+  Decouvrez les 7 livres de developpement personnel les plus impactants pour
+  reprendre le controle de vos emotions, vos relations et votre carriere — du...
+date: '2026-11-27'
 ---
 
 # Les 7 meilleurs livres de développement personnel pour reprendre le contrôle de votre vie

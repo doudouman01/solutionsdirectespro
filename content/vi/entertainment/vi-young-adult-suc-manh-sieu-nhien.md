@@ -1,7 +1,9 @@
 ---
-title: "Young Adult và Sức Mạnh Siêu Nhiên: Tại Sao Thanh Thiếu Niên Yêu Thể Loại Này"
-description: "Từ Harry Potter đến Twilight, từ Percy Jackson đến The Awakening — tiểu thuyết Young Adult siêu nhiên luôn nắm giữ trái tim của hàng triệu độc giả trẻ. Tìm hiểu tại sao thể loại này có sức hút vượt thời gian."
-date: "2026-09-10"
+title: 'Young Adult và Sức Mạnh Siêu Nhiên: Tại Sao Thanh Thiếu Niên Yêu Thể Loại Này'
+description: >-
+  Từ Harry Potter đến Twilight, từ Percy Jackson đến The Awakening — tiểu thuyết
+  Young Adult siêu nhiên luôn nắm giữ trái tim của hàng triệu độc giả trẻ...
+date: '2026-09-10'
 ---
 
 # Young Adult và Sức Mạnh Siêu Nhiên: Tại Sao Thanh Thiếu Niên Yêu Thể Loại Này

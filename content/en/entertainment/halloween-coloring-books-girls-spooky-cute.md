@@ -1,7 +1,9 @@
 ---
-title: "Halloween Coloring Books for Girls: Where Spooky Meets Cute"
-description: "A guide for parents looking for Halloween coloring books that appeal to girls ages 3-7. Why kawaii-style spooky characters outperform generic Halloween pages, and what to look for in a coloring book designed for young girls."
-date: "2026-10-03"
+title: 'Halloween Coloring Books for Girls: Where Spooky Meets Cute'
+description: >-
+  A guide for parents looking for Halloween coloring books that appeal to girls
+  ages 3-7. Why kawaii-style spooky characters outperform generic Halloween...
+date: '2026-10-03'
 ---
 
 # Halloween Coloring Books for Girls: Where Spooky Meets Cute

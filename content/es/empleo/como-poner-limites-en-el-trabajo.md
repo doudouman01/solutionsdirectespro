@@ -1,7 +1,9 @@
 ---
-title: "Como poner limites en el trabajo sin arruinar tu carrera"
-description: "Poner limites laborales no te hace menos profesional — te hace mas sostenible. Descubre como proteger tu tiempo, tu energia y tu bienestar sin sacrificar tu crecimiento profesional."
-date: "2026-09-07"
+title: Como poner limites en el trabajo sin arruinar tu carrera
+description: >-
+  Poner limites laborales no te hace menos profesional — te hace mas sostenible.
+  Descubre como proteger tu tiempo, tu energia y tu bienestar sin...
+date: '2026-09-07'
 ---
 
 # Como poner limites en el trabajo sin arruinar tu carrera

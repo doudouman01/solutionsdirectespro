@@ -1,7 +1,11 @@
 ---
-title: "Telehealth Nursing in 2026: How to Deliver Excellent Remote Patient Care with AI-Powered Tools"
-description: "A practical guide for nurses transitioning to telehealth or improving remote care delivery. Covers virtual assessment, triage protocols, remote monitoring, patient engagement, documentation, and AI tools that enhance virtual nursing practice."
-date: "2026-11-24"
+title: >-
+  Telehealth Nursing in 2026: How to Deliver Excellent Remote Patient Care with
+  AI-Powered Tools
+description: >-
+  A practical guide for nurses transitioning to telehealth or improving remote
+  care delivery. Covers virtual assessment, triage protocols, remote...
+date: '2026-11-24'
 ---
 
 # Telehealth Nursing in 2026: How to Deliver Excellent Remote Patient Care with AI-Powered Tools

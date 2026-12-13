@@ -1,7 +1,9 @@
 ---
-title: "Dark Romance Brasileiro: Os Livros Mais Intensos para Ler em 2026"
-description: "O dark romance e febre no Brasil. Descubra os livros mais intensos de autores brasileiros e independentes em 2026 — historias sombrias, proibidas e viciantes."
-date: "2026-12-07"
+title: 'Dark Romance Brasileiro: Os Livros Mais Intensos para Ler em 2026'
+description: >-
+  O dark romance e febre no Brasil. Descubra os livros mais intensos de autores
+  brasileiros e independentes em 2026 — historias sombrias, proibidas e...
+date: '2026-12-07'
 ---
 
 # Dark Romance Brasileiro: Os Livros Mais Intensos para Ler em 2026

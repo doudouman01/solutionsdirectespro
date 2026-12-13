@@ -1,7 +1,11 @@
 ---
-title: "Jornalismo Investigativo na Ficcao Brasileira: Quando a Literatura Revela o que a Realidade Esconde"
-description: "Descubra como a ficcao brasileira transforma jornalistas em herois e denuncia corrupcao, agronegocio e poder oculto atraves de thrillers investigativos que espelham a realidade do Brasil."
-date: "2026-11-13"
+title: >-
+  Jornalismo Investigativo na Ficcao Brasileira: Quando a Literatura Revela o
+  que a Realidade Esconde
+description: >-
+  Descubra como a ficcao brasileira transforma jornalistas em herois e denuncia
+  corrupcao, agronegocio e poder oculto atraves de thrillers investigativos...
+date: '2026-11-13'
 ---
 
 # Jornalismo Investigativo na Ficção Brasileira: Quando a Literatura Revela o que a Realidade Esconde

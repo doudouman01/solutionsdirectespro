@@ -1,7 +1,9 @@
 ---
-title: "How AI Is Transforming Client Onboarding for Wealth Managers"
-description: "Discover how wealth managers are using AI to streamline client onboarding — from pre-meeting prep to IPS creation. Cut onboarding time by 60%, reduce errors, and scale your practice without sacrificing the personal touch."
-date: "2026-10-26"
+title: How AI Is Transforming Client Onboarding for Wealth Managers
+description: >-
+  Discover how wealth managers are using AI to streamline client onboarding —
+  from pre-meeting prep to IPS creation. Cut onboarding time by 60%, reduce...
+date: '2026-10-26'
 ---
 
 # How AI Is Transforming Client Onboarding for Wealth Managers

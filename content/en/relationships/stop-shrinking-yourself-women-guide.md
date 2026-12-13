@@ -1,7 +1,9 @@
 ---
-title: "Why Women Shrink Themselves (And How to Stop)"
-description: "Women apologize 2x more than men, negotiate salary 4x less often, and speak 75% less in mixed-gender meetings. Here's the psychology behind self-shrinking and 6 steps to stop."
-date: "2026-08-31"
+title: Why Women Shrink Themselves (And How to Stop)
+description: >-
+  Women apologize 2x more than men, negotiate salary 4x less often, and speak
+  75% less in mixed-gender meetings. Here's the psychology behind...
+date: '2026-08-31'
 ---
 
 # Why Women Shrink Themselves (And How to Stop)

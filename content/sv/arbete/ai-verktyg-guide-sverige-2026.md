@@ -1,7 +1,9 @@
 ---
-title: "AI-verktyg for svenska yrkesverksamma: Den kompletta guiden 2026"
-description: "Hur svenska yrkesverksamma anvander AI for att effektivisera arbetet. Praktisk guide till ChatGPT, Claude, Gemini och Copilot — med svenska exempel, GDPR-hantering och EU:s AI-forordning."
-date: "2026-11-24"
+title: 'AI-verktyg for svenska yrkesverksamma: Den kompletta guiden 2026'
+description: >-
+  Hur svenska yrkesverksamma anvander AI for att effektivisera arbetet. Praktisk
+  guide till ChatGPT, Claude, Gemini och Copilot — med svenska exempel...
+date: '2026-11-24'
 ---
 
 # AI-verktyg for svenska yrkesverksamma: Den kompletta guiden 2026

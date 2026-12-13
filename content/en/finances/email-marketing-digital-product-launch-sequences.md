@@ -1,7 +1,10 @@
 ---
-title: "Email Sequences That Sell Digital Products on Launch Day"
-description: "Social media reaches followers. Email reaches buyers. These five email sequences turn a quiet subscriber list into your most reliable revenue channel for every product launch."
-date: "2026-10-04"
+title: Email Sequences That Sell Digital Products on Launch Day
+description: >-
+  Social media reaches followers. Email reaches buyers. These five email
+  sequences turn a quiet subscriber list into your most reliable revenue
+  channel...
+date: '2026-10-04'
 ---
 
 # Email Sequences That Sell Digital Products on Launch Day

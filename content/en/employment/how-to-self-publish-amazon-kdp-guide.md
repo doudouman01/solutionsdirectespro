@@ -1,7 +1,10 @@
 ---
-title: "How to Self-Publish on Amazon KDP: The Complete Guide for 2026"
-description: "Everything you need to self-publish your first book on Amazon KDP — from manuscript formatting to launch strategy. A step-by-step guide from an author with 100+ books published."
-date: "2026-10-26"
+title: 'How to Self-Publish on Amazon KDP: The Complete Guide for 2026'
+description: >-
+  Everything you need to self-publish your first book on Amazon KDP — from
+  manuscript formatting to launch strategy. A step-by-step guide from an
+  author...
+date: '2026-10-26'
 ---
 
 # How to Self-Publish on Amazon KDP: The Complete Guide for 2026

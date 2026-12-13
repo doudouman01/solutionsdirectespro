@@ -1,7 +1,11 @@
 ---
-title: "Weight Loss After 40 for Women: The Complete Science-Backed Guide to Finally Losing Weight and Keeping It Off"
-description: "Why weight loss gets harder after 40 and what actually works. Covers hormonal changes, metabolism, meal planning, exercise, sleep, stress, GLP-1 medications, and a 90-day action plan designed for women's biology after 40."
-date: "2026-12-01"
+title: >-
+  Weight Loss After 40 for Women: The Complete Science-Backed Guide to Finally
+  Losing Weight and Keeping It Off
+description: >-
+  Why weight loss gets harder after 40 and what actually works. Covers hormonal
+  changes, metabolism, meal planning, exercise, sleep, stress, GLP-1...
+date: '2026-12-01'
 ---
 
 # Weight Loss After 40 for Women: The Complete Science-Backed Guide to Finally Losing Weight and Keeping It Off

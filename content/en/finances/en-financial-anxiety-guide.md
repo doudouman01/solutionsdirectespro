@@ -1,7 +1,9 @@
 ---
-title: "Financial Anxiety: Why Checking Your Bank Account Feels Like a Threat"
-description: "Financial anxiety affects 72% of Americans and triggers the same stress response as a physical threat. Here's why it happens, what the neuroscience says, and 6 steps to break the pattern."
-date: "2026-08-31"
+title: 'Financial Anxiety: Why Checking Your Bank Account Feels Like a Threat'
+description: >-
+  Financial anxiety affects 72% of Americans and triggers the same stress
+  response as a physical threat. Here's why it happens, what the neuroscience...
+date: '2026-08-31'
 ---
 
 # Financial Anxiety: Why Checking Your Bank Account Feels Like a Threat

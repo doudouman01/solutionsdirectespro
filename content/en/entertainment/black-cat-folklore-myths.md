@@ -1,7 +1,9 @@
 ---
-title: "Black Cat Folklore: From Sacred Guardians to Halloween Icons"
-description: "The black cat's journey through history — worshipped in ancient Egypt, feared in medieval Europe, and celebrated in modern gothic culture. Explore the myths, the truth, and the dark beauty."
-date: "2026-10-01"
+title: 'Black Cat Folklore: From Sacred Guardians to Halloween Icons'
+description: >-
+  The black cat's journey through history — worshipped in ancient Egypt, feared
+  in medieval Europe, and celebrated in modern gothic culture. Explore the...
+date: '2026-10-01'
 ---
 
 # Black Cat Folklore: From Sacred Guardians to Halloween Icons

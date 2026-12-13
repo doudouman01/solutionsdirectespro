@@ -1,7 +1,9 @@
 ---
-title: "20 Gas-Saving Myths Exposed: What Actually Works at the Pump"
-description: "Premium gas, fuel additives, coasting in neutral, warming up your engine for 10 minutes — the internet is full of gas-saving advice that wastes your money instead of saving it. Here is what the science actually says."
-date: "2026-09-10"
+title: '20 Gas-Saving Myths Exposed: What Actually Works at the Pump'
+description: >-
+  Premium gas, fuel additives, coasting in neutral, warming up your engine for
+  10 minutes — the internet is full of gas-saving advice that wastes your...
+date: '2026-09-10'
 ---
 
 # 20 Gas-Saving Myths Exposed: What Actually Works at the Pump

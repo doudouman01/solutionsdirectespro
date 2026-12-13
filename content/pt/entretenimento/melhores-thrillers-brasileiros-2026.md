@@ -1,7 +1,9 @@
 ---
-title: "Os 10 Melhores Thrillers Brasileiros para Ler em 2026"
-description: "Descubra os thrillers brasileiros mais envolventes de 2026: suspense nacional com corrupcao, jornalismo investigativo e tramas que revelam o lado obscuro do Brasil real."
-date: "2026-11-13"
+title: Os 10 Melhores Thrillers Brasileiros para Ler em 2026
+description: >-
+  Descubra os thrillers brasileiros mais envolventes de 2026: suspense nacional
+  com corrupcao, jornalismo investigativo e tramas que revelam o lado...
+date: '2026-11-13'
 ---
 
 # Os 10 Melhores Thrillers Brasileiros para Ler em 2026

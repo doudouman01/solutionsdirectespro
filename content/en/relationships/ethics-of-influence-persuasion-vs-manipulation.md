@@ -1,7 +1,9 @@
 ---
-title: "The Ethics of Influence: Where Persuasion Ends and Manipulation Begins"
-description: "Where is the line between ethical persuasion and manipulation? Learn the Three-Factor Ethics Test, explore real-world gray areas in sales, parenting, and relationships, and build an influence practice you never have to hide."
-date: "2026-10-26"
+title: 'The Ethics of Influence: Where Persuasion Ends and Manipulation Begins'
+description: >-
+  Where is the line between ethical persuasion and manipulation? Learn the
+  Three-Factor Ethics Test, explore real-world gray areas in sales, parenting...
+date: '2026-10-26'
 ---
 
 # The Ethics of Influence: Where Persuasion Ends and Manipulation Begins

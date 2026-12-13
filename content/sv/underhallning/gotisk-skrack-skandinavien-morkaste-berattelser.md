@@ -1,7 +1,9 @@
 ---
-title: "Gotisk Skrack i Skandinavien: De Morkaste Berattelserna fran Norden"
-description: "Fran vikingarnas draugar till moderna gotiska romaner -- utforska den nordiska gotikens historia, dess teman och de bocker som definierar genren. Inklusive den maritima gotiken i Vad de Drunknade Vet."
-date: "2026-11-13"
+title: 'Gotisk Skrack i Skandinavien: De Morkaste Berattelserna fran Norden'
+description: >-
+  Fran vikingarnas draugar till moderna gotiska romaner -- utforska den nordiska
+  gotikens historia, dess teman och de bocker som definierar genren...
+date: '2026-11-13'
 ---
 
 # Gotisk Skräck i Skandinavien: De Mörkaste Berättelserna från Norden

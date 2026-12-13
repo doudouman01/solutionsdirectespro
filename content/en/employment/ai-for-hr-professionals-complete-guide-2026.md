@@ -1,7 +1,12 @@
 ---
-title: "AI for HR Professionals: The Complete Guide to Transforming Human Resources in 2026"
-description: "How HR professionals are using artificial intelligence to streamline recruitment, automate onboarding, improve performance reviews, ensure compliance, and build data-driven workforce strategies. The definitive 2026 guide."
-date: "2026-11-24"
+title: >-
+  AI for HR Professionals: The Complete Guide to Transforming Human Resources in
+  2026
+description: >-
+  How HR professionals are using artificial intelligence to streamline
+  recruitment, automate onboarding, improve performance reviews, ensure
+  compliance...
+date: '2026-11-24'
 ---
 
 # AI for HR Professionals: The Complete Guide to Transforming Human Resources in 2026

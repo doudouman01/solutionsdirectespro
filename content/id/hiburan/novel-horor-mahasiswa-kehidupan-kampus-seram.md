@@ -1,7 +1,9 @@
 ---
-title: "Novel Horor Mahasiswa: Ketika Kehidupan Kampus Bertemu yang Supernatural"
-description: "Dari kos-kosan berhantu sampai lorong kampus yang sepi tengah malam -- horor mahasiswa adalah subgenre yang paling dekat dengan jutaan anak muda Indonesia. Karena ketakutan paling nyata adalah yang datang di tempat yang seharusnya aman."
-date: "2026-11-14"
+title: 'Novel Horor Mahasiswa: Ketika Kehidupan Kampus Bertemu yang Supernatural'
+description: >-
+  Dari kos-kosan berhantu sampai lorong kampus yang sepi tengah malam -- horor
+  mahasiswa adalah subgenre yang paling dekat dengan jutaan anak muda...
+date: '2026-11-14'
 ---
 
 # Novel Horor Mahasiswa: Ketika Kehidupan Kampus Bertemu yang Supernatural

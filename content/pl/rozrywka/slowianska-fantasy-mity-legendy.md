@@ -1,7 +1,9 @@
 ---
-title: "Slowianska fantasy: polskie powiesci ktore ozywaja mity i legendy"
-description: "Slowianska fantasy to jeden z najszybciej rosnacych podgatunkow fantastyki. Odkryj dlaczego polskie mity, Weles i Morana tworza historie, ktore nie maja sobie rownych."
-date: "2026-09-07"
+title: 'Slowianska fantasy: polskie powiesci ktore ozywaja mity i legendy'
+description: >-
+  Slowianska fantasy to jeden z najszybciej rosnacych podgatunkow fantastyki.
+  Odkryj dlaczego polskie mity, Weles i Morana tworza historie, ktore nie...
+date: '2026-09-07'
 ---
 
 # Slowianska fantasy: polskie powiesci ktore ozywaja mity i legendy

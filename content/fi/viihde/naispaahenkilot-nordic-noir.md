@@ -1,7 +1,9 @@
 ---
-title: "Naispaahenkilot Nordic Noirissa: etsivat joilla on syvyytta ja virheita"
-description: "Parhaat Nordic Noir -romaanit naisetsivalla paahenkilona eivat tee hanesta taydellistä — ne tekevat hanesta todellisen. Naispaahenkilot jotka kantavat syyllisyytta, tekevat virheita ja jatkavat silti."
-date: "2026-09-07"
+title: 'Naispaahenkilot Nordic Noirissa: etsivat joilla on syvyytta ja virheita'
+description: >-
+  Parhaat Nordic Noir -romaanit naisetsivalla paahenkilona eivat tee hanesta
+  taydellistä — ne tekevat hanesta todellisen. Naispaahenkilot jotka kantavat...
+date: '2026-09-07'
 ---
 
 # Naispaahenkilot Nordic Noirissa: etsivat joilla on syvyytta ja virheita

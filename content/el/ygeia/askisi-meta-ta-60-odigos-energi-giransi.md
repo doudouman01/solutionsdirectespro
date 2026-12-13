@@ -1,7 +1,9 @@
 ---
-title: "Askisi meta ta 60: O plires odigos gia energi giransi kai dynami"
-description: "Mathete poia askisi einai katallili meta ta 60, pos na xekinisete apo to miden, kai giati i kinisi einai to #1 anti-girasiako ergaleio. Praktikos odigos gia Ellines."
-date: "2026-11-14"
+title: 'Askisi meta ta 60: O plires odigos gia energi giransi kai dynami'
+description: >-
+  Mathete poia askisi einai katallili meta ta 60, pos na xekinisete apo to
+  miden, kai giati i kinisi einai to #1 anti-girasiako ergaleio. Praktikos...
+date: '2026-11-14'
 ---
 
 # Άσκηση μετά τα 60: Ο πλήρης οδηγός για ενεργή γήρανση και δύναμη

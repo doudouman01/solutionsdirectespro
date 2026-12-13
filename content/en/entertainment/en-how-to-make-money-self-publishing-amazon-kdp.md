@@ -1,7 +1,9 @@
 ---
-title: "How to Make Money Self-Publishing on Amazon KDP: A Realistic Guide"
-description: "Can you actually make money self-publishing books? Yes — but not the way most authors try. Here is the real math, the real strategies, and the real timeline for building income through Amazon KDP."
-date: "2026-09-10"
+title: 'How to Make Money Self-Publishing on Amazon KDP: A Realistic Guide'
+description: >-
+  Can you actually make money self-publishing books? Yes — but not the way most
+  authors try. Here is the real math, the real strategies, and the real...
+date: '2026-09-10'
 ---
 
 # How to Make Money Self-Publishing on Amazon KDP: A Realistic Guide

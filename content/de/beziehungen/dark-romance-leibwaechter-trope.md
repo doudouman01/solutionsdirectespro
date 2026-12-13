@@ -1,7 +1,9 @@
 ---
-title: "Dark Romance mit Leibwaechter: warum dieser Trope so gut funktioniert"
-description: "Der Leibwaechter-Trope in der Dark Romance erzeugt eine einzigartige Spannung: erzwungene Naehe, verbotene Gefuehle und Gefahr, die alles intensiver macht. Was die besten Romane des Genres auszeichnet."
-date: "2026-09-07"
+title: 'Dark Romance mit Leibwaechter: warum dieser Trope so gut funktioniert'
+description: >-
+  Der Leibwaechter-Trope in der Dark Romance erzeugt eine einzigartige Spannung:
+  erzwungene Naehe, verbotene Gefuehle und Gefahr, die alles intensiver...
+date: '2026-09-07'
 ---
 
 # Dark Romance mit Leibwaechter: warum dieser Trope so gut funktioniert

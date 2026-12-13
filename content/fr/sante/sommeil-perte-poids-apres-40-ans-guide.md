@@ -1,7 +1,9 @@
 ---
-title: "Sommeil et perte de poids apres 40 ans : pourquoi dormir fait maigrir"
-description: "Le manque de sommeil sabote votre perte de poids apres 40 ans. Decouvrez le lien scientifique entre sommeil, hormones et stockage des graisses — et les 7 strategies pour mieux dormir et maigrir."
-date: "2026-11-27"
+title: 'Sommeil et perte de poids apres 40 ans : pourquoi dormir fait maigrir'
+description: >-
+  Le manque de sommeil sabote votre perte de poids apres 40 ans. Decouvrez le
+  lien scientifique entre sommeil, hormones et stockage des graisses — et les...
+date: '2026-11-27'
 ---
 
 # Sommeil et perte de poids après 40 ans : pourquoi dormir fait maigrir

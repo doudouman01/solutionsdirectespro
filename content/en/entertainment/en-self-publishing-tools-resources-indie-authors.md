@@ -1,7 +1,9 @@
 ---
-title: "Self-Publishing Tools and Resources Every Indie Author Needs in 2026"
-description: "The right tools turn self-publishing from overwhelming to systematic. Here is every tool, service, and resource a serious indie author needs — for writing, editing, covers, formatting, keywords, marketing, and scaling."
-date: "2026-09-10"
+title: Self-Publishing Tools and Resources Every Indie Author Needs in 2026
+description: >-
+  The right tools turn self-publishing from overwhelming to systematic. Here is
+  every tool, service, and resource a serious indie author needs — for...
+date: '2026-09-10'
 ---
 
 # Self-Publishing Tools and Resources Every Indie Author Needs in 2026

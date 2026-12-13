@@ -1,7 +1,9 @@
 ---
-title: "Najlepsze polskie thrillery 2026: ksiazki, ktore nie pozwola ci spac"
-description: "Odkryj najlepsze polskie thrillery 2026 roku. Od Miloszewskiego po nowe glosy — kryminaly historyczne, prawnicze i polityczne, ktore udowadniaja, ze polska fikcja jest swiatowej klasy."
-date: "2026-11-13"
+title: 'Najlepsze polskie thrillery 2026: ksiazki, ktore nie pozwola ci spac'
+description: >-
+  Odkryj najlepsze polskie thrillery 2026 roku. Od Miloszewskiego po nowe glosy
+  — kryminaly historyczne, prawnicze i polityczne, ktore udowadniaja, ze...
+date: '2026-11-13'
 ---
 
 # Najlepsze polskie thrillery 2026: książki, które nie pozwolą ci spać

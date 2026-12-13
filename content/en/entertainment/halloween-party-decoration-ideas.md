@@ -1,7 +1,9 @@
 ---
-title: "Halloween Party Decoration Ideas: From Subtle to Spectacularly Spooky"
-description: "Elevate your Halloween party with decoration ideas that go beyond plastic and fake cobwebs — from gothic gallery walls and moody tablescapes to atmospheric lighting and curated dark art."
-date: "2026-10-01"
+title: 'Halloween Party Decoration Ideas: From Subtle to Spectacularly Spooky'
+description: >-
+  Elevate your Halloween party with decoration ideas that go beyond plastic and
+  fake cobwebs — from gothic gallery walls and moody tablescapes to...
+date: '2026-10-01'
 ---
 
 # Halloween Party Decoration Ideas: From Subtle to Spectacularly Spooky

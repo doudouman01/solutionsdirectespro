@@ -1,7 +1,11 @@
 ---
-title: "Romantasy po polsku: najlepsze ksiazki dark fantasy 2026 — slowianskie mity, mroczne romanse i bohaterki, ktore nie przepraszaja"
-description: "Odkryj najlepsze polskie romantasy i dark fantasy 2026. Od Sapkowskiego po nowa fale slowianskiej fantastyki romantycznej — ksiazki, ktore laczna mitologie, milosc i ciemnosc."
-date: "2026-11-14"
+title: >-
+  Romantasy po polsku: najlepsze ksiazki dark fantasy 2026 — slowianskie mity,
+  mroczne romanse i bohaterki, ktore nie przepraszaja
+description: >-
+  Odkryj najlepsze polskie romantasy i dark fantasy 2026. Od Sapkowskiego po
+  nowa fale slowianskiej fantastyki romantycznej — ksiazki, ktore laczna...
+date: '2026-11-14'
 ---
 
 # Romantasy po polsku: najlepsze książki dark fantasy 2026 — słowiańskie mity, mroczne romanse i bohaterki, które nie przepraszają

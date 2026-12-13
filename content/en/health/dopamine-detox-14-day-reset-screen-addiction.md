@@ -1,7 +1,9 @@
 ---
-title: "Dopamine Detox: The 14-Day Reset to Break Screen Addiction in 2026"
-description: "Scrolling 3+ hours daily? Your brain's reward system is hijacked. Here's a science-backed 14-day dopamine reset protocol to reclaim your focus, sleep, and life."
-date: "2026-11-29"
+title: 'Dopamine Detox: The 14-Day Reset to Break Screen Addiction in 2026'
+description: >-
+  Scrolling 3+ hours daily? Your brain's reward system is hijacked. Here's a
+  science-backed 14-day dopamine reset protocol to reclaim your focus, sleep...
+date: '2026-11-29'
 ---
 
 # Dopamine Detox: The 14-Day Reset to Break Screen Addiction in 2026

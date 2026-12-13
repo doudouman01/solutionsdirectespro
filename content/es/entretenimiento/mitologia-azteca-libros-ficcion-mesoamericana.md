@@ -1,7 +1,11 @@
 ---
-title: "Mitologia Azteca en la Ficcion: Dioses, Profecias y el Renacimiento de la Fantasia Mesoamericana"
-description: "Descubre como la mitologia azteca esta conquistando la literatura fantastica. De Quetzalcoatl a Tezcatlipoca, los dioses mesoamericanos vuelven a caminar entre nosotros — esta vez, en las paginas de novelas que estan redefiniendo el genero."
-date: "2026-11-13"
+title: >-
+  Mitologia Azteca en la Ficcion: Dioses, Profecias y el Renacimiento de la
+  Fantasia Mesoamericana
+description: >-
+  Descubre como la mitologia azteca esta conquistando la literatura fantastica.
+  De Quetzalcoatl a Tezcatlipoca, los dioses mesoamericanos vuelven a...
+date: '2026-11-13'
 ---
 
 # Mitología Azteca en la Ficción: Dioses, Profecías y el Renacimiento de la Fantasía Mesoamericana

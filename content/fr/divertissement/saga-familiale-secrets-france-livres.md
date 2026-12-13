@@ -1,7 +1,9 @@
 ---
-title: "Saga familiale et secrets de famille : les livres français qui vous happent"
-description: "Dynasties, héritages empoisonnés, vérités enfouies depuis des générations... Les meilleures sagas familiales françaises pour les lecteurs qui aiment les secrets."
-date: "2026-11-29"
+title: 'Saga familiale et secrets de famille : les livres français qui vous happent'
+description: >-
+  Dynasties, héritages empoisonnés, vérités enfouies depuis des générations...
+  Les meilleures sagas familiales françaises pour les lecteurs qui aiment...
+date: '2026-11-29'
 ---
 
 # Saga familiale et secrets de famille : les livres français qui vous happent

@@ -1,10 +1,13 @@
 ---
-title: "Roman Horror Romanesc: Satul Blestemat unde Strigoii Nu Dorm Niciodata"
-description: "De ce satul romanesc este cel mai infricosator decor pentru horror. Descoperiti cum Strigoi - Murmurul Mortii transforma folclorul autentic intr-un thriller supernatural de neegalat."
-date: "2026-11-14"
-category: "literatura"
-slug: "roman-horror-romanesc-sat-blestemat-strigoi"
-lang: "ro"
+title: 'Roman Horror Romanesc: Satul Blestemat unde Strigoii Nu Dorm Niciodata'
+description: >-
+  De ce satul romanesc este cel mai infricosator decor pentru horror.
+  Descoperiti cum Strigoi - Murmurul Mortii transforma folclorul autentic
+  intr-un...
+date: '2026-11-14'
+category: literatura
+slug: roman-horror-romanesc-sat-blestemat-strigoi
+lang: ro
 ---
 
 # Roman Horror Românesc: Satul Blestemat unde Strigoii Nu Dorm Niciodată

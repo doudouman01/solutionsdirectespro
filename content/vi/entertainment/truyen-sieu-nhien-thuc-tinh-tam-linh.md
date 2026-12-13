@@ -1,7 +1,10 @@
 ---
-title: "Truyện Siêu Nhiên về Sự Thức Tỉnh Tâm Linh: Hướng Dẫn Đọc Toàn Diện"
-description: "Khám phá thế giới truyện siêu nhiên về sự thức tỉnh tâm linh — từ truyền thuyết dân gian Việt Nam đến tiểu thuyết hiện đại. Những cuốn sách hay nhất về thế giới tâm linh."
-date: "2026-10-27"
+title: 'Truyện Siêu Nhiên về Sự Thức Tỉnh Tâm Linh: Hướng Dẫn Đọc Toàn Diện'
+description: >-
+  Khám phá thế giới truyện siêu nhiên về sự thức tỉnh tâm linh — từ truyền
+  thuyết dân gian Việt Nam đến tiểu thuyết hiện đại. Những cuốn sách hay nhất
+  về...
+date: '2026-10-27'
 ---
 
 # Truyện Siêu Nhiên về Sự Thức Tỉnh Tâm Linh: Hướng Dẫn Đọc Toàn Diện

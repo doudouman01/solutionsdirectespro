@@ -1,7 +1,11 @@
 ---
-title: "Mikroependyseis kai Apotamiefsi gia Arxarious stin Ellada: Xekiniste me 50 euro ton mina"
-description: "Praktikos odigos mikroependyseon kai apotamiefsis gia Ellines arxarious: apo trapezikous logariamous kai ETFs mechri kratika omologa kai Revolut -- xekiniste me 50 euro ton mina."
-date: "2026-11-14"
+title: >-
+  Mikroependyseis kai Apotamiefsi gia Arxarious stin Ellada: Xekiniste me 50
+  euro ton mina
+description: >-
+  Praktikos odigos mikroependyseon kai apotamiefsis gia Ellines arxarious: apo
+  trapezikous logariamous kai ETFs mechri kratika omologa kai Revolut...
+date: '2026-11-14'
 ---
 
 # Μικροεπενδύσεις και Αποταμίευση για Αρχάριους στην Ελλάδα: Ξεκινήστε με €50 τον Μήνα

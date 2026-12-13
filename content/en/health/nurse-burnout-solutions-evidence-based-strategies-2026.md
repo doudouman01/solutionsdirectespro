@@ -1,7 +1,9 @@
 ---
-title: "Nurse Burnout Solutions: Evidence-Based Strategies That Actually Work in 2026"
-description: "Why nurses burn out and what works to prevent it. Covers documentation burden reduction, staffing optimization, resilience programs, AI-powered workflow automation, career development pathways, and institutional culture change."
-date: "2026-11-24"
+title: 'Nurse Burnout Solutions: Evidence-Based Strategies That Actually Work in 2026'
+description: >-
+  Why nurses burn out and what works to prevent it. Covers documentation burden
+  reduction, staffing optimization, resilience programs, AI-powered...
+date: '2026-11-24'
 ---
 
 # Nurse Burnout Solutions: Evidence-Based Strategies That Actually Work in 2026

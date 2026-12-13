@@ -1,7 +1,10 @@
 ---
-title: "The Vanitas Tradition: Why Skull Art Has Captivated Artists for Centuries"
-description: "From 17th-century Dutch masters to modern dark decor — explore the vanitas tradition, its symbolic language of skulls, candles, and flowers, and why it remains one of art's most powerful genres."
-date: "2026-10-01"
+title: 'The Vanitas Tradition: Why Skull Art Has Captivated Artists for Centuries'
+description: >-
+  From 17th-century Dutch masters to modern dark decor — explore the vanitas
+  tradition, its symbolic language of skulls, candles, and flowers, and why
+  it...
+date: '2026-10-01'
 ---
 
 # The Vanitas Tradition: Why Skull Art Has Captivated Artists for Centuries

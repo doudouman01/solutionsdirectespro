@@ -1,7 +1,10 @@
 ---
-title: "Solo Entrepreneur's Guide to Automating Social Media Content With AI"
-description: "Running a business and managing social media alone is brutal. Here is a practical system that uses AI to maintain a consistent posting schedule without burning out."
-date: "2026-10-04"
+title: Solo Entrepreneur's Guide to Automating Social Media Content With AI
+description: >-
+  Running a business and managing social media alone is brutal. Here is a
+  practical system that uses AI to maintain a consistent posting schedule
+  without...
+date: '2026-10-04'
 ---
 
 # Solo Entrepreneur's Guide to Automating Social Media Content With AI

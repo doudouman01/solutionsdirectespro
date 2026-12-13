@@ -1,7 +1,9 @@
 ---
-title: "Romance garde du corps : pourquoi ce trope séduit autant les lecteurs"
-description: "Le trope du garde du corps protecteur est l'un des plus populaires en romance. Proximité forcée, tension interdite, danger réel — voici pourquoi ce schéma narratif fonctionne si bien."
-date: "2026-09-02"
+title: 'Romance garde du corps : pourquoi ce trope séduit autant les lecteurs'
+description: >-
+  Le trope du garde du corps protecteur est l'un des plus populaires en romance.
+  Proximité forcée, tension interdite, danger réel — voici pourquoi ce...
+date: '2026-09-02'
 ---
 
 # Romance garde du corps : pourquoi ce trope séduit autant les lecteurs

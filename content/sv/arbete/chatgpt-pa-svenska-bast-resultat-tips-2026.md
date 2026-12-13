@@ -1,7 +1,10 @@
 ---
-title: "ChatGPT pa svenska: Sa far du bast resultat med AI-verktyg pa ditt eget sprak"
-description: "Praktisk guide till att anvanda ChatGPT, Claude och andra AI-verktyg pa svenska. Tips for battre promptar, vanliga misstag, sprakspecifika utmaningar och hur du far professionella resultat pa svenska."
-date: "2026-11-24"
+title: 'ChatGPT pa svenska: Sa far du bast resultat med AI-verktyg pa ditt eget sprak'
+description: >-
+  Praktisk guide till att anvanda ChatGPT, Claude och andra AI-verktyg pa
+  svenska. Tips for battre promptar, vanliga misstag, sprakspecifika
+  utmaningar...
+date: '2026-11-24'
 ---
 
 # ChatGPT pa svenska: Sa far du bast resultat med AI-verktyg pa ditt eget sprak

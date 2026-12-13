@@ -1,7 +1,10 @@
 ---
-title: "Gothic Victorian Bedroom Design: How to Create a Dark, Elegant Retreat"
-description: "Transform your bedroom into a gothic Victorian sanctuary with rich colors, dark wood, velvet textiles, and moody lighting. A complete design guide with budget-friendly tips."
-date: "2026-11-07"
+title: 'Gothic Victorian Bedroom Design: How to Create a Dark, Elegant Retreat'
+description: >-
+  Transform your bedroom into a gothic Victorian sanctuary with rich colors,
+  dark wood, velvet textiles, and moody lighting. A complete design guide
+  with...
+date: '2026-11-07'
 ---
 
 # Gothic Victorian Bedroom Design: How to Create a Dark, Elegant Retreat

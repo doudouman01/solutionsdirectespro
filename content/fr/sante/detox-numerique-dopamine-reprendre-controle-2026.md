@@ -1,7 +1,9 @@
 ---
-title: "Détox numérique et dopamine : reprendre le contrôle de son attention en 2026"
-description: "Nomophobie, scrolling compulsif, surcharge cognitive... La France est en surchauffe numérique. Voici un guide complet pour reprendre le contrôle de votre cerveau et de votre temps."
-date: "2026-11-29"
+title: 'Détox numérique et dopamine : reprendre le contrôle de son attention en 2026'
+description: >-
+  Nomophobie, scrolling compulsif, surcharge cognitive... La France est en
+  surchauffe numérique. Voici un guide complet pour reprendre le contrôle de...
+date: '2026-11-29'
 ---
 
 # Détox numérique et dopamine : reprendre le contrôle de son attention en 2026

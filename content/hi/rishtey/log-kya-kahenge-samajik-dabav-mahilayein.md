@@ -1,7 +1,10 @@
 ---
-title: "Log Kya Kahenge: Samajik Dabav Se Kaise Bache Mahilayein"
-description: "Log kya kahenge -- ye chaar shabd laakhon bharatiya mahilaon ki zindagi control karte hain. Janiye samajik dabav se kaise mukti payein aur apni zindagi apni sharton par jiyein."
-date: "2026-11-13"
+title: 'Log Kya Kahenge: Samajik Dabav Se Kaise Bache Mahilayein'
+description: >-
+  Log kya kahenge -- ye chaar shabd laakhon bharatiya mahilaon ki zindagi
+  control karte hain. Janiye samajik dabav se kaise mukti payein aur apni
+  zindagi...
+date: '2026-11-13'
 ---
 
 # "लोग क्या कहेंगे" — समाजिक दबाव से कैसे बचें महिलाएं

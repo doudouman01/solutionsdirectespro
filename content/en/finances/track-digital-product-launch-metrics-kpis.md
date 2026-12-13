@@ -1,7 +1,9 @@
 ---
-title: "Which Launch Metrics Actually Matter When Selling Digital Products"
-description: "Downloads, page views, followers — most creators track vanity numbers while ignoring the metrics that predict revenue. These are the KPIs that tell you if your launch is working."
-date: "2026-10-04"
+title: Which Launch Metrics Actually Matter When Selling Digital Products
+description: >-
+  Downloads, page views, followers — most creators track vanity numbers while
+  ignoring the metrics that predict revenue. These are the KPIs that tell you...
+date: '2026-10-04'
 ---
 
 # Which Launch Metrics Actually Matter When Selling Digital Products

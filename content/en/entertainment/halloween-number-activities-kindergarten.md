@@ -1,7 +1,12 @@
 ---
-title: "Halloween Number Activities for Kindergarten: Teaching Math With Seasonal Excitement"
-description: "How to use Halloween-themed number activities to teach counting, number recognition, and early math concepts in kindergarten and preschool. Practical strategies for color-by-number, counting games, and math integration during October."
-date: "2026-10-03"
+title: >-
+  Halloween Number Activities for Kindergarten: Teaching Math With Seasonal
+  Excitement
+description: >-
+  How to use Halloween-themed number activities to teach counting, number
+  recognition, and early math concepts in kindergarten and preschool.
+  Practical...
+date: '2026-10-03'
 ---
 
 # Halloween Number Activities for Kindergarten: Teaching Math With Seasonal Excitement

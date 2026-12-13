@@ -1,7 +1,11 @@
 ---
-title: "Intelligence Artificielle pour Medecins : Comment Transformer sa Pratique Quotidienne"
-description: "Decouvrez comment l'intelligence artificielle transforme la pratique medicale au quotidien : gain de temps, amelioration du suivi patient et integration progressive sans competences techniques."
-date: "2026-10-01"
+title: >-
+  Intelligence Artificielle pour Medecins : Comment Transformer sa Pratique
+  Quotidienne
+description: >-
+  Decouvrez comment l'intelligence artificielle transforme la pratique medicale
+  au quotidien : gain de temps, amelioration du suivi patient et...
+date: '2026-10-01'
 ---
 
 # Intelligence Artificielle pour Médecins : Comment Transformer sa Pratique Quotidienne

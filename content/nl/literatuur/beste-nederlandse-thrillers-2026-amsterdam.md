@@ -1,7 +1,11 @@
 ---
-title: "De beste Nederlandse thrillers van 2026: trends, topboeken en wat het genre drijft"
-description: "Nederlandse thrillers vormen 22 % van alle fictieverkopen, met een groei van 30 % sinds 2020. Hier zijn de trends van 2026, wat de beste psychologische thrillers onderscheidt, en welke boeken je moet lezen."
-date: "2026-09-01"
+title: >-
+  De beste Nederlandse thrillers van 2026: trends, topboeken en wat het genre
+  drijft
+description: >-
+  Nederlandse thrillers vormen 22 % van alle fictieverkopen, met een groei van
+  30 % sinds 2020. Hier zijn de trends van 2026, wat de beste psychologische...
+date: '2026-09-01'
 ---
 
 # De beste Nederlandse thrillers van 2026: trends, topboeken en wat het genre drijft

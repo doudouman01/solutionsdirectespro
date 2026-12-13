@@ -1,7 +1,9 @@
 ---
-title: "Fantasy oscura: i libri che sfidano i confini del genere nel 2026"
-description: "Mondi cupi, magia pericolosa, eroi incatenati dal destino — la fantasy oscura è il genere per chi vuole fantasy senza compromessi. I migliori titoli del 2026."
-date: "2026-11-29"
+title: 'Fantasy oscura: i libri che sfidano i confini del genere nel 2026'
+description: >-
+  Mondi cupi, magia pericolosa, eroi incatenati dal destino — la fantasy oscura
+  è il genere per chi vuole fantasy senza compromessi. I migliori titoli...
+date: '2026-11-29'
 ---
 
 # Fantasy oscura: i libri che sfidano i confini del genere nel 2026

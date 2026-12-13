@@ -1,7 +1,9 @@
 ---
-title: "Psychological Horror: Why the Scariest Stories Are the Ones Inside Your Head"
-description: "Psychological horror is the fastest-growing horror subgenre, outselling slasher and supernatural fiction by 22%. Here's why it works, what makes it different, and why we can't look away."
-date: "2026-08-31"
+title: 'Psychological Horror: Why the Scariest Stories Are the Ones Inside Your Head'
+description: >-
+  Psychological horror is the fastest-growing horror subgenre, outselling
+  slasher and supernatural fiction by 22%. Here's why it works, what makes it...
+date: '2026-08-31'
 ---
 
 # Psychological Horror: Why the Scariest Stories Are the Ones Inside Your Head

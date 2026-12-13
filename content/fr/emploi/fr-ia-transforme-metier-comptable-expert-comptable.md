@@ -1,7 +1,12 @@
 ---
-title: "Comment l'Intelligence Artificielle Transforme le Metier de Comptable et d'Expert-Comptable"
-description: "Decouvrez comment l'IA revolutionne la profession comptable. Applications concretes en cabinet et en entreprise, gains de temps reels sur les missions courantes et evolution du role de l'expert-comptable vers le conseil strategique."
-date: "2026-09-17"
+title: >-
+  Comment l'Intelligence Artificielle Transforme le Metier de Comptable et
+  d'Expert-Comptable
+description: >-
+  Decouvrez comment l'IA revolutionne la profession comptable. Applications
+  concretes en cabinet et en entreprise, gains de temps reels sur les
+  missions...
+date: '2026-09-17'
 ---
 
 # Comment l'Intelligence Artificielle Transforme le Métier de Comptable et d'Expert-Comptable

@@ -1,7 +1,9 @@
 ---
-title: "The 7 Laws of Influence: A Science-Backed Guide to Ethical Persuasion"
-description: "Master the 7 laws of influence grounded in decades of behavioral research — from Cialdini's principles to Kahneman's dual-process theory. Learn how to persuade ethically and defend against manipulation."
-date: "2026-10-26"
+title: 'The 7 Laws of Influence: A Science-Backed Guide to Ethical Persuasion'
+description: >-
+  Master the 7 laws of influence grounded in decades of behavioral research —
+  from Cialdini's principles to Kahneman's dual-process theory. Learn how to...
+date: '2026-10-26'
 ---
 
 # The 7 Laws of Influence: A Science-Backed Guide to Ethical Persuasion

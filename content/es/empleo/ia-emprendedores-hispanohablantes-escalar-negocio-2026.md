@@ -1,7 +1,11 @@
 ---
-title: "IA para Emprendedores Hispanohablantes: Como Escalar tu Negocio sin un Equipo Grande"
-description: "Como emprendedores y solopreneurs hispanohablantes usan inteligencia artificial para marketing, ventas, administracion, atencion al cliente y produccion de contenido. Guia practica para escalar sin contratar."
-date: "2026-11-24"
+title: >-
+  IA para Emprendedores Hispanohablantes: Como Escalar tu Negocio sin un Equipo
+  Grande
+description: >-
+  Como emprendedores y solopreneurs hispanohablantes usan inteligencia
+  artificial para marketing, ventas, administracion, atencion al cliente y...
+date: '2026-11-24'
 ---
 
 # IA para Emprendedores Hispanohablantes: Como Escalar tu Negocio sin un Equipo Grande

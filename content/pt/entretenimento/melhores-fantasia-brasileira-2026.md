@@ -1,7 +1,9 @@
 ---
-title: "Os Melhores Livros de Fantasia Brasileira para Ler em 2026"
-description: "Descubra os melhores romances de fantasia brasileira de 2026: mundos magicos, mitologia indigena, sincretismo e autores nacionais que estao conquistando leitores no Brasil e no mundo."
-date: "2026-11-13"
+title: Os Melhores Livros de Fantasia Brasileira para Ler em 2026
+description: >-
+  Descubra os melhores romances de fantasia brasileira de 2026: mundos magicos,
+  mitologia indigena, sincretismo e autores nacionais que estao...
+date: '2026-11-13'
 ---
 
 # Os Melhores Livros de Fantasia Brasileira para Ler em 2026

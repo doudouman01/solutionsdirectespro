@@ -1,7 +1,11 @@
 ---
-title: "AI for kreativt arbete: Bild, video, musik och design med artificiell intelligens 2026"
-description: "Hur kreatorer, marknadforare och hobbyister anvander AI for bildgenerering, videoproduktion, musikskapande och grafisk design. Guide till DALL-E, Midjourney, Suno, Runway och fler verktyg."
-date: "2026-11-24"
+title: >-
+  AI for kreativt arbete: Bild, video, musik och design med artificiell
+  intelligens 2026
+description: >-
+  Hur kreatorer, marknadforare och hobbyister anvander AI for bildgenerering,
+  videoproduktion, musikskapande och grafisk design. Guide till DALL-E...
+date: '2026-11-24'
 ---
 
 # AI for kreativt arbete: Bild, video, musik och design med artificiell intelligens 2026

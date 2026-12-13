@@ -1,7 +1,11 @@
 ---
-title: "Halloween Printable Activities for Preschool and Kindergarten: The Complete Guide"
-description: "A curated guide to the best types of printable Halloween activities for preschoolers and kindergarteners. What to look for, how to use them effectively, and why printable beats digital for early learning."
-date: "2026-10-03"
+title: >-
+  Halloween Printable Activities for Preschool and Kindergarten: The Complete
+  Guide
+description: >-
+  A curated guide to the best types of printable Halloween activities for
+  preschoolers and kindergarteners. What to look for, how to use them...
+date: '2026-10-03'
 ---
 
 # Halloween Printable Activities for Preschool and Kindergarten: The Complete Guide

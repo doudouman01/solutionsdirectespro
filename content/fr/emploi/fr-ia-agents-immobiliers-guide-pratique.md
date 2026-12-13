@@ -1,7 +1,12 @@
 ---
-title: "L'Intelligence Artificielle pour les Agents Immobiliers : Le Guide Pratique 2026"
-description: "L'IA peut faire gagner 2 à 3 heures par jour à un agent immobilier. Prospection, annonces, estimation, relation client — voici comment l'utiliser concrètement dans chaque aspect du métier."
-date: "2026-09-10"
+title: >-
+  L'Intelligence Artificielle pour les Agents Immobiliers : Le Guide Pratique
+  2026
+description: >-
+  L'IA peut faire gagner 2 à 3 heures par jour à un agent immobilier.
+  Prospection, annonces, estimation, relation client — voici comment
+  l'utiliser...
+date: '2026-09-10'
 ---
 
 # L'Intelligence Artificielle pour les Agents Immobiliers : Le Guide Pratique 2026

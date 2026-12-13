@@ -1,7 +1,9 @@
 ---
-title: "4-Week Anti-Inflammatory Meal Plan for Adults Over 60: A Science-Backed Guide"
-description: "A structured 4-week anti-inflammatory eating plan designed for adults over 60, based on clinical research showing a 29% reduction in inflammation markers within six weeks."
-date: "2026-09-01"
+title: '4-Week Anti-Inflammatory Meal Plan for Adults Over 60: A Science-Backed Guide'
+description: >-
+  A structured 4-week anti-inflammatory eating plan designed for adults over 60,
+  based on clinical research showing a 29% reduction in inflammation...
+date: '2026-09-01'
 ---
 
 # 4-Week Anti-Inflammatory Meal Plan for Adults Over 60: A Science-Backed Guide

@@ -1,7 +1,12 @@
 ---
-title: "Milosc po smierci: romanse paranormalne, ktore przetrwaly wieki — najlepsze ksiazki o milosci silniejszej niz smierc"
-description: "Dlaczego romanse z duchami, wampirami i umarlymi fascynuja czytelnikow od tysiecy lat? Odkryj najlepsze paranormalne historie milosne — od Orfeusza po slowianskie Nawie."
-date: "2026-11-14"
+title: >-
+  Milosc po smierci: romanse paranormalne, ktore przetrwaly wieki — najlepsze
+  ksiazki o milosci silniejszej niz smierc
+description: >-
+  Dlaczego romanse z duchami, wampirami i umarlymi fascynuja czytelnikow od
+  tysiecy lat? Odkryj najlepsze paranormalne historie milosne — od Orfeusza
+  po...
+date: '2026-11-14'
 ---
 
 # Miłość po śmierci: romanse paranormalne, które przetrwały wieki — najlepsze książki o miłości silniejszej niż śmierć

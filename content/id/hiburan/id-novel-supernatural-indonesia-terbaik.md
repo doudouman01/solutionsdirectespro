@@ -1,7 +1,12 @@
 ---
-title: "Novel Supernatural Indonesia Terbaik: Fiksi yang Mengaburkan Batas Nyata dan Gaib"
-description: "Dari kos-kosan berhantu di Jawa hingga pura sakral di Bali, dari gia tộc misterius hingga mimpi-mimpi yang terlalu nyata — fiksi supernatural Indonesia sedang mengalami kebangkitan. Inilah mengapa genre ini layak dibaca."
-date: "2026-09-10"
+title: >-
+  Novel Supernatural Indonesia Terbaik: Fiksi yang Mengaburkan Batas Nyata dan
+  Gaib
+description: >-
+  Dari kos-kosan berhantu di Jawa hingga pura sakral di Bali, dari gia tộc
+  misterius hingga mimpi-mimpi yang terlalu nyata — fiksi supernatural
+  Indonesia...
+date: '2026-09-10'
 ---
 
 # Novel Supernatural Indonesia Terbaik: Fiksi yang Mengaburkan Batas Nyata dan Gaib

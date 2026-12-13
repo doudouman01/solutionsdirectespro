@@ -1,7 +1,11 @@
 ---
-title: "How to Advance Your Nursing Career with AI: Certifications, Resume Optimization, Salary Negotiation, and Professional Development"
-description: "A career development guide for nurses using AI to prepare for certifications (CCRN, NCLEX, CNL), build standout resumes, negotiate higher salaries, and transition into advanced practice, leadership, or specialty roles."
-date: "2026-11-24"
+title: >-
+  How to Advance Your Nursing Career with AI: Certifications, Resume
+  Optimization, Salary Negotiation, and Professional Development
+description: >-
+  A career development guide for nurses using AI to prepare for certifications
+  (CCRN, NCLEX, CNL), build standout resumes, negotiate higher salaries, and...
+date: '2026-11-24'
 ---
 
 # How to Advance Your Nursing Career with AI: Certifications, Resume Optimization, Salary Negotiation, and Professional Development

@@ -1,7 +1,11 @@
 ---
-title: "Stoa Tetsugaku Nyumon: Marcus Aurelius, Epictetus, Seneca wo Nihongo de Manabou"
-description: "Stoa tetsugaku (Stoicism) toha nanika? Marcus Aurelius, Epictetus, Seneca no oshie wo nihon bunka no shiten kara kaisetsu. Bukkyou tono chigai, gendai seikatsu heno ouyou made."
-date: "2026-11-13"
+title: >-
+  Stoa Tetsugaku Nyumon: Marcus Aurelius, Epictetus, Seneca wo Nihongo de
+  Manabou
+description: >-
+  Stoa tetsugaku (Stoicism) toha nanika? Marcus Aurelius, Epictetus, Seneca no
+  oshie wo nihon bunka no shiten kara kaisetsu. Bukkyou tono chigai, gendai...
+date: '2026-11-13'
 ---
 
 # ストア哲学入門：マルクス・アウレリウス、エピクテトス、セネカを日本語で学ぼう

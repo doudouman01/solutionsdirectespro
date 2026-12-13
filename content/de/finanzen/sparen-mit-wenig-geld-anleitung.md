@@ -1,7 +1,9 @@
 ---
-title: "Sparen mit wenig Geld: Praktische Anleitung fur kleine Einkommen"
-description: "Realistische Spartipps fur Geringverdiener - Micro-Sparen, kostenlose Alternativen, Meal Prep und Second-Hand. Ohne Luxus-Ratschlaege, dafuer mit echten Loesungen."
-date: "2026-11-07"
+title: 'Sparen mit wenig Geld: Praktische Anleitung fur kleine Einkommen'
+description: >-
+  Realistische Spartipps fur Geringverdiener - Micro-Sparen, kostenlose
+  Alternativen, Meal Prep und Second-Hand. Ohne Luxus-Ratschlaege, dafuer mit...
+date: '2026-11-07'
 ---
 
 # Sparen mit wenig Geld: Praktische Anleitung für kleine Einkommen

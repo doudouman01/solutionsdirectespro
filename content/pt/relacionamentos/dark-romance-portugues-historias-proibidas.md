@@ -1,7 +1,11 @@
 ---
-title: "Dark romance em portugues: por que historias proibidas conquistam milhoes de leitores"
-description: "A dark romance e o genero que mais cresce na ficcao romantica. Descubra por que antiherois moralmente ambiguos e relacoes perigosas atraem tantos leitores — e como encontrar sua proxima leitura."
-date: "2026-09-07"
+title: >-
+  Dark romance em portugues: por que historias proibidas conquistam milhoes de
+  leitores
+description: >-
+  A dark romance e o genero que mais cresce na ficcao romantica. Descubra por
+  que antiherois moralmente ambiguos e relacoes perigosas atraem tantos...
+date: '2026-09-07'
 ---
 
 # Dark romance em portugues: por que historias proibidas conquistam milhoes de leitores

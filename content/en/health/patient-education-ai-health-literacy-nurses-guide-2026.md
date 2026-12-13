@@ -1,7 +1,11 @@
 ---
-title: "Patient Education with AI: How Nurses Create Clear, Culturally Sensitive Health Materials at Any Literacy Level"
-description: "A practical guide for nurses to use AI for patient education — generating health literacy-adjusted materials, multilingual content, medication guides, discharge instructions, and chronic disease self-management resources."
-date: "2026-11-24"
+title: >-
+  Patient Education with AI: How Nurses Create Clear, Culturally Sensitive
+  Health Materials at Any Literacy Level
+description: >-
+  A practical guide for nurses to use AI for patient education — generating
+  health literacy-adjusted materials, multilingual content, medication guides...
+date: '2026-11-24'
 ---
 
 # Patient Education with AI: How Nurses Create Clear, Culturally Sensitive Health Materials at Any Literacy Level

@@ -1,7 +1,9 @@
 ---
-title: "Dichotomia Elegchou: I Pio Ischyri Idea Kata tou Agchous"
-description: "Ti boreis na elegxeis kai ti ochi? I stoiki dichotomia tou elegchou einai i archaia techniki pou meionei to agchos kata 50% -- kai i epistimi to epivevaionei."
-date: "2026-11-14"
+title: 'Dichotomia Elegchou: I Pio Ischyri Idea Kata tou Agchous'
+description: >-
+  Ti boreis na elegxeis kai ti ochi? I stoiki dichotomia tou elegchou einai i
+  archaia techniki pou meionei to agchos kata 50% -- kai i epistimi to...
+date: '2026-11-14'
 ---
 
 # Διχοτομία Ελέγχου: Η Πιο Ισχυρή Ιδέα Κατά του Άγχους

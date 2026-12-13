@@ -1,7 +1,12 @@
 ---
-title: "Meilleurs livres de psychologie noire 2026 : 10 livres pour apprendre a se defendre"
-description: "Le classement definitif des meilleurs livres de psychologie noire et manipulation en 2026. Detection, persuasion, defense emotionnelle — les livres qui valent vraiment la peine."
-date: "2026-11-21"
+title: >-
+  Meilleurs livres de psychologie noire 2026 : 10 livres pour apprendre a se
+  defendre
+description: >-
+  Le classement definitif des meilleurs livres de psychologie noire et
+  manipulation en 2026. Detection, persuasion, defense emotionnelle — les livres
+  qui...
+date: '2026-11-21'
 ---
 
 # Meilleurs livres de psychologie noire 2026 : 10 livres pour apprendre a se defendre

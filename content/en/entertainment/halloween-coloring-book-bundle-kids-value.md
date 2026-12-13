@@ -1,7 +1,11 @@
 ---
-title: "Halloween Coloring Book Bundle for Kids: Why a Coloring Collection Beats Buying One Book at a Time"
-description: "Why a Halloween coloring book bundle gives kids more variety, more learning, and more value than individual books. How to choose a collection that covers different themes, skill levels, and activity types for ages 3-7."
-date: "2026-10-03"
+title: >-
+  Halloween Coloring Book Bundle for Kids: Why a Coloring Collection Beats
+  Buying One Book at a Time
+description: >-
+  Why a Halloween coloring book bundle gives kids more variety, more learning,
+  and more value than individual books. How to choose a collection that...
+date: '2026-10-03'
 ---
 
 # Halloween Coloring Book Bundle for Kids: Why a Coloring Collection Beats Buying One Book at a Time

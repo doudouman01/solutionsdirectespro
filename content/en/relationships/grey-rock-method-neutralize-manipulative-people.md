@@ -1,7 +1,9 @@
 ---
-title: "The Grey Rock Method: How to Become Invisible to Manipulative People"
-description: "The Grey Rock Method is the most effective defense against narcissists and manipulators. Learn exactly how to become so boring that toxic people lose interest and move on."
-date: "2026-11-27"
+title: 'The Grey Rock Method: How to Become Invisible to Manipulative People'
+description: >-
+  The Grey Rock Method is the most effective defense against narcissists and
+  manipulators. Learn exactly how to become so boring that toxic people lose...
+date: '2026-11-27'
 ---
 
 # The Grey Rock Method: How to Become Invisible to Manipulative People

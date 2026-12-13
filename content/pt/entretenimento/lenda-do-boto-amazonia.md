@@ -1,7 +1,9 @@
 ---
-title: "A lenda do boto: o mistério mais sedutor da Amazônia"
-description: "Ele sai do rio em noites de festa, bonito, charmoso, irresistível. A lenda do boto cor-de-rosa é muito mais do que folclore — é um retrato da Amazônia profunda, dos seus segredos e dos seus medos."
-date: "2026-09-01"
+title: 'A lenda do boto: o mistério mais sedutor da Amazônia'
+description: >-
+  Ele sai do rio em noites de festa, bonito, charmoso, irresistível. A lenda do
+  boto cor-de-rosa é muito mais do que folclore — é um retrato da Amazônia...
+date: '2026-09-01'
 ---
 
 # A lenda do boto: o mistério mais sedutor da Amazônia

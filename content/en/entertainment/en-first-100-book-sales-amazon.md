@@ -1,7 +1,9 @@
 ---
-title: "How to Get Your First 100 Book Sales on Amazon: A Step-by-Step Guide"
-description: "Your first 100 sales are the hardest — and the most important. Here is exactly how to reach that milestone, with the specific tactics that work for new authors with no audience, no reviews, and no advertising experience."
-date: "2026-09-10"
+title: 'How to Get Your First 100 Book Sales on Amazon: A Step-by-Step Guide'
+description: >-
+  Your first 100 sales are the hardest — and the most important. Here is exactly
+  how to reach that milestone, with the specific tactics that work for new...
+date: '2026-09-10'
 ---
 
 # How to Get Your First 100 Book Sales on Amazon: A Step-by-Step Guide

@@ -1,7 +1,11 @@
 ---
-title: "Holiday Cocktail Party Hosting Guide: Everything You Need for a Festive Evening"
-description: "Plan the perfect holiday cocktail party — from bar setup and drink selection to timing, quantities, and atmosphere. A complete guide for hosts who want elegance without stress."
-date: "2026-10-01"
+title: >-
+  Holiday Cocktail Party Hosting Guide: Everything You Need for a Festive
+  Evening
+description: >-
+  Plan the perfect holiday cocktail party — from bar setup and drink selection
+  to timing, quantities, and atmosphere. A complete guide for hosts who want...
+date: '2026-10-01'
 ---
 
 # Holiday Cocktail Party Hosting Guide: Everything You Need for a Festive Evening

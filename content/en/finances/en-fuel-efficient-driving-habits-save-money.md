@@ -1,7 +1,9 @@
 ---
-title: "Fuel-Efficient Driving Habits That Actually Save Real Money"
-description: "Your driving style can cost or save you over $1,000 per year. Learn the specific habits — tested and measured — that cut fuel consumption by 20-30% without changing your vehicle or your lifestyle."
-date: "2026-09-10"
+title: Fuel-Efficient Driving Habits That Actually Save Real Money
+description: >-
+  Your driving style can cost or save you over $1,000 per year. Learn the
+  specific habits — tested and measured — that cut fuel consumption by 20-30%...
+date: '2026-09-10'
 ---
 
 # Fuel-Efficient Driving Habits That Actually Save Real Money

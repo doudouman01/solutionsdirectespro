@@ -1,7 +1,9 @@
 ---
-title: "Parhaat suomalaiset rikosromaanit 2026: Dekkarit jotka pitaa lukea tana vuonna"
-description: "Suomalainen rikoskirjallisuus elaa kulta-aikaansa. Loyda vuoden 2026 parhaat dekkarit Joensuusta Seeckiin ja uuteen Lapin rikosromaaniin joka mullistaa genren."
-date: "2026-11-13"
+title: 'Parhaat suomalaiset rikosromaanit 2026: Dekkarit jotka pitaa lukea tana vuonna'
+description: >-
+  Suomalainen rikoskirjallisuus elaa kulta-aikaansa. Loyda vuoden 2026 parhaat
+  dekkarit Joensuusta Seeckiin ja uuteen Lapin rikosromaaniin joka mullistaa...
+date: '2026-11-13'
 ---
 
 # Parhaat suomalaiset rikosromaanit 2026: Dekkarit jotka pitää lukea tänä vuonna

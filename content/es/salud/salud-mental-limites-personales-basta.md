@@ -1,7 +1,11 @@
 ---
-title: "Salud mental y limites personales: por que decir basta es el primer paso para estar bien"
-description: "Poner limites no es egoismo — es salud mental. Descubre lo que la psicologia dice sobre los limites personales, como afectan tu bienestar fisico y emocional, y como empezar a establecerlos."
-date: "2026-09-07"
+title: >-
+  Salud mental y limites personales: por que decir basta es el primer paso para
+  estar bien
+description: >-
+  Poner limites no es egoismo — es salud mental. Descubre lo que la psicologia
+  dice sobre los limites personales, como afectan tu bienestar fisico y...
+date: '2026-09-07'
 ---
 
 # Salud mental y limites personales: por que decir basta es el primer paso para estar bien

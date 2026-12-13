@@ -1,7 +1,11 @@
 ---
-title: "How to Build a Data-Driven Compensation Strategy with AI: Pay Equity, Benchmarking, and Total Rewards Analysis"
-description: "A practical guide for HR professionals and compensation analysts to use AI for market benchmarking, pay equity audits, total compensation modeling, and strategic salary planning. Includes compliance with EEOC, OFCCP, and state pay transparency laws."
-date: "2026-11-24"
+title: >-
+  How to Build a Data-Driven Compensation Strategy with AI: Pay Equity,
+  Benchmarking, and Total Rewards Analysis
+description: >-
+  A practical guide for HR professionals and compensation analysts to use AI for
+  market benchmarking, pay equity audits, total compensation modeling, and...
+date: '2026-11-24'
 ---
 
 # How to Build a Data-Driven Compensation Strategy with AI: Pay Equity, Benchmarking, and Total Rewards Analysis

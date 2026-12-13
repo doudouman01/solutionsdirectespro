@@ -1,7 +1,11 @@
 ---
-title: "How to Control Anger at Work Without Losing Your Edge: A Stoic Framework for Professional Composure"
-description: "Workplace anger costs US employers $359 billion annually in lost productivity. A Stoic-based framework backed by neuroscience offers professionals a way to channel anger into strategic action."
-date: "2026-09-01"
+title: >-
+  How to Control Anger at Work Without Losing Your Edge: A Stoic Framework for
+  Professional Composure
+description: >-
+  Workplace anger costs US employers $359 billion annually in lost productivity.
+  A Stoic-based framework backed by neuroscience offers professionals a...
+date: '2026-09-01'
 ---
 
 # How to Control Anger at Work Without Losing Your Edge: A Stoic Framework

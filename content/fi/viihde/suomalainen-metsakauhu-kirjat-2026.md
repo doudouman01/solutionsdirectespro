@@ -1,7 +1,9 @@
 ---
-title: "Suomalainen metsakauhu 2026: Kun metsa muuttuu hirvioksi"
-description: "Miksi suomalainen metsakauhu on maailman pelottavinta kauhukirjallisuutta? 73 prosenttia metsaa, tuhansia vuosia mytologiaa ja pimeys puiden valissa. Parhaat metsakauhun kirjat vuonna 2026."
-date: "2026-11-14"
+title: 'Suomalainen metsakauhu 2026: Kun metsa muuttuu hirvioksi'
+description: >-
+  Miksi suomalainen metsakauhu on maailman pelottavinta kauhukirjallisuutta? 73
+  prosenttia metsaa, tuhansia vuosia mytologiaa ja pimeys puiden valissa...
+date: '2026-11-14'
 ---
 
 # Suomalainen metsäkauhu 2026: Kun metsä muuttuu hirviöksi

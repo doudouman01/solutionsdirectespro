@@ -1,7 +1,10 @@
 ---
-title: "How to Translate a Book for Self-Publishing: AI, Human, or Hybrid?"
-description: "Book translation used to cost $5,000+ per language. AI has changed the economics — but not the quality requirements. Here is an honest comparison of the three translation methods, with cost breakdowns, quality benchmarks, and recommendations by book type."
-date: "2026-09-10"
+title: 'How to Translate a Book for Self-Publishing: AI, Human, or Hybrid?'
+description: >-
+  Book translation used to cost $5,000+ per language. AI has changed the
+  economics — but not the quality requirements. Here is an honest comparison
+  of...
+date: '2026-09-10'
 ---
 
 # How to Translate a Book for Self-Publishing: AI, Human, or Hybrid?

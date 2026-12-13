@@ -1,7 +1,11 @@
 ---
-title: "AI for Nurses: The Complete Guide to Transforming Your Nursing Practice in 2026"
-description: "How nurses are using artificial intelligence to streamline documentation, improve patient education, enhance medication safety, advance their careers, and reduce burnout. The definitive 2026 guide with prompts, workflows, and HIPAA compliance."
-date: "2026-11-24"
+title: >-
+  AI for Nurses: The Complete Guide to Transforming Your Nursing Practice in
+  2026
+description: >-
+  How nurses are using artificial intelligence to streamline documentation,
+  improve patient education, enhance medication safety, advance their careers...
+date: '2026-11-24'
 ---
 
 # AI for Nurses: The Complete Guide to Transforming Your Nursing Practice in 2026

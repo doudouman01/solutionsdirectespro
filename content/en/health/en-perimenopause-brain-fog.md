@@ -1,7 +1,10 @@
 ---
-title: "Perimenopause Brain Fog: Why You Can't Think Straight and What Actually Helps"
-description: "Perimenopause brain fog affects up to 60% of women during the menopausal transition. It is caused by fluctuating estrogen levels, not dementia. Here's what the neuroscience says and 6 strategies that help."
-date: "2026-08-31"
+title: 'Perimenopause Brain Fog: Why You Can''t Think Straight and What Actually Helps'
+description: >-
+  Perimenopause brain fog affects up to 60% of women during the menopausal
+  transition. It is caused by fluctuating estrogen levels, not dementia.
+  Here's...
+date: '2026-08-31'
 ---
 
 # Perimenopause Brain Fog: Why You Can't Think Straight and What Actually Helps

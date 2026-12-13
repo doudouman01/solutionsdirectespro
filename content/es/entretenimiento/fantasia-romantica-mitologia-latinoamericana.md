@@ -1,7 +1,9 @@
 ---
-title: "Fantasía Romántica con Mitología Latinoamericana: Guía de Lectura Completa"
-description: "Explora el fascinante mundo de la fantasía romántica inspirada en mitología latinoamericana — dioses aztecas, leyendas incas, folklore mesoamericano y romance épico. Guía completa."
-date: "2026-10-27"
+title: 'Fantasía Romántica con Mitología Latinoamericana: Guía de Lectura Completa'
+description: >-
+  Explora el fascinante mundo de la fantasía romántica inspirada en mitología
+  latinoamericana — dioses aztecas, leyendas incas, folklore mesoamericano y...
+date: '2026-10-27'
 ---
 
 # Fantasía Romántica con Mitología Latinoamericana: Guía de Lectura Completa

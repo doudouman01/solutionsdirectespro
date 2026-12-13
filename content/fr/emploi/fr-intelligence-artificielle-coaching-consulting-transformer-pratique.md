@@ -1,7 +1,11 @@
 ---
-title: "Intelligence Artificielle pour Coachs et Consultants : Comment l'IA Transforme la Pratique Professionnelle"
-description: "Decouvrez comment l'intelligence artificielle revolutionne le metier de coach et de consultant. Applications concretes, benefices reels et limites a connaitre pour integrer l'IA sans perdre l'authenticite de votre accompagnement."
-date: "2026-09-17"
+title: >-
+  Intelligence Artificielle pour Coachs et Consultants : Comment l'IA Transforme
+  la Pratique Professionnelle
+description: >-
+  Decouvrez comment l'intelligence artificielle revolutionne le metier de coach
+  et de consultant. Applications concretes, benefices reels et limites a...
+date: '2026-09-17'
 ---
 
 # Intelligence Artificielle pour Coachs et Consultants : Comment l'IA Transforme la Pratique Professionnelle

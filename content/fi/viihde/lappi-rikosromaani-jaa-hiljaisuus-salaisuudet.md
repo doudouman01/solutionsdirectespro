@@ -1,7 +1,9 @@
 ---
-title: "Lappi rikosromaanin nayttamona: jaa, hiljaisuus ja salaisuudet"
-description: "Miksi Lappi on taydellinen rikosromaanin nayttamo? Pimeys, pakkanen, jaa ja hiljaisuus katkevat salaisuuksia vuosikymmeniksi. Tutustu kirjallisuuteen joka vie sinut Lapin sydameen."
-date: "2026-11-13"
+title: 'Lappi rikosromaanin nayttamona: jaa, hiljaisuus ja salaisuudet'
+description: >-
+  Miksi Lappi on taydellinen rikosromaanin nayttamo? Pimeys, pakkanen, jaa ja
+  hiljaisuus katkevat salaisuuksia vuosikymmeniksi. Tutustu kirjallisuuteen...
+date: '2026-11-13'
 ---
 
 # Lappi rikosromaanin näyttämönä: jää, hiljaisuus ja salaisuudet

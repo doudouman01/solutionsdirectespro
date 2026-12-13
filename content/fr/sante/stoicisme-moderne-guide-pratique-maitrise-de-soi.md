@@ -1,7 +1,9 @@
 ---
-title: "Stoïcisme moderne : le guide pratique pour reprendre la maîtrise de soi"
-description: "Le stoïcisme revient en force en 2026. Découvrez comment cette philosophie antique peut transformer votre quotidien, réduire votre stress et vous rendre émotionnellement inébranlable."
-date: "2026-11-29"
+title: 'Stoïcisme moderne : le guide pratique pour reprendre la maîtrise de soi'
+description: >-
+  Le stoïcisme revient en force en 2026. Découvrez comment cette philosophie
+  antique peut transformer votre quotidien, réduire votre stress et vous...
+date: '2026-11-29'
 ---
 
 # Stoïcisme moderne : le guide pratique pour reprendre la maîtrise de soi

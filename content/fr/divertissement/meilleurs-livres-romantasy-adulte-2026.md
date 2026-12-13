@@ -1,7 +1,9 @@
 ---
-title: "Meilleurs livres de romantasy pour adultes en 2026 : le guide ultime"
-description: "Decouvrez les meilleurs livres de romantasy adulte en 2026 — dark romantasy, fae romance, academie de magie et slow burn. Selections par sous-genre et niveaux de spice."
-date: "2026-11-07"
+title: 'Meilleurs livres de romantasy pour adultes en 2026 : le guide ultime'
+description: >-
+  Decouvrez les meilleurs livres de romantasy adulte en 2026 — dark romantasy,
+  fae romance, academie de magie et slow burn. Selections par sous-genre et...
+date: '2026-11-07'
 ---
 
 # Meilleurs livres de romantasy pour adultes en 2026 : le guide ultime

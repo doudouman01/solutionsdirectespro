@@ -1,7 +1,11 @@
 ---
-title: "The Nursing Shortage Crisis in 2026: How AI, Workforce Innovation, and Policy Reform Can Close the Gap"
-description: "An in-depth analysis of the nursing workforce crisis — causes, projections, and evidence-based solutions including AI-powered efficiency gains, staffing optimization, retention strategies, education pipeline expansion, and policy reform."
-date: "2026-11-24"
+title: >-
+  The Nursing Shortage Crisis in 2026: How AI, Workforce Innovation, and Policy
+  Reform Can Close the Gap
+description: >-
+  An in-depth analysis of the nursing workforce crisis — causes, projections,
+  and evidence-based solutions including AI-powered efficiency gains...
+date: '2026-11-24'
 ---
 
 # The Nursing Shortage Crisis in 2026: How AI, Workforce Innovation, and Policy Reform Can Close the Gap

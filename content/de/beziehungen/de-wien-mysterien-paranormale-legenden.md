@@ -1,7 +1,9 @@
 ---
-title: "Das mystische Wien: Die dunklen Legenden hinter der schönen Fassade"
-description: "Wien zählt über 1.000 dokumentierte Spukberichte und beherbergt Europas älteste okkulte Traditionen. Hier sind die dunkelsten Legenden der Stadt, historisch eingeordnet und wissenschaftlich beleuchtet."
-date: "2026-08-31"
+title: 'Das mystische Wien: Die dunklen Legenden hinter der schönen Fassade'
+description: >-
+  Wien zählt über 1.000 dokumentierte Spukberichte und beherbergt Europas
+  älteste okkulte Traditionen. Hier sind die dunkelsten Legenden der Stadt...
+date: '2026-08-31'
 ---
 
 # Das mystische Wien: Die dunklen Legenden hinter der schönen Fassade

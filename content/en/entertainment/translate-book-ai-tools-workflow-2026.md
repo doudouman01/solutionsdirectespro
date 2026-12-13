@@ -1,7 +1,9 @@
 ---
-title: "How to Translate a Book With AI Tools: The Complete Hybrid Workflow for 2026"
-description: "Step-by-step guide to translating your book using AI translation tools like Claude, DeepL, and ChatGPT combined with human proofreading for professional-quality results at a fraction of the cost."
-date: "2026-11-05"
+title: 'How to Translate a Book With AI Tools: The Complete Hybrid Workflow for 2026'
+description: >-
+  Step-by-step guide to translating your book using AI translation tools like
+  Claude, DeepL, and ChatGPT combined with human proofreading for...
+date: '2026-11-05'
 ---
 
 # How to Translate a Book With AI Tools: The Complete Hybrid Workflow for 2026

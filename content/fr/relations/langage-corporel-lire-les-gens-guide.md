@@ -1,7 +1,9 @@
 ---
-title: "Comment Lire le Langage Corporel : Le Guide Scientifique Pour Décoder les Gens"
-description: "Apprenez à décoder le langage corporel grâce aux recherches de Paul Ekman et aux neurosciences. Les 7 micro-expressions universelles, la méthode des clusters, et des exercices pratiques pour lire les gens comme un professionnel."
-date: "2026-10-26"
+title: 'Comment Lire le Langage Corporel : Le Guide Scientifique Pour Décoder les Gens'
+description: >-
+  Apprenez à décoder le langage corporel grâce aux recherches de Paul Ekman et
+  aux neurosciences. Les 7 micro-expressions universelles, la méthode des...
+date: '2026-10-26'
 ---
 
 # Comment Lire le Langage Corporel : Le Guide Scientifique Pour Décoder les Gens

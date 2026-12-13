@@ -1,7 +1,11 @@
 ---
-title: "66 AI-promptar som sparar dig timmar varje vecka: De basta mallarna for arbete och vardag"
-description: "En samling av de mest effektiva AI-promptar for svenska yrkesverksamma. Covers mejl, rapporter, marknadsforing, moten, brainstorming, oversattning, sociala medier, innehallsproduktion och kundkommunikation."
-date: "2026-11-24"
+title: >-
+  66 AI-promptar som sparar dig timmar varje vecka: De basta mallarna for arbete
+  och vardag
+description: >-
+  En samling av de mest effektiva AI-promptar for svenska yrkesverksamma. Covers
+  mejl, rapporter, marknadsforing, moten, brainstorming, oversattning...
+date: '2026-11-24'
 ---
 
 # 66 AI-promptar som sparar dig timmar varje vecka: De basta mallarna for arbete och vardag

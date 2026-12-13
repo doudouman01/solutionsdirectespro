@@ -1,7 +1,11 @@
 ---
-title: "Strength Training for Women Over 40: The Beginner's Guide to Losing Fat and Building Muscle"
-description: "New to strength training after 40? This beginner's guide covers everything — why it beats cardio for fat loss, how to start safely, a 4-week program, and the myths keeping women from their best results."
-date: "2026-11-27"
+title: >-
+  Strength Training for Women Over 40: The Beginner's Guide to Losing Fat and
+  Building Muscle
+description: >-
+  New to strength training after 40? This beginner's guide covers everything —
+  why it beats cardio for fat loss, how to start safely, a 4-week program...
+date: '2026-11-27'
 ---
 
 # Strength Training for Women Over 40: The Beginner's Guide to Losing Fat and Building Muscle

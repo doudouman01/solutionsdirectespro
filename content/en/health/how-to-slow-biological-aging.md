@@ -1,7 +1,10 @@
 ---
-title: "How to Slow Biological Aging: What the Science Actually Says"
-description: "Biological aging is not the same as chronological aging — and it can be slowed. Here's what peer-reviewed research reveals about the three forces that accelerate aging and how to reverse them."
-date: "2026-09-02"
+title: 'How to Slow Biological Aging: What the Science Actually Says'
+description: >-
+  Biological aging is not the same as chronological aging — and it can be
+  slowed. Here's what peer-reviewed research reveals about the three forces
+  that...
+date: '2026-09-02'
 ---
 
 # How to Slow Biological Aging: What the Science Actually Says

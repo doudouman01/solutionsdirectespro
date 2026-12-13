@@ -1,7 +1,11 @@
 ---
-title: "Series Bible Template: How to Track Characters, Timeline, and World-Building Across Multiple Books"
-description: "A series bible is the master reference document that prevents continuity errors, tracks character development, and keeps your fictional world consistent. Here is exactly what to include and how to organize it."
-date: "2026-09-10"
+title: >-
+  Series Bible Template: How to Track Characters, Timeline, and World-Building
+  Across Multiple Books
+description: >-
+  A series bible is the master reference document that prevents continuity
+  errors, tracks character development, and keeps your fictional world...
+date: '2026-09-10'
 ---
 
 # Series Bible Template: How to Track Characters, Timeline, and World-Building Across Multiple Books

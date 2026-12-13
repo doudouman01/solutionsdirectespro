@@ -1,7 +1,12 @@
 ---
-title: "Romance alpha protecteur et proximité forcée : le duo de tropes qui enflamme les lecteurs"
-description: "La combinaison alpha protecteur + proximité forcée est l'une des plus recherchées en romance adulte. Voici pourquoi ces deux tropes ensemble créent une tension irrésistible."
-date: "2026-09-02"
+title: >-
+  Romance alpha protecteur et proximité forcée : le duo de tropes qui enflamme
+  les lecteurs
+description: >-
+  La combinaison alpha protecteur + proximité forcée est l'une des plus
+  recherchées en romance adulte. Voici pourquoi ces deux tropes ensemble créent
+  une...
+date: '2026-09-02'
 ---
 
 # Romance alpha protecteur et proximité forcée : le duo de tropes qui enflamme les lecteurs

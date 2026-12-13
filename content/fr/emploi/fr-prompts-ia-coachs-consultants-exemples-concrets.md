@@ -1,7 +1,10 @@
 ---
-title: "Prompts IA pour Coachs et Consultants : Exemples Concrets a Utiliser"
-description: "Exemples de prompts d'intelligence artificielle adaptes aux coachs et consultants. Prospection, preparation de session, creation de contenu et suivi client : des prompts prets a l'emploi et personnalisables."
-date: "2026-09-17"
+title: 'Prompts IA pour Coachs et Consultants : Exemples Concrets a Utiliser'
+description: >-
+  Exemples de prompts d'intelligence artificielle adaptes aux coachs et
+  consultants. Prospection, preparation de session, creation de contenu et
+  suivi...
+date: '2026-09-17'
 ---
 
 # Prompts IA pour Coachs et Consultants : Exemples Concrets à Utiliser

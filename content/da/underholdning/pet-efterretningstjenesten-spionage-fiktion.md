@@ -1,7 +1,11 @@
 ---
-title: "PET og den Danske Efterretningstjeneste i Fiktion: Spionage med Dansk Perspektiv"
-description: "Fra den kolde krig til terrorbekampelse: hvordan dansk fiktion bruger PET og efterretningstjenesten til at skabe spionromaner, der er mere personlige end CIA-thrillere."
-date: "2026-11-14"
+title: >-
+  PET og den Danske Efterretningstjeneste i Fiktion: Spionage med Dansk
+  Perspektiv
+description: >-
+  Fra den kolde krig til terrorbekampelse: hvordan dansk fiktion bruger PET og
+  efterretningstjenesten til at skabe spionromaner, der er mere personlige...
+date: '2026-11-14'
 ---
 
 # PET og den Danske Efterretningstjeneste i Fiktion: Spionage med Dansk Perspektiv

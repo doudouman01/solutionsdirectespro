@@ -1,7 +1,11 @@
 ---
-title: "AI Readiness Audit for Financial Advisors: A 2026 Framework to Assess Your Practice"
-description: "A step-by-step AI readiness audit framework for financial advisors, covering data infrastructure, compliance gaps, staff training, and technology stack evaluation."
-date: "2026-11-07"
+title: >-
+  AI Readiness Audit for Financial Advisors: A 2026 Framework to Assess Your
+  Practice
+description: >-
+  A step-by-step AI readiness audit framework for financial advisors, covering
+  data infrastructure, compliance gaps, staff training, and technology stack...
+date: '2026-11-07'
 ---
 
 # AI Readiness Audit for Financial Advisors: A 2026 Framework to Assess Your Practice

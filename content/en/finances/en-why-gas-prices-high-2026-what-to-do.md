@@ -1,7 +1,9 @@
 ---
-title: "Why Gas Prices Are So High in 2026 — and What You Can Actually Do About It"
-description: "Gas jumped from $2.81 to $4.48 per gallon in five months. Here is exactly why it happened, what the forecasts say, and the concrete steps drivers can take to protect their wallets right now."
-date: "2026-09-10"
+title: Why Gas Prices Are So High in 2026 — and What You Can Actually Do About It
+description: >-
+  Gas jumped from $2.81 to $4.48 per gallon in five months. Here is exactly why
+  it happened, what the forecasts say, and the concrete steps drivers can...
+date: '2026-09-10'
 ---
 
 # Why Gas Prices Are So High in 2026 — and What You Can Actually Do About It

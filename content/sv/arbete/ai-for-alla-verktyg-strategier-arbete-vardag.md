@@ -1,7 +1,12 @@
 ---
-title: "AI för alla: Så förändrar artificiell intelligens ditt arbete och din vardag 2026"
-description: "88% vill lära sig AI men bara 41% av organisationer erbjuder utbildning. Praktisk guide till AI-verktyg, promptar och strategier för yrkesverksamma i Sverige."
-date: "2026-11-29"
+title: >-
+  AI för alla: Så förändrar artificiell intelligens ditt arbete och din vardag
+  2026
+description: >-
+  88% vill lära sig AI men bara 41% av organisationer erbjuder utbildning.
+  Praktisk guide till AI-verktyg, promptar och strategier för yrkesverksamma
+  i...
+date: '2026-11-29'
 ---
 
 # AI för alla: Så förändrar artificiell intelligens ditt arbete och din vardag 2026

@@ -1,7 +1,12 @@
 ---
-title: "Ensynaisthisi: Pos na Katalavaineis tous Allous Choris na Chaneis ton Eafto sou"
-description: "Ti einai i ensynaisthisi, giati oi Ellines tin echoyn fysika alla tin sygcheoyn me to bleksimo, kai pos na katalavaineis pragmatika tous allous choris na chaseis ton eafto sou."
-date: "2026-11-14"
+title: >-
+  Ensynaisthisi: Pos na Katalavaineis tous Allous Choris na Chaneis ton Eafto
+  sou
+description: >-
+  Ti einai i ensynaisthisi, giati oi Ellines tin echoyn fysika alla tin
+  sygcheoyn me to bleksimo, kai pos na katalavaineis pragmatika tous allous
+  choris...
+date: '2026-11-14'
 ---
 
 # Ενσυναίσθηση: Πώς να Καταλαβαίνεις τους Άλλους Χωρίς να Χάνεις τον Εαυτό σου

@@ -1,7 +1,12 @@
 ---
-title: "Prompts IA pour Professionnels de Sante : Exemples Concrets et Bonnes Pratiques"
-description: "Exemples de prompts IA prets a l'emploi pour les professionnels de sante : redaction medicale, fiches patient, bilans et courriers. Structure CRISPE et erreurs a eviter."
-date: "2026-10-01"
+title: >-
+  Prompts IA pour Professionnels de Sante : Exemples Concrets et Bonnes
+  Pratiques
+description: >-
+  Exemples de prompts IA prets a l'emploi pour les professionnels de sante :
+  redaction medicale, fiches patient, bilans et courriers. Structure CRISPE
+  et...
+date: '2026-10-01'
 ---
 
 # Prompts IA pour Professionnels de Santé : Exemples Concrets et Bonnes Pratiques

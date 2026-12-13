@@ -1,7 +1,11 @@
 ---
-title: "How Scope Creep Silently Destroys Freelance Profits (And the Boundaries That Stop It)"
-description: "That one extra revision. The quick additional feature. The favor for a good client. Scope creep steals freelance revenue one small request at a time, and most freelancers never see the total cost."
-date: "2026-10-04"
+title: >-
+  How Scope Creep Silently Destroys Freelance Profits (And the Boundaries That
+  Stop It)
+description: >-
+  That one extra revision. The quick additional feature. The favor for a good
+  client. Scope creep steals freelance revenue one small request at a time...
+date: '2026-10-04'
 ---
 
 # How Scope Creep Silently Destroys Freelance Profits (And the Boundaries That Stop It)

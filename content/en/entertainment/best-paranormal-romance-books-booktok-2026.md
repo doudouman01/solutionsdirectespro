@@ -1,7 +1,9 @@
 ---
-title: "Best Paranormal Romance Books on BookTok in 2026"
-description: "Vampires, shifters, fated mates, and forbidden love — paranormal romance is dominating BookTok. Discover the must-read titles setting readers' feeds on fire."
-date: "2026-11-29"
+title: Best Paranormal Romance Books on BookTok in 2026
+description: >-
+  Vampires, shifters, fated mates, and forbidden love — paranormal romance is
+  dominating BookTok. Discover the must-read titles setting readers' feeds on...
+date: '2026-11-29'
 ---
 
 # Best Paranormal Romance Books on BookTok in 2026

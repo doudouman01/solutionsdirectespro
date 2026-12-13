@@ -1,7 +1,11 @@
 ---
-title: "AI och framtidens arbetsmarknad i Sverige: Vilka jobb forsvinner, vilka vaxer och hur du forbereder dig"
-description: "Hur artificiell intelligens forandrar den svenska arbetsmarknaden. Vilka branscher och yrken paverkas mest, vilka nya roller skapas, och hur svenska yrkesverksamma kan framtidsskra sina karriarer."
-date: "2026-11-24"
+title: >-
+  AI och framtidens arbetsmarknad i Sverige: Vilka jobb forsvinner, vilka vaxer
+  och hur du forbereder dig
+description: >-
+  Hur artificiell intelligens forandrar den svenska arbetsmarknaden. Vilka
+  branscher och yrken paverkas mest, vilka nya roller skapas, och hur svenska...
+date: '2026-11-24'
 ---
 
 # AI och framtidens arbetsmarknad i Sverige: Vilka jobb forsvinner, vilka vaxer och hur du forbereder dig

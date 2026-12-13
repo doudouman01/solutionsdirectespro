@@ -1,7 +1,10 @@
 ---
-title: "Healthy Dopamine Hits for ADHD Adults: Activities That Actually Work in 2026"
-description: "Discover science-backed dopamine-boosting activities for ADHD adults that deliver real stimulation without the crash, from quick five-minute resets to deep-engagement pursuits."
-date: "2026-10-24"
+title: 'Healthy Dopamine Hits for ADHD Adults: Activities That Actually Work in 2026'
+description: >-
+  Discover science-backed dopamine-boosting activities for ADHD adults that
+  deliver real stimulation without the crash, from quick five-minute resets
+  to...
+date: '2026-10-24'
 ---
 
 # Healthy Dopamine Hits for ADHD Adults: Activities That Actually Work in 2026

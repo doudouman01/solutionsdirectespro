@@ -1,7 +1,11 @@
 ---
-title: "Maine in Fiction: Why the Coast of Maine Is the Ultimate Gothic Thriller Setting"
-description: "Maine's fog-shrouded coastline, remote mansions, and isolation make it one of fiction's most powerful settings for gothic thrillers and psychological suspense."
-date: "2026-09-02"
+title: >-
+  Maine in Fiction: Why the Coast of Maine Is the Ultimate Gothic Thriller
+  Setting
+description: >-
+  Maine's fog-shrouded coastline, remote mansions, and isolation make it one of
+  fiction's most powerful settings for gothic thrillers and psychological...
+date: '2026-09-02'
 ---
 
 # Maine in Fiction: Why the Coast of Maine Is the Ultimate Gothic Thriller Setting

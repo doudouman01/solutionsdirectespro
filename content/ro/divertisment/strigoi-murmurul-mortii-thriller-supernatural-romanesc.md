@@ -1,10 +1,14 @@
 ---
-title: "Strigoi Murmurul Mortii - Thrillerul Supernatural Romanesc care Readuce Folclorul la Viata"
-description: "Descopera Strigoi Murmurul Mortii, primul volum dintr-o serie de thrillere supranaturale ancorate in folclorul autentic romanesc. Nu e Dracula, nu e Hollywood -- e povestea strigoilor asa cum o stiau bunicii tai."
-date: "2026-11-14"
-category: "literatura"
-slug: "strigoi-murmurul-mortii-thriller-supernatural-romanesc"
-lang: "ro"
+title: >-
+  Strigoi Murmurul Mortii - Thrillerul Supernatural Romanesc care Readuce
+  Folclorul la Viata
+description: >-
+  Descopera Strigoi Murmurul Mortii, primul volum dintr-o serie de thrillere
+  supranaturale ancorate in folclorul autentic romanesc. Nu e Dracula, nu e...
+date: '2026-11-14'
+category: literatura
+slug: strigoi-murmurul-mortii-thriller-supernatural-romanesc
+lang: ro
 ---
 
 # Strigoi — Murmurul Morții: Thrillerul Supernatural Românesc care Readuce Folclorul la Viață

@@ -1,7 +1,11 @@
 ---
-title: "Gas Prices and Your Commute: A Survival Guide for Drivers, Gig Workers, and Road Warriors"
-description: "Commuters, Uber drivers, delivery workers, and road warriors burn more fuel than anyone. At $4.17 per gallon, here is how to slash your fuel costs without changing your job or your route."
-date: "2026-09-10"
+title: >-
+  Gas Prices and Your Commute: A Survival Guide for Drivers, Gig Workers, and
+  Road Warriors
+description: >-
+  Commuters, Uber drivers, delivery workers, and road warriors burn more fuel
+  than anyone. At $4.17 per gallon, here is how to slash your fuel costs...
+date: '2026-09-10'
 ---
 
 # Gas Prices and Your Commute: A Survival Guide for Drivers, Gig Workers, and Road Warriors

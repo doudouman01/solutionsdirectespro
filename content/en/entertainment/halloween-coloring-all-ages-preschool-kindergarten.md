@@ -1,7 +1,11 @@
 ---
-title: "Halloween Coloring for Every Age: How to Choose Pages That Fit Preschoolers, Kindergarteners, and Early Readers"
-description: "How to match Halloween coloring pages to a child's age and developmental stage. What works for ages 3-4 versus 5-6 versus 6-7, why one-size-fits-all coloring books fail, and how a multi-format collection covers the full preschool-to-kindergarten range."
-date: "2026-10-03"
+title: >-
+  Halloween Coloring for Every Age: How to Choose Pages That Fit Preschoolers,
+  Kindergarteners, and Early Readers
+description: >-
+  How to match Halloween coloring pages to a child's age and developmental
+  stage. What works for ages 3-4 versus 5-6 versus 6-7, why one-size-fits-all...
+date: '2026-10-03'
 ---
 
 # Halloween Coloring for Every Age: How to Choose Pages That Fit Preschoolers, Kindergarteners, and Early Readers

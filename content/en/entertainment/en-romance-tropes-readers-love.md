@@ -1,7 +1,9 @@
 ---
-title: "Romance Tropes Readers Love: The 30 Story Patterns That Sell Books in 2026"
-description: "Tropes are not cliches — they are the search terms romance readers use to find their next favorite book. Here are the 30 most popular tropes, why they work, and how to combine them for maximum impact."
-date: "2026-09-10"
+title: 'Romance Tropes Readers Love: The 30 Story Patterns That Sell Books in 2026'
+description: >-
+  Tropes are not cliches — they are the search terms romance readers use to find
+  their next favorite book. Here are the 30 most popular tropes, why they...
+date: '2026-09-10'
 ---
 
 # Romance Tropes Readers Love: The 30 Story Patterns That Sell Books in 2026

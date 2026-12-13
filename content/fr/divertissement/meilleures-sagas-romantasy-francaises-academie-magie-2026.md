@@ -1,7 +1,10 @@
 ---
-title: "Les meilleures sagas romantasy françaises avec académie de magie en 2026"
-description: "Guide complet des sagas romantasy françaises incontournables en 2026 : académies de magie, autoédition, slow burn et ennemis à amants. Découvrez l'âge d'or du romantasy francophone."
-date: "2026-10-24"
+title: Les meilleures sagas romantasy françaises avec académie de magie en 2026
+description: >-
+  Guide complet des sagas romantasy françaises incontournables en 2026 :
+  académies de magie, autoédition, slow burn et ennemis à amants. Découvrez
+  l'âge...
+date: '2026-10-24'
 ---
 
 # Les meilleures sagas romantasy françaises avec académie de magie en 2026

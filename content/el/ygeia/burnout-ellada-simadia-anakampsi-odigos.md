@@ -1,7 +1,9 @@
 ---
-title: "Burnout stin Ellada: Simadia, Stadia kai o Plires Odigos Anakampsis"
-description: "To 55% ton Ellinon ergazomenon paschei apo burnout. Mathete ta simadia, ta 12 stadia tou Freudenberger kai tous 6 pylones anakampsis gia tin elliniki pragmatikotita."
-date: "2026-11-14"
+title: 'Burnout stin Ellada: Simadia, Stadia kai o Plires Odigos Anakampsis'
+description: >-
+  To 55% ton Ellinon ergazomenon paschei apo burnout. Mathete ta simadia, ta 12
+  stadia tou Freudenberger kai tous 6 pylones anakampsis gia tin elliniki...
+date: '2026-11-14'
 ---
 
 # Burnout στην Ελλάδα: Σημάδια, Στάδια και ο Πλήρης Οδηγός Ανάκαμψης

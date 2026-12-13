@@ -1,7 +1,9 @@
 ---
-title: "Les 7 lois de Machiavel que personne ne vous enseigne"
-description: "Decouvrez les 7 lois de pouvoir tirees de Machiavel — maitrise emotionnelle, silence strategique, influence invisible. Le guide pratique pour reprendre le controle dans votre vie professionnelle et personnelle."
-date: "2026-11-27"
+title: Les 7 lois de Machiavel que personne ne vous enseigne
+description: >-
+  Decouvrez les 7 lois de pouvoir tirees de Machiavel — maitrise emotionnelle,
+  silence strategique, influence invisible. Le guide pratique pour reprendre...
+date: '2026-11-27'
 ---
 
 # Les 7 lois de Machiavel que personne ne vous enseigne

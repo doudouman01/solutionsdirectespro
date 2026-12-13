@@ -1,7 +1,9 @@
 ---
-title: "Como Apostas Online Destroem Relacionamentos — E Como Reconstruí-los"
-description: "O vício em apostas online não destrói apenas finanças — destrói confiança, intimidade e laços familiares. A reconstrução é possível, mas exige mais do que parar de apostar."
-date: "2026-09-01"
+title: Como Apostas Online Destroem Relacionamentos — E Como Reconstruí-los
+description: >-
+  O vício em apostas online não destrói apenas finanças — destrói confiança,
+  intimidade e laços familiares. A reconstrução é possível, mas exige mais do...
+date: '2026-09-01'
 ---
 
 # Como Apostas Online Destroem Relacionamentos — E Como Reconstruí-los

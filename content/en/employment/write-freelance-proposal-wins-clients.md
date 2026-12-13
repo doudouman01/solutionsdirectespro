@@ -1,7 +1,9 @@
 ---
-title: "How to Write a Freelance Proposal That Wins the Project Every Time"
-description: "Most freelance proposals read like resumes with a price tag. The proposals that actually win projects follow a structure that speaks to the client's problem first and the freelancer's credentials second."
-date: "2026-10-04"
+title: How to Write a Freelance Proposal That Wins the Project Every Time
+description: >-
+  Most freelance proposals read like resumes with a price tag. The proposals
+  that actually win projects follow a structure that speaks to the client's...
+date: '2026-10-04'
 ---
 
 # How to Write a Freelance Proposal That Wins the Project Every Time

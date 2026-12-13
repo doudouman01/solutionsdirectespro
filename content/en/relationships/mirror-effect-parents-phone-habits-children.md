@@ -1,7 +1,10 @@
 ---
-title: "The Mirror Effect: How Your Phone Habits Are Programming Your Child's Brain"
-description: "Research shows your phone habits shape your child's relationship with technology more than any rule you set. Learn about technoference, the still-face parallel, and the 72-hour parent-first reset."
-date: "2026-10-26"
+title: 'The Mirror Effect: How Your Phone Habits Are Programming Your Child''s Brain'
+description: >-
+  Research shows your phone habits shape your child's relationship with
+  technology more than any rule you set. Learn about technoference, the
+  still-face...
+date: '2026-10-26'
 ---
 
 # The Mirror Effect: How Your Phone Habits Are Programming Your Child's Brain

@@ -1,7 +1,9 @@
 ---
-title: "Christmas Cocktail Recipes: 7 Festive Drinks That Impress Every Guest"
-description: "Elevate your holiday entertaining with seven Christmas cocktail recipes — from classic eggnog twists to modern winter warmers. Easy enough for beginners, elegant enough for any gathering."
-date: "2026-10-01"
+title: 'Christmas Cocktail Recipes: 7 Festive Drinks That Impress Every Guest'
+description: >-
+  Elevate your holiday entertaining with seven Christmas cocktail recipes — from
+  classic eggnog twists to modern winter warmers. Easy enough for...
+date: '2026-10-01'
 ---
 
 # Christmas Cocktail Recipes: 7 Festive Drinks That Impress Every Guest

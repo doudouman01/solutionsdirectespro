@@ -1,7 +1,9 @@
 ---
-title: "AI Is Replacing HR Jobs: How to Adapt and Stay Relevant in 2026"
-description: "AI is automating recruitment, screening, and compliance. HR professionals who adapt will thrive — those who don't will be replaced. Here's your survival guide."
-date: "2026-11-29"
+title: 'AI Is Replacing HR Jobs: How to Adapt and Stay Relevant in 2026'
+description: >-
+  AI is automating recruitment, screening, and compliance. HR professionals who
+  adapt will thrive — those who don't will be replaced. Here's your...
+date: '2026-11-29'
 ---
 
 # AI Is Replacing HR Jobs: How to Adapt and Stay Relevant in 2026

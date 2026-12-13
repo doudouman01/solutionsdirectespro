@@ -1,7 +1,12 @@
 ---
-title: "Najlepsze dark romance i fantasy 2026: mroczne historie, które wciągają i nie puszczają"
-description: "Dark romance to gatunek z 200% wzrostem sprzedaży od 2020 roku. Oto psychologia za obsesją, czym różni się od tradycyjnego romansu, i najlepsze tytuły na polskim rynku w 2026."
-date: "2026-09-01"
+title: >-
+  Najlepsze dark romance i fantasy 2026: mroczne historie, które wciągają i nie
+  puszczają
+description: >-
+  Dark romance to gatunek z 200% wzrostem sprzedaży od 2020 roku. Oto
+  psychologia za obsesją, czym różni się od tradycyjnego romansu, i najlepsze
+  tytuły...
+date: '2026-09-01'
 ---
 
 # Najlepsze dark romance i fantasy 2026: mroczne historie, które wciągają i nie puszczają

@@ -1,7 +1,9 @@
 ---
-title: "Mitologia Inca en la Literatura: Dioses, Ceques y el Poder del Kamay"
-description: "Explora la cosmovision inca a traves de la literatura: los tres mundos, Inti, Supay, las ceques, el Kamay y los quipus. Descubre como la ficcion esta devolviendo la magia al Tahuantinsuyu."
-date: "2026-11-13"
+title: 'Mitologia Inca en la Literatura: Dioses, Ceques y el Poder del Kamay'
+description: >-
+  Explora la cosmovision inca a traves de la literatura: los tres mundos, Inti,
+  Supay, las ceques, el Kamay y los quipus. Descubre como la ficcion esta...
+date: '2026-11-13'
 ---
 
 # Mitología Inca en la Literatura: Dioses, Ceques y el Poder del Kamay

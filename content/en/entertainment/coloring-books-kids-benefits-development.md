@@ -1,7 +1,9 @@
 ---
-title: "The Benefits of Coloring Books for Children's Development"
-description: "Research-backed guide to how coloring books support fine motor skills, focus, creativity, and emotional regulation in children ages 3-7. A case for screen-free engagement."
-date: "2026-10-01"
+title: The Benefits of Coloring Books for Children's Development
+description: >-
+  Research-backed guide to how coloring books support fine motor skills, focus,
+  creativity, and emotional regulation in children ages 3-7. A case for...
+date: '2026-10-01'
 ---
 
 # The Benefits of Coloring Books for Children's Development

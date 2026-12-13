@@ -1,7 +1,9 @@
 ---
-title: "Why You Self-Sabotage With Money (And How to Rewire the Pattern)"
-description: "Financial self-sabotage affects 77% of Americans who feel anxious about money. It's not a discipline problem — it's unconscious programming from childhood. Here's the psychology and how to rewire it."
-date: "2026-08-31"
+title: Why You Self-Sabotage With Money (And How to Rewire the Pattern)
+description: >-
+  Financial self-sabotage affects 77% of Americans who feel anxious about money.
+  It's not a discipline problem — it's unconscious programming from...
+date: '2026-08-31'
 ---
 
 # Why You Self-Sabotage With Money (And How to Rewire the Pattern)

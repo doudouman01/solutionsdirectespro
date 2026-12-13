@@ -1,7 +1,9 @@
 ---
-title: "Nanny Thrillers and Impersonation Novels: Fiction About Becoming Someone Else"
-description: "Nanny thrillers and impersonation novels tap into our deepest anxieties about identity, trust, and the strangers we invite into our homes. Here's why these subgenres are so gripping."
-date: "2026-09-02"
+title: 'Nanny Thrillers and Impersonation Novels: Fiction About Becoming Someone Else'
+description: >-
+  Nanny thrillers and impersonation novels tap into our deepest anxieties about
+  identity, trust, and the strangers we invite into our homes. Here's why...
+date: '2026-09-02'
 ---
 
 # Nanny Thrillers and Impersonation Novels: Fiction About Becoming Someone Else

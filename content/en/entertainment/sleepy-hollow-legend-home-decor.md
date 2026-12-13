@@ -1,7 +1,9 @@
 ---
-title: "The Legend of Sleepy Hollow: How the Headless Horseman Conquered Home Decor"
-description: "From Washington Irving's 1820 tale to today's gothic interiors — explore how the Headless Horseman and Sleepy Hollow have inspired two centuries of dark art and atmospheric decor."
-date: "2026-10-01"
+title: 'The Legend of Sleepy Hollow: How the Headless Horseman Conquered Home Decor'
+description: >-
+  From Washington Irving's 1820 tale to today's gothic interiors — explore how
+  the Headless Horseman and Sleepy Hollow have inspired two centuries of...
+date: '2026-10-01'
 ---
 
 # The Legend of Sleepy Hollow: How the Headless Horseman Conquered Home Decor

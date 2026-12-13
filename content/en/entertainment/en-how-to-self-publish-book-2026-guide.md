@@ -1,7 +1,9 @@
 ---
-title: "How to Self-Publish a Book in 2026: The Complete Beginner's Guide"
-description: "Self-publishing has never been more accessible — or more competitive. This guide walks you through every step from finished manuscript to live Amazon listing, covering formatting, covers, descriptions, pricing, keywords, and launch strategy."
-date: "2026-09-10"
+title: 'How to Self-Publish a Book in 2026: The Complete Beginner''s Guide'
+description: >-
+  Self-publishing has never been more accessible — or more competitive. This
+  guide walks you through every step from finished manuscript to live Amazon...
+date: '2026-09-10'
 ---
 
 # How to Self-Publish a Book in 2026: The Complete Beginner's Guide

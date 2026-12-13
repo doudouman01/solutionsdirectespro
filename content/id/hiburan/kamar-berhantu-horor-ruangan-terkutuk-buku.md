@@ -1,7 +1,12 @@
 ---
-title: "Kamar Berhantu: Ketika Horor Bukan di Rumah, Tapi di Satu Ruangan yang Menunggu"
-description: "Mengapa kamar berhantu lebih menakutkan dari rumah berhantu? Dari Room 237 hingga kamar kos yang selalu kosong, eksplorasi horor ruangan terkutuk dalam sastra dan budaya Indonesia."
-date: "2026-11-14"
+title: >-
+  Kamar Berhantu: Ketika Horor Bukan di Rumah, Tapi di Satu Ruangan yang
+  Menunggu
+description: >-
+  Mengapa kamar berhantu lebih menakutkan dari rumah berhantu? Dari Room 237
+  hingga kamar kos yang selalu kosong, eksplorasi horor ruangan terkutuk
+  dalam...
+date: '2026-11-14'
 ---
 
 # Kamar Berhantu: Ketika Horor Bukan di Rumah, Tapi di Satu Ruangan yang Menunggu

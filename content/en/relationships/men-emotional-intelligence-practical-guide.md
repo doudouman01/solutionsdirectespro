@@ -1,7 +1,11 @@
 ---
-title: "Emotional Intelligence for Men: A Practical Guide to Understanding What You Feel and Why It Matters"
-description: "A no-nonsense guide to emotional intelligence for men, covering why emotional awareness matters, how to build it, and how it transforms relationships and career."
-date: "2026-11-07"
+title: >-
+  Emotional Intelligence for Men: A Practical Guide to Understanding What You
+  Feel and Why It Matters
+description: >-
+  A no-nonsense guide to emotional intelligence for men, covering why emotional
+  awareness matters, how to build it, and how it transforms relationships...
+date: '2026-11-07'
 ---
 
 # Emotional Intelligence for Men: A Practical Guide to Understanding What You Feel and Why It Matters

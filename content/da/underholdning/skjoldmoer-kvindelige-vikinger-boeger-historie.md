@@ -1,7 +1,12 @@
 ---
-title: "Skjoldmoer og Kvindelige Vikinger: Den Virkelige Historie og den Bedste Fiktion"
-description: "Opdag de kvindelige vikinger, der kaempede, handlede og regerede. Fra Birka-krigergraven til moderne skjoldmoe-romaner — historien og fiktionen om vikingernes staerkeste kvinder."
-date: "2026-11-14"
+title: >-
+  Skjoldmoer og Kvindelige Vikinger: Den Virkelige Historie og den Bedste
+  Fiktion
+description: >-
+  Opdag de kvindelige vikinger, der kaempede, handlede og regerede. Fra
+  Birka-krigergraven til moderne skjoldmoe-romaner — historien og fiktionen
+  om...
+date: '2026-11-14'
 ---
 
 # Skjoldmøer og Kvindelige Vikinger: Den Virkelige Historie og den Bedste Fiktion

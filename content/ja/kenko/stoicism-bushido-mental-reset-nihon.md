@@ -1,7 +1,9 @@
 ---
-title: "Stoicism to Bushido: Naze Kono Yugo ga Gendai Nihon ni Kanpeki ni Hamaru no ka"
-description: "Sutoa tetsugaku to bushido no kyotsuuten, gendai nihon no stress ni taisuru fusion approach. Marcus Aurelius to Miyamoto Musashi ga tsunagaru mental reset no houhou."
-date: "2026-11-13"
+title: 'Stoicism to Bushido: Naze Kono Yugo ga Gendai Nihon ni Kanpeki ni Hamaru no ka'
+description: >-
+  Sutoa tetsugaku to bushido no kyotsuuten, gendai nihon no stress ni taisuru
+  fusion approach. Marcus Aurelius to Miyamoto Musashi ga tsunagaru mental...
+date: '2026-11-13'
 ---
 
 # ストイシズムと武士道：なぜこの融合が現代日本人に完璧にハマるのか

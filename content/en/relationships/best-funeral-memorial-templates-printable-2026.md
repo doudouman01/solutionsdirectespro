@@ -1,7 +1,11 @@
 ---
-title: "Best Funeral Memorial Templates 2026: Printable Prayer Cards, Bookmarks and Programs"
-description: "Find the best printable funeral memorial templates for 2026. Editable Word prayer cards, bookmarks, welcome signs and complete bundles - ready to personalize and print at home."
-date: "2026-10-24"
+title: >-
+  Best Funeral Memorial Templates 2026: Printable Prayer Cards, Bookmarks and
+  Programs
+description: >-
+  Find the best printable funeral memorial templates for 2026. Editable Word
+  prayer cards, bookmarks, welcome signs and complete bundles - ready to...
+date: '2026-10-24'
 ---
 
 # Best Funeral Memorial Templates 2026: Printable Prayer Cards, Bookmarks and Programs

@@ -1,7 +1,11 @@
 ---
-title: "AI och distansarbete: Sa okar du produktiviteten pa hemmakontoret med artificiell intelligens"
-description: "Praktisk guide for svenska distansarbetare och hybridarbetare som vill anvanda AI for att oka produktiviteten. Covers moten, kommunikation, tidhantering, fokus, och verktyg som fungerar fran hemmakontoret."
-date: "2026-11-24"
+title: >-
+  AI och distansarbete: Sa okar du produktiviteten pa hemmakontoret med
+  artificiell intelligens
+description: >-
+  Praktisk guide for svenska distansarbetare och hybridarbetare som vill anvanda
+  AI for att oka produktiviteten. Covers moten, kommunikation...
+date: '2026-11-24'
 ---
 
 # AI och distansarbete: Sa okar du produktiviteten pa hemmakontoret med artificiell intelligens

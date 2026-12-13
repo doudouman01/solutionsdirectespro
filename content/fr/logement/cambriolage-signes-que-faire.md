@@ -1,7 +1,11 @@
 ---
-title: "Quelqu'un est entré chez vous : les signes qui ne trompent pas et comment réagir"
-description: "En France, un cambriolage a lieu toutes les 90 secondes. Voici les signes discrets d'une intrusion, les erreurs à éviter, et comment sécuriser votre domicile efficacement."
-date: "2026-08-31"
+title: >-
+  Quelqu'un est entré chez vous : les signes qui ne trompent pas et comment
+  réagir
+description: >-
+  En France, un cambriolage a lieu toutes les 90 secondes. Voici les signes
+  discrets d'une intrusion, les erreurs à éviter, et comment sécuriser votre...
+date: '2026-08-31'
 ---
 
 # Quelqu'un est entré chez vous : les signes qui ne trompent pas et comment réagir

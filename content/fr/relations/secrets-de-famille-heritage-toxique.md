@@ -1,7 +1,11 @@
 ---
-title: "Secrets de famille : quand l'héritage que vous recevez est plus lourd que l'argent"
-description: "Les secrets de famille affectent la santé mentale sur plusieurs générations. Voici comment les identifier, comprendre leurs effets psychologiques, et briser le cycle de transmission."
-date: "2026-08-31"
+title: >-
+  Secrets de famille : quand l'héritage que vous recevez est plus lourd que
+  l'argent
+description: >-
+  Les secrets de famille affectent la santé mentale sur plusieurs générations.
+  Voici comment les identifier, comprendre leurs effets psychologiques, et...
+date: '2026-08-31'
 ---
 
 # Secrets de famille : quand l'héritage que vous recevez est plus lourd que l'argent

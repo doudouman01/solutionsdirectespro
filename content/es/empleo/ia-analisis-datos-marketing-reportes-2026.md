@@ -1,7 +1,11 @@
 ---
-title: "IA para Analisis de Datos en Marketing: Como Convertir Metricas en Decisiones Estrategicas"
-description: "Como usar inteligencia artificial para analizar datos de marketing, generar reportes automatizados, identificar tendencias, medir ROI y tomar decisiones basadas en datos. Guia para profesionales del marketing hispanohablante."
-date: "2026-11-24"
+title: >-
+  IA para Analisis de Datos en Marketing: Como Convertir Metricas en Decisiones
+  Estrategicas
+description: >-
+  Como usar inteligencia artificial para analizar datos de marketing, generar
+  reportes automatizados, identificar tendencias, medir ROI y tomar...
+date: '2026-11-24'
 ---
 
 # IA para Analisis de Datos en Marketing: Como Convertir Metricas en Decisiones Estrategicas

@@ -1,7 +1,9 @@
 ---
-title: "Meal Prep zum Abnehmen: Der komplette Wochenplan für Anfänger"
-description: "91 % der Deutschen wollen sich gesünder ernähren, scheitern aber im Alltag. Meal Prep ist die Lösung. Dein Schritt-für-Schritt-Guide mit Wochenplan und Tipps."
-date: "2026-11-29"
+title: 'Meal Prep zum Abnehmen: Der komplette Wochenplan für Anfänger'
+description: >-
+  91 % der Deutschen wollen sich gesünder ernähren, scheitern aber im Alltag.
+  Meal Prep ist die Lösung. Dein Schritt-für-Schritt-Guide mit Wochenplan und...
+date: '2026-11-29'
 ---
 
 # Meal Prep zum Abnehmen: Der komplette Wochenplan für Anfänger

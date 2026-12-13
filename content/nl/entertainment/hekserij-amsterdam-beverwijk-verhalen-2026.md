@@ -1,7 +1,9 @@
 ---
-title: "Hekserij in Amsterdam en Beverwijk: duistere verhalen uit Noord-Holland"
-description: "Ontdek de vergeten geschiedenis van hekserij in Amsterdam en Beverwijk: heksenprocessen, toverijbeschuldigingen, folklore en de verhalen die Noord-Holland vormden."
-date: "2026-10-24"
+title: 'Hekserij in Amsterdam en Beverwijk: duistere verhalen uit Noord-Holland'
+description: >-
+  Ontdek de vergeten geschiedenis van hekserij in Amsterdam en Beverwijk:
+  heksenprocessen, toverijbeschuldigingen, folklore en de verhalen die...
+date: '2026-10-24'
 ---
 
 # Hekserij in Amsterdam en Beverwijk: duistere verhalen uit Noord-Holland

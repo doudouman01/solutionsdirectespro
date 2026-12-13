@@ -1,7 +1,9 @@
 ---
-title: "I migliori dark romance italiani del 2026: passione, pericolo e ossessione"
-description: "Il dark romance è il sottogenere romance in più rapida crescita in Italia, con vendite raddoppiate dal 2022. Ecco perché questo genere conquista milioni di lettrici e come scegliere il libro giusto per te."
-date: "2026-08-31"
+title: 'I migliori dark romance italiani del 2026: passione, pericolo e ossessione'
+description: >-
+  Il dark romance è il sottogenere romance in più rapida crescita in Italia, con
+  vendite raddoppiate dal 2022. Ecco perché questo genere conquista...
+date: '2026-08-31'
 ---
 
 # I migliori dark romance italiani del 2026: passione, pericolo e ossessione

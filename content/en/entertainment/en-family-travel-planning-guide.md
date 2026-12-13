@@ -1,7 +1,9 @@
 ---
-title: "Family Travel Without the Chaos: How to Plan Trips Everyone Actually Enjoys"
-description: "Families who plan with a flexible framework spend 30% less and report higher satisfaction. Here's the 5-step method for stress-free family travel, backed by travel industry data."
-date: "2026-08-31"
+title: 'Family Travel Without the Chaos: How to Plan Trips Everyone Actually Enjoys'
+description: >-
+  Families who plan with a flexible framework spend 30% less and report higher
+  satisfaction. Here's the 5-step method for stress-free family travel...
+date: '2026-08-31'
 ---
 
 # Family Travel Without the Chaos: How to Plan Trips Everyone Actually Enjoys

@@ -1,7 +1,9 @@
 ---
-title: "How to Plan a Book Series: The Complete Guide for Fiction Authors"
-description: "A series outsells standalones 3-to-1, but only if it is planned correctly. Here is how to structure your series arc, connect your books, and build a multi-book narrative that keeps readers buying from book one through the finale."
-date: "2026-09-10"
+title: 'How to Plan a Book Series: The Complete Guide for Fiction Authors'
+description: >-
+  A series outsells standalones 3-to-1, but only if it is planned correctly.
+  Here is how to structure your series arc, connect your books, and build a...
+date: '2026-09-10'
 ---
 
 # How to Plan a Book Series: The Complete Guide for Fiction Authors

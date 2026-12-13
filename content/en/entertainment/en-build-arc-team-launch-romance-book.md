@@ -1,7 +1,9 @@
 ---
-title: "How to Build an ARC Team and Launch Your Romance Book Like a Pro"
-description: "An ARC team is the difference between launching into silence and launching into reviews. Here is exactly how to recruit, manage, and leverage advance readers to give your romance novel the launch it deserves."
-date: "2026-09-10"
+title: How to Build an ARC Team and Launch Your Romance Book Like a Pro
+description: >-
+  An ARC team is the difference between launching into silence and launching
+  into reviews. Here is exactly how to recruit, manage, and leverage advance...
+date: '2026-09-10'
 ---
 
 # How to Build an ARC Team and Launch Your Romance Book Like a Pro

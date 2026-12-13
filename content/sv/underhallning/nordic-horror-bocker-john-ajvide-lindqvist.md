@@ -1,7 +1,9 @@
 ---
-title: "Nordic Horror Bortom Lindqvist: Nya Roster i Nordisk Skracklitteratur"
-description: "John Ajvide Lindqvist oppnade dorren for nordisk skrack. Nu kliver en ny generation igenom den. Upptack de basta nordiska skrackromanerna bortom Lat den ratte komma in."
-date: "2026-11-13"
+title: 'Nordic Horror Bortom Lindqvist: Nya Roster i Nordisk Skracklitteratur'
+description: >-
+  John Ajvide Lindqvist oppnade dorren for nordisk skrack. Nu kliver en ny
+  generation igenom den. Upptack de basta nordiska skrackromanerna bortom Lat...
+date: '2026-11-13'
 ---
 
 # Nordic Horror Bortom Lindqvist: Nya Röster i Nordisk Skräcklitteratur

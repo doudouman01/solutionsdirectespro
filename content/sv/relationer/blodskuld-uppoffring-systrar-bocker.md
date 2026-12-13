@@ -1,7 +1,10 @@
 ---
-title: "Blodskuld och Syskonkarlek: Nar Uppoffring for en Syster Kostar Allt"
-description: "Varfor ar systrabandet den starkaste motivationen i fantasyromaner? Fran blodspakter till fe-hov -- utforska bocker dar karlek till en syster forandrar allt."
-date: "2026-11-13"
+title: 'Blodskuld och Syskonkarlek: Nar Uppoffring for en Syster Kostar Allt'
+description: >-
+  Varfor ar systrabandet den starkaste motivationen i fantasyromaner? Fran
+  blodspakter till fe-hov -- utforska bocker dar karlek till en syster
+  forandrar...
+date: '2026-11-13'
 ---
 
 # Blodskuld och Syskonkärlek: När Uppoffring för en Syster Kostar Allt

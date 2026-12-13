@@ -1,7 +1,9 @@
 ---
-title: "How to Organize Your Entire Creator Business Inside Notion"
-description: "Scattered spreadsheets, random docs, and sticky notes are slowing your creator business down. Here is how to centralize everything into one Notion workspace that actually works."
-date: "2026-10-04"
+title: How to Organize Your Entire Creator Business Inside Notion
+description: >-
+  Scattered spreadsheets, random docs, and sticky notes are slowing your creator
+  business down. Here is how to centralize everything into one Notion...
+date: '2026-10-04'
 ---
 
 # How to Organize Your Entire Creator Business Inside Notion

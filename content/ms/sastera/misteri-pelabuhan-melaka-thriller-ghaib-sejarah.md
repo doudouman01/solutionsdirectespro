@@ -1,10 +1,12 @@
 ---
-title: "Misteri Pelabuhan Melaka: Di Mana Sejarah Bertemu Dunia Ghaib"
-description: "Pelabuhan Melaka menyimpan rahsia berusia berabad-abad. Dari reruntuhan A Famosa hingga kapal hantu di Selat, temui kisah sebenar dan legenda yang mengilhamkan novel thriller ghaib Pelabuhan Melaka."
-date: "2026-11-14"
-category: "sastera"
-slug: "misteri-pelabuhan-melaka-thriller-ghaib-sejarah"
-lang: "ms"
+title: 'Misteri Pelabuhan Melaka: Di Mana Sejarah Bertemu Dunia Ghaib'
+description: >-
+  Pelabuhan Melaka menyimpan rahsia berusia berabad-abad. Dari reruntuhan A
+  Famosa hingga kapal hantu di Selat, temui kisah sebenar dan legenda yang...
+date: '2026-11-14'
+category: sastera
+slug: misteri-pelabuhan-melaka-thriller-ghaib-sejarah
+lang: ms
 ---
 
 # Misteri Pelabuhan Melaka: Di Mana Sejarah Bertemu Dunia Ghaib

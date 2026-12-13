@@ -1,7 +1,12 @@
 ---
-title: "Mitologia slowianska w fantastyce: ksiazki, ktore przywracaja zapomniane mity do zycia"
-description: "Odkryj najlepsze ksiazki fantasy oparte na mitologii slowianskiej. Od Wiedzmina po Corke Smierci — dlaczego slowianski panteon zasluguje na wlasne eposy i jak polska fantastyka podbija swiat."
-date: "2026-11-14"
+title: >-
+  Mitologia slowianska w fantastyce: ksiazki, ktore przywracaja zapomniane mity
+  do zycia
+description: >-
+  Odkryj najlepsze ksiazki fantasy oparte na mitologii slowianskiej. Od
+  Wiedzmina po Corke Smierci — dlaczego slowianski panteon zasluguje na
+  wlasne...
+date: '2026-11-14'
 ---
 
 # Mitologia słowiańska w fantastyce: książki, które przywracają zapomniane mity do życia

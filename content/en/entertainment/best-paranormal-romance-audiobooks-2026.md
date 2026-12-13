@@ -1,7 +1,9 @@
 ---
-title: "Best Paranormal Romance Audiobooks of 2026"
-description: "The ultimate guide to paranormal romance audiobooks — top narrator picks, best series on audio, and where to listen. Vampires, shifters, fae, and witches sound even better in your ears."
-date: "2026-11-05"
+title: Best Paranormal Romance Audiobooks of 2026
+description: >-
+  The ultimate guide to paranormal romance audiobooks — top narrator picks, best
+  series on audio, and where to listen. Vampires, shifters, fae, and...
+date: '2026-11-05'
 ---
 
 # Best Paranormal Romance Audiobooks of 2026

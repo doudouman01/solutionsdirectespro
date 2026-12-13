@@ -1,7 +1,9 @@
 ---
-title: "Best AI Tools for Authors and Writers in 2026: A Practical Guide"
-description: "From outlining to marketing, AI tools have transformed every phase of book production. Here are the specific tools that working authors actually use — what they do well, where they fall short, and how to integrate them into your workflow."
-date: "2026-09-10"
+title: 'Best AI Tools for Authors and Writers in 2026: A Practical Guide'
+description: >-
+  From outlining to marketing, AI tools have transformed every phase of book
+  production. Here are the specific tools that working authors actually use...
+date: '2026-09-10'
 ---
 
 # Best AI Tools for Authors and Writers in 2026: A Practical Guide

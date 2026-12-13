@@ -1,7 +1,9 @@
 ---
-title: "Novel Horor Terbaik 2026: Mengapa Horor Indonesia Tidak Tertandingi"
-description: "Temukan novel-novel horor terbaik tahun 2026 dalam bahasa Indonesia. Dari tradisi pocong dan kuntilanak hingga horor gothic modern, inilah buku-buku yang wajib dibaca pencinta cerita seram."
-date: "2026-11-14"
+title: 'Novel Horor Terbaik 2026: Mengapa Horor Indonesia Tidak Tertandingi'
+description: >-
+  Temukan novel-novel horor terbaik tahun 2026 dalam bahasa Indonesia. Dari
+  tradisi pocong dan kuntilanak hingga horor gothic modern, inilah buku-buku...
+date: '2026-11-14'
 ---
 
 # Novel Horor Terbaik 2026: Mengapa Horor Indonesia Tidak Tertandingi

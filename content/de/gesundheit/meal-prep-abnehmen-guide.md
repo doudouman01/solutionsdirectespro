@@ -1,7 +1,10 @@
 ---
-title: "Meal Prep zum Abnehmen: Wie du mit Vorkochen Zeit sparst und Gewicht verlierst"
-description: "Meal Prep spart durchschnittlich 10 Stunden pro Woche und reduziert Kalorienaufnahme um 20-30 %. Hier ist die wissenschaftlich fundierte Anleitung in 5 Schritten, die wirklich funktioniert."
-date: "2026-08-31"
+title: 'Meal Prep zum Abnehmen: Wie du mit Vorkochen Zeit sparst und Gewicht verlierst'
+description: >-
+  Meal Prep spart durchschnittlich 10 Stunden pro Woche und reduziert
+  Kalorienaufnahme um 20-30 %. Hier ist die wissenschaftlich fundierte Anleitung
+  in 5...
+date: '2026-08-31'
 ---
 
 # Meal Prep zum Abnehmen: Wie du mit Vorkochen Zeit sparst und Gewicht verlierst

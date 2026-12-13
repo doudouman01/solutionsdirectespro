@@ -1,7 +1,12 @@
 ---
-title: "Publicidad Digital con IA: Como Optimizar Google Ads y Meta Ads con Inteligencia Artificial en 2026"
-description: "Guia practica para optimizar campanas de Google Ads y Meta Ads con inteligencia artificial. Covers creacion de anuncios, segmentacion, optimizacion de pujas, A/B testing y analisis de ROI para el mercado hispanohablante."
-date: "2026-11-24"
+title: >-
+  Publicidad Digital con IA: Como Optimizar Google Ads y Meta Ads con
+  Inteligencia Artificial en 2026
+description: >-
+  Guia practica para optimizar campanas de Google Ads y Meta Ads con
+  inteligencia artificial. Covers creacion de anuncios, segmentacion,
+  optimizacion de...
+date: '2026-11-24'
 ---
 
 # Publicidad Digital con IA: Como Optimizar Google Ads y Meta Ads con Inteligencia Artificial en 2026

@@ -1,7 +1,11 @@
 ---
-title: "Book Description Templates That Convert on Amazon: Proven Formulas for Every Genre"
-description: "Write book descriptions that sell with proven templates for fiction and nonfiction. Includes Amazon HTML formatting, power words, and real examples that convert browsers into buyers."
-date: "2026-10-26"
+title: >-
+  Book Description Templates That Convert on Amazon: Proven Formulas for Every
+  Genre
+description: >-
+  Write book descriptions that sell with proven templates for fiction and
+  nonfiction. Includes Amazon HTML formatting, power words, and real examples...
+date: '2026-10-26'
 ---
 
 # Book Description Templates That Convert on Amazon: Proven Formulas for Every Genre

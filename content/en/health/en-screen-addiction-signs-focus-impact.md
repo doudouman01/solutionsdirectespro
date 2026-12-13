@@ -1,7 +1,9 @@
 ---
-title: "Signs You're Addicted to Your Screen — And What It's Doing to Your Focus"
-description: "How to recognize the signs of screen addiction and understand its effects on your concentration, sleep, and mental clarity. A practical assessment to determine if your phone use has crossed the line."
-date: "2026-09-17"
+title: Signs You're Addicted to Your Screen — And What It's Doing to Your Focus
+description: >-
+  How to recognize the signs of screen addiction and understand its effects on
+  your concentration, sleep, and mental clarity. A practical assessment to...
+date: '2026-09-17'
 ---
 
 # Signs You're Addicted to Your Screen — And What It's Doing to Your Focus

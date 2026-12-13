@@ -1,7 +1,10 @@
 ---
-title: "How to Plan a Book Series That Sells on Amazon"
-description: "Plan a profitable book series from the ground up — story arcs, character bibles, release schedules, and marketing strategies that turn one book into a revenue machine."
-date: "2026-10-26"
+title: How to Plan a Book Series That Sells on Amazon
+description: >-
+  Plan a profitable book series from the ground up — story arcs, character
+  bibles, release schedules, and marketing strategies that turn one book into
+  a...
+date: '2026-10-26'
 ---
 
 # How to Plan a Book Series That Sells on Amazon

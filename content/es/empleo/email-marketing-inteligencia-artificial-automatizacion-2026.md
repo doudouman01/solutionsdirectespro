@@ -1,7 +1,11 @@
 ---
-title: "Email Marketing con Inteligencia Artificial: Automatizacion que Convierte en 2026"
-description: "Como usar IA para crear secuencias de email, personalizar campanas, optimizar tasas de apertura y conversion, y automatizar el email marketing. Guia practica para profesionales hispanohablantes."
-date: "2026-11-24"
+title: >-
+  Email Marketing con Inteligencia Artificial: Automatizacion que Convierte en
+  2026
+description: >-
+  Como usar IA para crear secuencias de email, personalizar campanas, optimizar
+  tasas de apertura y conversion, y automatizar el email marketing. Guia...
+date: '2026-11-24'
 ---
 
 # Email Marketing con Inteligencia Artificial: Automatizacion que Convierte en 2026

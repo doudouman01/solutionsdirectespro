@@ -1,7 +1,9 @@
 ---
-title: "Bästa svenska romantasy och gotisk fiction 2026: varför genren exploderar"
-description: "Romantasy har vuxit med 60 % globalt sedan 2023 och Sverige är en av Europas snabbast växande marknader. Här är varför genren fängslar, vad som skiljer bra romantasy från dålig, och vilka böcker du bör läsa."
-date: "2026-09-01"
+title: 'Bästa svenska romantasy och gotisk fiction 2026: varför genren exploderar'
+description: >-
+  Romantasy har vuxit med 60 % globalt sedan 2023 och Sverige är en av Europas
+  snabbast växande marknader. Här är varför genren fängslar, vad som skiljer...
+date: '2026-09-01'
 ---
 
 # Bästa svenska romantasy och gotisk fiction 2026: varför genren exploderar

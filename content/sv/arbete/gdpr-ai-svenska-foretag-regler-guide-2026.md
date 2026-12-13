@@ -1,7 +1,11 @@
 ---
-title: "GDPR och AI: Vad svenska foretag maste veta om artificiell intelligens och dataskydd 2026"
-description: "Komplett guide till GDPR-kompatibel AI-anvandning for svenska foretag. Covers personuppgiftsbehandling, databehandlingsavtal, EU:s AI-forordning, IMY:s tillsyn, och praktiska compliance-arbetsfloden."
-date: "2026-11-24"
+title: >-
+  GDPR och AI: Vad svenska foretag maste veta om artificiell intelligens och
+  dataskydd 2026
+description: >-
+  Komplett guide till GDPR-kompatibel AI-anvandning for svenska foretag. Covers
+  personuppgiftsbehandling, databehandlingsavtal, EU:s AI-forordning, IMY:s...
+date: '2026-11-24'
 ---
 
 # GDPR och AI: Vad svenska foretag maste veta om artificiell intelligens och dataskydd 2026

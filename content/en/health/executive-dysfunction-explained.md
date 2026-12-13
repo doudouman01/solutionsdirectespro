@@ -1,7 +1,11 @@
 ---
-title: "Executive Dysfunction Explained: Why You Can't Just Start (And What to Do About It)"
-description: "What executive dysfunction really is, why 'just do it' advice fails for ADHD brains, and six practical techniques to break through task paralysis without relying on willpower."
-date: "2026-10-01"
+title: >-
+  Executive Dysfunction Explained: Why You Can't Just Start (And What to Do
+  About It)
+description: >-
+  What executive dysfunction really is, why 'just do it' advice fails for ADHD
+  brains, and six practical techniques to break through task paralysis...
+date: '2026-10-01'
 ---
 
 # Executive Dysfunction Explained: Why You Can't Just Start (And What to Do About It)

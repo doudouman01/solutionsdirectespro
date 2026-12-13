@@ -1,7 +1,9 @@
 ---
-title: "Building an AI-Powered Compliance Workflow for Wealth Managers in 2026"
-description: "A practical guide to building AI-powered compliance workflows for wealth managers, covering content review, archiving, supervision, and SEC/FINRA requirements."
-date: "2026-11-07"
+title: Building an AI-Powered Compliance Workflow for Wealth Managers in 2026
+description: >-
+  A practical guide to building AI-powered compliance workflows for wealth
+  managers, covering content review, archiving, supervision, and SEC/FINRA...
+date: '2026-11-07'
 ---
 
 # Building an AI-Powered Compliance Workflow for Wealth Managers in 2026

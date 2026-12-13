@@ -1,7 +1,10 @@
 ---
-title: "40+ Screen-Free Activities for Kids on Rainy Days: Ideas by Age"
-description: "Stuck indoors with restless kids? Here are 40+ screen-free activities organized by age group, with prep time and mess level for each. No Pinterest perfection required."
-date: "2026-11-07"
+title: '40+ Screen-Free Activities for Kids on Rainy Days: Ideas by Age'
+description: >-
+  Stuck indoors with restless kids? Here are 40+ screen-free activities
+  organized by age group, with prep time and mess level for each. No
+  Pinterest...
+date: '2026-11-07'
 ---
 
 # 40+ Screen-Free Activities for Kids on Rainy Days: Ideas by Age

@@ -1,7 +1,11 @@
 ---
-title: "Monster Coloring Activities for Preschoolers: How to Use Monster Pages at Home and in the Classroom"
-description: "Practical ways to use monster coloring pages for learning and development with preschoolers. How to build vocabulary, practice counting, develop social-emotional skills, and extend coloring into multi-step activities."
-date: "2026-10-03"
+title: >-
+  Monster Coloring Activities for Preschoolers: How to Use Monster Pages at Home
+  and in the Classroom
+description: >-
+  Practical ways to use monster coloring pages for learning and development with
+  preschoolers. How to build vocabulary, practice counting, develop...
+date: '2026-10-03'
 ---
 
 # Monster Coloring Activities for Preschoolers: How to Use Monster Pages at Home and in the Classroom

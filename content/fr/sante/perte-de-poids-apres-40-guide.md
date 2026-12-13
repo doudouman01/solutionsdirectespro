@@ -1,7 +1,11 @@
 ---
-title: "Perdre du poids après 40 ans : pourquoi c'est différent et comment s'y prendre vraiment"
-description: "Après 40 ans, le métabolisme ralentit de 1 à 2 % par décennie et la perte musculaire accélère le stockage des graisses. Voici les stratégies qui fonctionnent vraiment, selon la science."
-date: "2026-08-31"
+title: >-
+  Perdre du poids après 40 ans : pourquoi c'est différent et comment s'y prendre
+  vraiment
+description: >-
+  Après 40 ans, le métabolisme ralentit de 1 à 2 % par décennie et la perte
+  musculaire accélère le stockage des graisses. Voici les stratégies qui...
+date: '2026-08-31'
 ---
 
 # Perdre du poids après 40 ans : pourquoi c'est différent et comment s'y prendre vraiment

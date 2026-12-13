@@ -1,7 +1,10 @@
 ---
-title: "Freelance Client Onboarding: How to Build a System That Scales"
-description: "Build a professional freelance client onboarding process with templates, checklists, and automation. Turn new clients into long-term partnerships from day one."
-date: "2026-10-26"
+title: 'Freelance Client Onboarding: How to Build a System That Scales'
+description: >-
+  Build a professional freelance client onboarding process with templates,
+  checklists, and automation. Turn new clients into long-term partnerships
+  from...
+date: '2026-10-26'
 ---
 
 # Freelance Client Onboarding: How to Build a System That Scales

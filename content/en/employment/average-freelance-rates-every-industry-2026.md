@@ -1,7 +1,9 @@
 ---
-title: "Freelance Rates by Industry in 2026: What to Charge in Every Field"
-description: "Comprehensive guide to freelance rates across 12 industries in 2026. Hourly and project rates for web development, design, writing, marketing, consulting, video, and more — beginner to expert."
-date: "2026-11-05"
+title: 'Freelance Rates by Industry in 2026: What to Charge in Every Field'
+description: >-
+  Comprehensive guide to freelance rates across 12 industries in 2026. Hourly
+  and project rates for web development, design, writing, marketing...
+date: '2026-11-05'
 ---
 
 # Freelance Rates by Industry in 2026: What to Charge in Every Field

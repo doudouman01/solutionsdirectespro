@@ -1,7 +1,11 @@
 ---
-title: "Most Profitable Languages for Self-Published Authors in 2026: Where the Money Is"
-description: "Data-driven ranking of the 15 most profitable languages for indie authors to translate into, with market size, competition levels, pricing, and platform reach for each language."
-date: "2026-11-05"
+title: >-
+  Most Profitable Languages for Self-Published Authors in 2026: Where the Money
+  Is
+description: >-
+  Data-driven ranking of the 15 most profitable languages for indie authors to
+  translate into, with market size, competition levels, pricing, and...
+date: '2026-11-05'
 ---
 
 # Most Profitable Languages for Self-Published Authors in 2026: Where the Money Is

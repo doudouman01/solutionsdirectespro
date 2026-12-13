@@ -1,7 +1,11 @@
 ---
-title: "Gotisk fiction från Skandinavien: varför Nordens mörker skapar världens bästa skräckberättelser"
-description: "Skandinavisk gotisk fiction har ökat med 40 % i försäljning sedan 2020. Här är varför det nordiska landskapet skapar unik skräck, vad vetenskapen säger om rädsla och mörker, och vilka böcker som fångar traditionen bäst."
-date: "2026-09-01"
+title: >-
+  Gotisk fiction från Skandinavien: varför Nordens mörker skapar världens bästa
+  skräckberättelser
+description: >-
+  Skandinavisk gotisk fiction har ökat med 40 % i försäljning sedan 2020. Här är
+  varför det nordiska landskapet skapar unik skräck, vad vetenskapen säger...
+date: '2026-09-01'
 ---
 
 # Gotisk fiction från Skandinavien: varför Nordens mörker skapar världens bästa skräckberättelser

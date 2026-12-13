@@ -1,7 +1,11 @@
 ---
-title: "Musculation femme apres 40 ans : pourquoi c'est la cle pour maigrir durablement"
-description: "Le cardio ne suffit pas apres 40 ans. Decouvrez pourquoi la musculation est l'exercice numero 1 pour perdre du poids, booster le metabolisme et transformer votre silhouette apres 40 ans."
-date: "2026-11-27"
+title: >-
+  Musculation femme apres 40 ans : pourquoi c'est la cle pour maigrir
+  durablement
+description: >-
+  Le cardio ne suffit pas apres 40 ans. Decouvrez pourquoi la musculation est
+  l'exercice numero 1 pour perdre du poids, booster le metabolisme et...
+date: '2026-11-27'
 ---
 
 # Musculation femme après 40 ans : pourquoi c'est la clé pour maigrir durablement

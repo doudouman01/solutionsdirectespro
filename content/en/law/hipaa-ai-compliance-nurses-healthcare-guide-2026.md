@@ -1,7 +1,11 @@
 ---
-title: "HIPAA and AI in 2026: What Every Nurse and Healthcare Professional Must Know About Compliance"
-description: "The complete guide to using AI tools in healthcare without violating HIPAA. Covers Protected Health Information, de-identification, Business Associate Agreements, state regulations, ANA guidance, and practical compliance workflows for nurses."
-date: "2026-11-24"
+title: >-
+  HIPAA and AI in 2026: What Every Nurse and Healthcare Professional Must Know
+  About Compliance
+description: >-
+  The complete guide to using AI tools in healthcare without violating HIPAA.
+  Covers Protected Health Information, de-identification, Business Associate...
+date: '2026-11-24'
 ---
 
 # HIPAA and AI in 2026: What Every Nurse and Healthcare Professional Must Know About Compliance

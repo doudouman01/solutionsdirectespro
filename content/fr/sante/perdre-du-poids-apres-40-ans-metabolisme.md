@@ -1,7 +1,10 @@
 ---
-title: "Perdre du poids apres 40 ans : ce que personne ne vous dit sur le metabolisme"
-description: "Apres 40 ans, les regles du jeu changent. Decouvrez pourquoi les regimes classiques ne marchent plus, ce que la science dit sur le metabolisme apres 40 ans, et comment adapter votre approche pour des resultats durables."
-date: "2026-09-07"
+title: 'Perdre du poids apres 40 ans : ce que personne ne vous dit sur le metabolisme'
+description: >-
+  Apres 40 ans, les regles du jeu changent. Decouvrez pourquoi les regimes
+  classiques ne marchent plus, ce que la science dit sur le metabolisme apres
+  40...
+date: '2026-09-07'
 ---
 
 # Perdre du poids apres 40 ans : ce que personne ne vous dit sur le metabolisme

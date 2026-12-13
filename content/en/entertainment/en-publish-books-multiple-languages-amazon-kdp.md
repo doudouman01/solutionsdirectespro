@@ -1,7 +1,9 @@
 ---
-title: "How to Publish Books in Multiple Languages on Amazon KDP: The Complete Guide"
-description: "Most indie authors publish in one language and leave 80% of the world's readers on the table. Here is the step-by-step system for translating, localizing, and publishing your books across Amazon's international marketplaces."
-date: "2026-09-10"
+title: 'How to Publish Books in Multiple Languages on Amazon KDP: The Complete Guide'
+description: >-
+  Most indie authors publish in one language and leave 80% of the world's
+  readers on the table. Here is the step-by-step system for translating...
+date: '2026-09-10'
 ---
 
 # How to Publish Books in Multiple Languages on Amazon KDP: The Complete Guide

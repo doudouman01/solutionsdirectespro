@@ -1,7 +1,9 @@
 ---
-title: "What Happens to a Family After Someone Dies (And Why Nobody Talks About It)"
-description: "Grief fractures 60% of families within the first year after a major loss. Here's what research says about why death tears families apart and how to navigate it without losing each other."
-date: "2026-08-31"
+title: What Happens to a Family After Someone Dies (And Why Nobody Talks About It)
+description: >-
+  Grief fractures 60% of families within the first year after a major loss.
+  Here's what research says about why death tears families apart and how to...
+date: '2026-08-31'
 ---
 
 # What Happens to a Family After Someone Dies (And Why Nobody Talks About It)

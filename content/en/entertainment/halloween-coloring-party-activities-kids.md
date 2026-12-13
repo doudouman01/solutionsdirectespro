@@ -1,7 +1,12 @@
 ---
-title: "Halloween Coloring Party: How to Set Up a Coloring Station That Keeps Kids Busy for Hours"
-description: "A practical guide to using printable Halloween coloring pages as the centerpiece of kids' Halloween parties, classroom celebrations, and playdates. Setup tips, age management, and how to turn finished pages into decorations and take-home favors."
-date: "2026-10-03"
+title: >-
+  Halloween Coloring Party: How to Set Up a Coloring Station That Keeps Kids
+  Busy for Hours
+description: >-
+  A practical guide to using printable Halloween coloring pages as the
+  centerpiece of kids' Halloween parties, classroom celebrations, and
+  playdates...
+date: '2026-10-03'
 ---
 
 # Halloween Coloring Party: How to Set Up a Coloring Station That Keeps Kids Busy for Hours

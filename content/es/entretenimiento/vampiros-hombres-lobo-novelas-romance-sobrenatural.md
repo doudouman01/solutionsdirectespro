@@ -1,7 +1,12 @@
 ---
-title: "Vampiros y Hombres Lobo en la Ficcion: Por Que Esta Rivalidad Nunca Pasa de Moda"
-description: "De Dracula a Crepusculo, de Underworld a True Blood: la rivalidad entre vampiros y hombres lobo sigue dominando la ficcion. Descubre por que y que leer en 2026."
-date: "2026-11-13"
+title: >-
+  Vampiros y Hombres Lobo en la Ficcion: Por Que Esta Rivalidad Nunca Pasa de
+  Moda
+description: >-
+  De Dracula a Crepusculo, de Underworld a True Blood: la rivalidad entre
+  vampiros y hombres lobo sigue dominando la ficcion. Descubre por que y que
+  leer...
+date: '2026-11-13'
 ---
 
 # Vampiros y Hombres Lobo en la Ficción: Por Qué Esta Rivalidad Nunca Pasa de Moda

@@ -1,7 +1,9 @@
 ---
-title: "Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season"
-description: "Discover the best signature Christmas drinks for 2026, from upgraded eggnog and mulled wine to festive mocktails. Complete recipes with ingredients, instructions, and presentation tips."
-date: "2026-10-24"
+title: Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season
+description: >-
+  Discover the best signature Christmas drinks for 2026, from upgraded eggnog
+  and mulled wine to festive mocktails. Complete recipes with ingredients...
+date: '2026-10-24'
 ---
 
 # Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season
@@ -194,7 +196,7 @@ The best signature Christmas drink is ultimately the one you enjoy making and sh
 - [Christmas Cocktail Recipes: Warm, Cold & Mocktail Recipes for the Perfect Holiday](/articles/en/entertainment/christmas-cocktail-recipes-warm-cold-mocktails)
 - [20 Best Christmas Mocktail Recipes for a Festive Alcohol-Free Holiday](/articles/en/health/christmas-mocktail-recipes-alcohol-free-holiday)
 - [How to Host the Perfect Christmas Cocktail Party: Complete Planning Guide](/articles/en/luxury/christmas-cocktail-party-hosting-guide)
-- [Warm Winter Cocktails: 15 Recipes That Turn Cold Nights Into Celebrations](/articles/en/relationships/warm-winter-cocktails-recipes-cold-nights)
+- [Warm Winter Cocktails: 15 Recipes That Turn Cold Nights Into Celebrations](/articles/en/entertainment/warm-winter-cocktails-recipes-cold-nights)
 
 ---
 

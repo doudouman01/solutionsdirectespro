@@ -1,7 +1,9 @@
 ---
-title: "Anden Verdenskrig i Dansk Litteratur: De Hemmeligheder Besaettelsen Efterlod"
-description: "Udforsk hvordan dansk litteratur behandler besaettelsen 1940-1945. Fra samarbejdspolitik til modstand, fra moerke hemmeligheder til moralsk kompleksitet. De boeger der graver i Danmarks svaereste kapitel."
-date: "2026-11-14"
+title: 'Anden Verdenskrig i Dansk Litteratur: De Hemmeligheder Besaettelsen Efterlod'
+description: >-
+  Udforsk hvordan dansk litteratur behandler besaettelsen 1940-1945. Fra
+  samarbejdspolitik til modstand, fra moerke hemmeligheder til moralsk...
+date: '2026-11-14'
 ---
 
 # Anden Verdenskrig i Dansk Litteratur: De Hemmeligheder Besættelsen Efterlod

@@ -1,7 +1,9 @@
 ---
-title: "Proteger sa maison contre les cambriolages : le guide complet 2026"
-description: "Guide complet pour proteger votre maison contre les cambriolages en 2026 — gestes simples, systemes d'alarme, cameras, assurance et conseils pour les vacances."
-date: "2026-11-07"
+title: 'Proteger sa maison contre les cambriolages : le guide complet 2026'
+description: >-
+  Guide complet pour proteger votre maison contre les cambriolages en 2026 —
+  gestes simples, systemes d'alarme, cameras, assurance et conseils pour les...
+date: '2026-11-07'
 ---
 
 # Protéger sa maison contre les cambriolages : le guide complet 2026

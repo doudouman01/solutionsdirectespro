@@ -1,7 +1,10 @@
 ---
-title: "AI Contract Review and Drafting: The Practical Guide for Law Firms in 2026"
-description: "How attorneys use AI to draft contracts, review agreements, build clause libraries, manage redlines, and reduce contract turnaround time by 60%. Covers NDAs, service agreements, employment contracts, leases, and M&A documentation."
-date: "2026-11-24"
+title: 'AI Contract Review and Drafting: The Practical Guide for Law Firms in 2026'
+description: >-
+  How attorneys use AI to draft contracts, review agreements, build clause
+  libraries, manage redlines, and reduce contract turnaround time by 60%.
+  Covers...
+date: '2026-11-24'
 ---
 
 # AI Contract Review and Drafting: The Practical Guide for Law Firms in 2026

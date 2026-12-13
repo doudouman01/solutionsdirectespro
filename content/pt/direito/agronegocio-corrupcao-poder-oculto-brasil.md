@@ -1,7 +1,10 @@
 ---
-title: "Agronegocio e Corrupcao: O Poder Oculto que Controla o Brasil"
-description: "Como o agronegocio brasileiro se tornou o setor mais poderoso e menos transparente da economia. Grilagem, desmatamento, terras indigenas e as redes de influencia que operam nas sombras."
-date: "2026-11-13"
+title: 'Agronegocio e Corrupcao: O Poder Oculto que Controla o Brasil'
+description: >-
+  Como o agronegocio brasileiro se tornou o setor mais poderoso e menos
+  transparente da economia. Grilagem, desmatamento, terras indigenas e as redes
+  de...
+date: '2026-11-13'
 ---
 
 # Agronegocio e Corrupcao: O Poder Oculto que Controla o Brasil

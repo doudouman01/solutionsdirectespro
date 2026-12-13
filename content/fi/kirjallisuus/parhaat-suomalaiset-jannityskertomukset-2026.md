@@ -1,7 +1,11 @@
 ---
-title: "Parhaat suomalaiset jännityskertomukset 2026: pohjoismainen noir, ekothriller ja uudet äänet"
-description: "Pohjoismaisen noirin myynti on kasvanut 18 % globaalisti ja suomalainen jännityskirjallisuus elää kulta-aikaa. Tässä on miksi suomalaiset trillerit ovat ainutlaatuisia, mitä genret hallitsevat vuonna 2026, ja mitä kirjoja kannattaa lukea."
-date: "2026-09-01"
+title: >-
+  Parhaat suomalaiset jännityskertomukset 2026: pohjoismainen noir, ekothriller
+  ja uudet äänet
+description: >-
+  Pohjoismaisen noirin myynti on kasvanut 18 % globaalisti ja suomalainen
+  jännityskirjallisuus elää kulta-aikaa. Tässä on miksi suomalaiset trillerit...
+date: '2026-09-01'
 ---
 
 # Parhaat suomalaiset jännityskertomukset 2026: pohjoismainen noir, ekothriller ja uudet äänet

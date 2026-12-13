@@ -1,7 +1,11 @@
 ---
-title: "GLP-1 Medications Explained: What Women Over 40 Need to Know About Ozempic, Wegovy, and Zepbound"
-description: "An honest, science-based guide to GLP-1 medications for weight loss after 40. Covers how they work, who they're for, side effects, cost, what happens when you stop, and how to combine them with nutrition and exercise for lasting results."
-date: "2026-12-01"
+title: >-
+  GLP-1 Medications Explained: What Women Over 40 Need to Know About Ozempic,
+  Wegovy, and Zepbound
+description: >-
+  An honest, science-based guide to GLP-1 medications for weight loss after 40.
+  Covers how they work, who they're for, side effects, cost, what happens...
+date: '2026-12-01'
 ---
 
 # GLP-1 Medications Explained: What Women Over 40 Need to Know About Ozempic, Wegovy, and Zepbound

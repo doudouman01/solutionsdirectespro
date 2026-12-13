@@ -1,7 +1,9 @@
 ---
-title: "ADHD Cleaning Strategies: The Sprint Method That Actually Works"
-description: "Why ADHD makes cleaning feel impossible and how the 10-minute sprint method turns overwhelming chores into manageable bursts. Practical strategies for a cleaner home without the shame."
-date: "2026-10-01"
+title: 'ADHD Cleaning Strategies: The Sprint Method That Actually Works'
+description: >-
+  Why ADHD makes cleaning feel impossible and how the 10-minute sprint method
+  turns overwhelming chores into manageable bursts. Practical strategies for...
+date: '2026-10-01'
 ---
 
 # ADHD Cleaning Strategies: The Sprint Method That Actually Works

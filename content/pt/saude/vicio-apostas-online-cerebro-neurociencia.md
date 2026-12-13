@@ -1,7 +1,11 @@
 ---
-title: "Como o Vício em Apostas Online Sequestra o Cérebro: O Que a Neurociência Revela"
-description: "O vício em apostas online ativa os mesmos circuitos cerebrais da cocaína e da heroína. A neurociência explica por que força de vontade não basta — e o que realmente funciona."
-date: "2026-09-01"
+title: >-
+  Como o Vício em Apostas Online Sequestra o Cérebro: O Que a Neurociência
+  Revela
+description: >-
+  O vício em apostas online ativa os mesmos circuitos cerebrais da cocaína e da
+  heroína. A neurociência explica por que força de vontade não basta — e o...
+date: '2026-09-01'
 ---
 
 # Como o Vício em Apostas Online Sequestra o Cérebro: O Que a Neurociência Revela

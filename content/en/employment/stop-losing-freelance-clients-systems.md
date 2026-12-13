@@ -1,7 +1,9 @@
 ---
-title: "Why Freelancers Lose Clients (And How Simple Systems Fix Every Reason)"
-description: "Bad work rarely kills a freelance relationship. Missed messages, unclear timelines, and sloppy handoffs do. These operational fixes address the real reasons clients leave."
-date: "2026-10-04"
+title: Why Freelancers Lose Clients (And How Simple Systems Fix Every Reason)
+description: >-
+  Bad work rarely kills a freelance relationship. Missed messages, unclear
+  timelines, and sloppy handoffs do. These operational fixes address the real...
+date: '2026-10-04'
 ---
 
 # Why Freelancers Lose Clients (And How Simple Systems Fix Every Reason)

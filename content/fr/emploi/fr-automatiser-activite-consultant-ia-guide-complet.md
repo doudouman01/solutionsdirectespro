@@ -1,7 +1,9 @@
 ---
-title: "Automatiser son Activite de Consultant avec l'IA : Guide Complet"
-description: "Comment automatiser les taches repetitives de votre activite de consultant grace a l'intelligence artificielle. Prospection, propositions commerciales, suivi client et creation de contenu : methodes concretes et workflows actionnables."
-date: "2026-09-17"
+title: 'Automatiser son Activite de Consultant avec l''IA : Guide Complet'
+description: >-
+  Comment automatiser les taches repetitives de votre activite de consultant
+  grace a l'intelligence artificielle. Prospection, propositions commerciales...
+date: '2026-09-17'
 ---
 
 # Automatiser son Activité de Consultant avec l'IA : Guide Complet

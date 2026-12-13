@@ -1,7 +1,11 @@
 ---
-title: "AI-Powered Recruitment: How to Screen 250 Resumes in 10 Minutes and Hire Better Candidates"
-description: "A practical guide to using artificial intelligence for resume screening, candidate sourcing, structured interviews, and hiring decisions — with compliance guardrails for EEOC, Title VII, and Local Law 144."
-date: "2026-11-24"
+title: >-
+  AI-Powered Recruitment: How to Screen 250 Resumes in 10 Minutes and Hire
+  Better Candidates
+description: >-
+  A practical guide to using artificial intelligence for resume screening,
+  candidate sourcing, structured interviews, and hiring decisions — with...
+date: '2026-11-24'
 ---
 
 # AI-Powered Recruitment: How to Screen 250 Resumes in 10 Minutes and Hire Better Candidates

@@ -1,7 +1,9 @@
 ---
-title: "8 Freelance Pricing Mistakes That Are Costing You Thousands Every Year"
-description: "Your skills are not the problem. Your pricing is. These eight common mistakes silently drain freelance income and most freelancers do not realize they are making them."
-date: "2026-10-04"
+title: 8 Freelance Pricing Mistakes That Are Costing You Thousands Every Year
+description: >-
+  Your skills are not the problem. Your pricing is. These eight common mistakes
+  silently drain freelance income and most freelancers do not realize they...
+date: '2026-10-04'
 ---
 
 # 8 Freelance Pricing Mistakes That Are Costing You Thousands Every Year

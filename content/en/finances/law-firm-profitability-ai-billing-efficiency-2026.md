@@ -1,7 +1,11 @@
 ---
-title: "Law Firm Profitability and AI: How Artificial Intelligence Improves Billing, Reduces Overhead, and Increases Revenue Per Attorney"
-description: "How law firms use AI to improve profitability — from billing narrative optimization and alternative fee arrangements to overhead reduction, matter budgeting, and revenue per lawyer metrics. A financial guide for managing partners and firm administrators."
-date: "2026-11-24"
+title: >-
+  Law Firm Profitability and AI: How Artificial Intelligence Improves Billing,
+  Reduces Overhead, and Increases Revenue Per Attorney
+description: >-
+  How law firms use AI to improve profitability — from billing narrative
+  optimization and alternative fee arrangements to overhead reduction, matter...
+date: '2026-11-24'
 ---
 
 # Law Firm Profitability and AI: How Artificial Intelligence Improves Billing, Reduces Overhead, and Increases Revenue Per Attorney

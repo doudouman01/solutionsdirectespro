@@ -1,7 +1,9 @@
 ---
-title: "Protagonistas Ladronas en la Fantasia: Por Que Amamos a las Heroinas que Roban"
-description: "Las mejores heroinas ladronas de la fantasia: de Inej en Seis de Cuervos a La Ladrona de Estrellas. Por que las protagonistas que roban son las mas fascinantes del genero."
-date: "2026-11-13"
+title: 'Protagonistas Ladronas en la Fantasia: Por Que Amamos a las Heroinas que Roban'
+description: >-
+  Las mejores heroinas ladronas de la fantasia: de Inej en Seis de Cuervos a La
+  Ladrona de Estrellas. Por que las protagonistas que roban son las mas...
+date: '2026-11-13'
 ---
 
 # Protagonistas Ladronas en la Fantasía: Por Qué Amamos a las Heroínas que Roban

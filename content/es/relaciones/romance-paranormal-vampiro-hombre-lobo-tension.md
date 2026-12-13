@@ -1,7 +1,9 @@
 ---
-title: "Romance Paranormal: La Tension Irresistible entre un Vampiro y un Hombre Lobo"
-description: "Por que el romance entre vampiros y hombres lobo es el mas adictivo de la ficcion. Descubre los mejores libros de romance paranormal y por que la tension sobrenatural supera cualquier romance convencional."
-date: "2026-11-13"
+title: 'Romance Paranormal: La Tension Irresistible entre un Vampiro y un Hombre Lobo'
+description: >-
+  Por que el romance entre vampiros y hombres lobo es el mas adictivo de la
+  ficcion. Descubre los mejores libros de romance paranormal y por que la...
+date: '2026-11-13'
 ---
 
 # Romance Paranormal: La Tensión Irresistible entre un Vampiro y un Hombre Lobo

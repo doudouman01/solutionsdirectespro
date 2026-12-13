@@ -1,7 +1,12 @@
 ---
-title: "Fantasia Mexicana: Los Libros que Estan Reinventando la Ficcion Especulativa desde Mexico"
-description: "Descubre la nueva ola de fantasia mexicana: de Silvia Moreno-Garcia a La Profecia de las Alas. Autores, tradiciones y una imaginacion que no se parece a nada que hayas leido."
-date: "2026-11-13"
+title: >-
+  Fantasia Mexicana: Los Libros que Estan Reinventando la Ficcion Especulativa
+  desde Mexico
+description: >-
+  Descubre la nueva ola de fantasia mexicana: de Silvia Moreno-Garcia a La
+  Profecia de las Alas. Autores, tradiciones y una imaginacion que no se
+  parece...
+date: '2026-11-13'
 ---
 
 # Fantasía Mexicana: Los Libros que Están Reinventando la Ficción Especulativa desde México

@@ -1,7 +1,9 @@
 ---
-title: "Comment l'IA Transforme le Métier d'Agent Immobilier en 2026"
-description: "L'intelligence artificielle ne va pas supprimer les agents immobiliers. Elle va créer deux catégories : ceux qui l'utilisent et prennent des parts de marché, et ceux qui ne l'utilisent pas et en perdent. Voici ce qui change concrètement."
-date: "2026-09-10"
+title: Comment l'IA Transforme le Métier d'Agent Immobilier en 2026
+description: >-
+  L'intelligence artificielle ne va pas supprimer les agents immobiliers. Elle
+  va créer deux catégories : ceux qui l'utilisent et prennent des parts de...
+date: '2026-09-10'
 ---
 
 # Comment l'IA Transforme le Métier d'Agent Immobilier en 2026

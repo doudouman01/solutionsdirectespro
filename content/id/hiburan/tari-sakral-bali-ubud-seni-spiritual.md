@@ -1,7 +1,10 @@
 ---
-title: "Tari Sakral Bali: Ketika Seni Bukan Pertunjukan tapi Perlindungan"
-description: "Mengapa tarian Bali bukan sekadar seni pertunjukan — dari Barong hingga Sanghyang, setiap gerakan adalah perlindungan spiritual. Dan apa yang terjadi ketika tarian terakhir berhenti?"
-date: "2026-11-14"
+title: 'Tari Sakral Bali: Ketika Seni Bukan Pertunjukan tapi Perlindungan'
+description: >-
+  Mengapa tarian Bali bukan sekadar seni pertunjukan — dari Barong hingga
+  Sanghyang, setiap gerakan adalah perlindungan spiritual. Dan apa yang
+  terjadi...
+date: '2026-11-14'
 ---
 
 # Tari Sakral Bali: Ketika Seni Bukan Pertunjukan tapi Perlindungan

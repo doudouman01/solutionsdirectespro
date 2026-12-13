@@ -1,7 +1,10 @@
 ---
-title: "Best Domestic Thriller Books of 2026: When Danger Lives Under Your Roof"
-description: "The most terrifying stories happen at home. Discover the best domestic thrillers of 2026 — twisted marriages, dangerous secrets, and neighbors who know too much."
-date: "2026-11-29"
+title: 'Best Domestic Thriller Books of 2026: When Danger Lives Under Your Roof'
+description: >-
+  The most terrifying stories happen at home. Discover the best domestic
+  thrillers of 2026 — twisted marriages, dangerous secrets, and neighbors who
+  know...
+date: '2026-11-29'
 ---
 
 # Best Domestic Thriller Books of 2026: When Danger Lives Under Your Roof

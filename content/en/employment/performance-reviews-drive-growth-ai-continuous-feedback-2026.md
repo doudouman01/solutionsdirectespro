@@ -1,7 +1,11 @@
 ---
-title: "Performance Reviews That Drive Growth — Not Dread: How AI and Continuous Feedback Are Replacing the Annual Review"
-description: "Why annual performance reviews fail and what works instead. A practical guide to continuous feedback, AI-generated review drafts, structured PIPs, and performance management systems that employees and managers actually value."
-date: "2026-11-24"
+title: >-
+  Performance Reviews That Drive Growth — Not Dread: How AI and Continuous
+  Feedback Are Replacing the Annual Review
+description: >-
+  Why annual performance reviews fail and what works instead. A practical guide
+  to continuous feedback, AI-generated review drafts, structured PIPs, and...
+date: '2026-11-24'
 ---
 
 # Performance Reviews That Drive Growth — Not Dread: How AI and Continuous Feedback Are Replacing the Annual Review

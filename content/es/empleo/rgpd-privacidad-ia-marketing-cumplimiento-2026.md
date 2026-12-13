@@ -1,7 +1,11 @@
 ---
-title: "RGPD, Privacidad e IA en Marketing: Guia de Cumplimiento para Profesionales Hispanohablantes 2026"
-description: "Como cumplir con RGPD, LGPD y leyes de privacidad latinoamericanas al usar inteligencia artificial en marketing. Covers consentimiento, datos personales, email marketing, publicidad, cookies y mejores practicas eticas."
-date: "2026-11-24"
+title: >-
+  RGPD, Privacidad e IA en Marketing: Guia de Cumplimiento para Profesionales
+  Hispanohablantes 2026
+description: >-
+  Como cumplir con RGPD, LGPD y leyes de privacidad latinoamericanas al usar
+  inteligencia artificial en marketing. Covers consentimiento, datos...
+date: '2026-11-24'
 ---
 
 # RGPD, Privacidad e IA en Marketing: Guia de Cumplimiento para Profesionales Hispanohablantes 2026

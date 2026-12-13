@@ -1,7 +1,9 @@
 ---
-title: "Intelligence artificielle pour les professionnels : le guide complet 2026"
-description: "Le guide complet de l'IA pour les professionnels en 2026. Comptables, coachs, enseignants, agents immobiliers, solopreneurs, professionnels de sante — comment utiliser l'IA dans votre metier des lundi matin."
-date: "2026-11-21"
+title: 'Intelligence artificielle pour les professionnels : le guide complet 2026'
+description: >-
+  Le guide complet de l'IA pour les professionnels en 2026. Comptables, coachs,
+  enseignants, agents immobiliers, solopreneurs, professionnels de sante...
+date: '2026-11-21'
 ---
 
 # Intelligence artificielle pour les professionnels : le guide complet 2026

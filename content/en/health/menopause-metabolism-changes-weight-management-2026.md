@@ -1,7 +1,11 @@
 ---
-title: "Menopause and Metabolism: Why Your Body Changes After 40 and What Actually Works for Weight Management"
-description: "The science behind metabolic changes during perimenopause and menopause. Covers estrogen decline, insulin resistance, cortisol, muscle loss, fat redistribution, and evidence-based strategies for managing weight through the menopausal transition."
-date: "2026-12-01"
+title: >-
+  Menopause and Metabolism: Why Your Body Changes After 40 and What Actually
+  Works for Weight Management
+description: >-
+  The science behind metabolic changes during perimenopause and menopause.
+  Covers estrogen decline, insulin resistance, cortisol, muscle loss, fat...
+date: '2026-12-01'
 ---
 
 # Menopause and Metabolism: Why Your Body Changes After 40 and What Actually Works for Weight Management

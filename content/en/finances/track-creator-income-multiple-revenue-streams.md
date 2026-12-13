@@ -1,7 +1,10 @@
 ---
-title: "How to Track Income Across Multiple Revenue Streams as a Creator"
-description: "Earning from five platforms but no idea which one actually pays? A simple tracking system reveals where your creator income really comes from and where to focus next."
-date: "2026-10-04"
+title: How to Track Income Across Multiple Revenue Streams as a Creator
+description: >-
+  Earning from five platforms but no idea which one actually pays? A simple
+  tracking system reveals where your creator income really comes from and
+  where...
+date: '2026-10-04'
 ---
 
 # How to Track Income Across Multiple Revenue Streams as a Creator

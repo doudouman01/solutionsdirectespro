@@ -1,7 +1,9 @@
 ---
-title: "Folclore brasileiro na literatura: Lendas amazônicas que viram romance"
-description: "O Boto, Iara, Curupira — o folclore brasileiro inspira uma nova geração de romances. Descubra livros que transformam lendas amazônicas em histórias de amor."
-date: "2026-11-29"
+title: 'Folclore brasileiro na literatura: Lendas amazônicas que viram romance'
+description: >-
+  O Boto, Iara, Curupira — o folclore brasileiro inspira uma nova geração de
+  romances. Descubra livros que transformam lendas amazônicas em histórias de...
+date: '2026-11-29'
 ---
 
 # Folclore brasileiro na literatura: Lendas amazônicas que viram romance

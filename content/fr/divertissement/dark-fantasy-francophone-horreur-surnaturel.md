@@ -1,7 +1,11 @@
 ---
-title: "Dark fantasy francophone : les romans qui melent horreur, mystere et surnaturel"
-description: "La dark fantasy francophone est en pleine explosion. Decouvrez pourquoi ce genre attire de plus en plus de lecteurs, ce qui distingue les meilleurs titres, et comment trouver votre prochaine obsession litteraire."
-date: "2026-09-07"
+title: >-
+  Dark fantasy francophone : les romans qui melent horreur, mystere et
+  surnaturel
+description: >-
+  La dark fantasy francophone est en pleine explosion. Decouvrez pourquoi ce
+  genre attire de plus en plus de lecteurs, ce qui distingue les meilleurs...
+date: '2026-09-07'
 ---
 
 # Dark fantasy francophone : les romans qui melent horreur, mystere et surnaturel

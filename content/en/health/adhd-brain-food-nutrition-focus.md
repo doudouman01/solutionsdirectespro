@@ -1,7 +1,11 @@
 ---
-title: "ADHD Brain Food: The Nutrition Guide to Sharpen Focus and Support Executive Function"
-description: "Discover which foods fuel dopamine and norepinephrine production, protect brain health, and help manage ADHD symptoms through targeted nutrition strategies."
-date: "2026-10-01"
+title: >-
+  ADHD Brain Food: The Nutrition Guide to Sharpen Focus and Support Executive
+  Function
+description: >-
+  Discover which foods fuel dopamine and norepinephrine production, protect
+  brain health, and help manage ADHD symptoms through targeted nutrition...
+date: '2026-10-01'
 ---
 
 # ADHD Brain Food: The Nutrition Guide to Sharpen Focus and Support Executive Function

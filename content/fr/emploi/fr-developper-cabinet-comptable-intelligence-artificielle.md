@@ -1,7 +1,9 @@
 ---
-title: "Developper son Cabinet Comptable grace a l'Intelligence Artificielle"
-description: "Comment utiliser l'IA pour developper votre cabinet comptable. Marketing de contenu, prospection, missions de conseil a forte valeur ajoutee et fidelisation client : strategies concretes pour les experts-comptables."
-date: "2026-09-17"
+title: Developper son Cabinet Comptable grace a l'Intelligence Artificielle
+description: >-
+  Comment utiliser l'IA pour developper votre cabinet comptable. Marketing de
+  contenu, prospection, missions de conseil a forte valeur ajoutee et...
+date: '2026-09-17'
 ---
 
 # Développer son Cabinet Comptable grâce à l'Intelligence Artificielle

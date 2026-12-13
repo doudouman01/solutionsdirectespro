@@ -1,7 +1,9 @@
 ---
-title: "Empoderamiento femenino: los libros que cambian la perspectiva en 2026"
-description: "Poner límites, decir basta, reclamar tu poder. Los mejores libros de desarrollo personal para mujeres que buscan transformación real, no frases motivacionales."
-date: "2026-11-29"
+title: 'Empoderamiento femenino: los libros que cambian la perspectiva en 2026'
+description: >-
+  Poner límites, decir basta, reclamar tu poder. Los mejores libros de
+  desarrollo personal para mujeres que buscan transformación real, no frases...
+date: '2026-11-29'
 ---
 
 # Empoderamiento femenino: los libros que cambian la perspectiva en 2026

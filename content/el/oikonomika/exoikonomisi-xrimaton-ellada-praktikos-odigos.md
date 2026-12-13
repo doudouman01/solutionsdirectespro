@@ -1,7 +1,9 @@
 ---
-title: "Exoikonomisi Xrimaton stin Ellada: Praktikos Odigos gia Pragmatikous Misthous"
-description: "Pos na exoikonomiseis xrimata stin Ellada tou 2026 me mistho 900-1200 euro. 3 profil apotamiefsis, praktika vimata, mesogeiaki diatrofi, logariasmi, metakiniseis."
-date: "2026-11-14"
+title: 'Exoikonomisi Xrimaton stin Ellada: Praktikos Odigos gia Pragmatikous Misthous'
+description: >-
+  Pos na exoikonomiseis xrimata stin Ellada tou 2026 me mistho 900-1200 euro. 3
+  profil apotamiefsis, praktika vimata, mesogeiaki diatrofi, logariasmi...
+date: '2026-11-14'
 ---
 
 # Εξοικονόμηση Χρημάτων στην Ελλάδα: Πρακτικός Οδηγός για Πραγματικούς Μισθούς

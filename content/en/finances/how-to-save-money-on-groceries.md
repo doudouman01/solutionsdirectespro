@@ -1,7 +1,9 @@
 ---
-title: "How to Save Money on Groceries Without Sacrificing Quality"
-description: "The average American household wastes $1,500 per year on food. Here are 10 evidence-based strategies to cut your grocery bill by 30-50% while eating better."
-date: "2026-08-31"
+title: How to Save Money on Groceries Without Sacrificing Quality
+description: >-
+  The average American household wastes $1,500 per year on food. Here are 10
+  evidence-based strategies to cut your grocery bill by 30-50% while eating...
+date: '2026-08-31'
 ---
 
 # How to Save Money on Groceries Without Sacrificing Quality

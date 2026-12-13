@@ -1,7 +1,11 @@
 ---
-title: "Synaisthimatiki Noimosyni: Ti Einai to EQ kai Giati oi Ellines to Chreiazontai Tora"
-description: "Ti einai i synaisthimatiki noimosyni, giati metaei perissotero apo to IQ, kai pos mporoyn oi Ellines na tin anaptyxoyn me praktiko tropo. O plires odigos EQ."
-date: "2026-11-14"
+title: >-
+  Synaisthimatiki Noimosyni: Ti Einai to EQ kai Giati oi Ellines to Chreiazontai
+  Tora
+description: >-
+  Ti einai i synaisthimatiki noimosyni, giati metaei perissotero apo to IQ, kai
+  pos mporoyn oi Ellines na tin anaptyxoyn me praktiko tropo. O plires...
+date: '2026-11-14'
 ---
 
 # Συναισθηματική Νοημοσύνη: Τι Είναι το EQ και Γιατί οι Έλληνες το Χρειάζονται Τώρα

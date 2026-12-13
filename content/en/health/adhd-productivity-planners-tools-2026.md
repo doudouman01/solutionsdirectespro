@@ -1,7 +1,9 @@
 ---
-title: "ADHD Productivity: The Best Planners and Tools That Actually Work in 2026"
-description: "Traditional planners don't work for ADHD brains. Discover purpose-built tools, planners, and systems designed around how your brain actually works — not against it."
-date: "2026-11-29"
+title: 'ADHD Productivity: The Best Planners and Tools That Actually Work in 2026'
+description: >-
+  Traditional planners don't work for ADHD brains. Discover purpose-built tools,
+  planners, and systems designed around how your brain actually works...
+date: '2026-11-29'
 ---
 
 # ADHD Productivity: The Best Planners and Tools That Actually Work in 2026

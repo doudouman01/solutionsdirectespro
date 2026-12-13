@@ -1,7 +1,11 @@
 ---
-title: "La Ciudad de Mexico como Escenario Fantastico: La CDMX Secreta que la Ficcion Revela"
-description: "Descubre como la Ciudad de Mexico se ha convertido en el escenario perfecto para la fantasia urbana. Construida sobre Tenochtitlan, la CDMX esconde capas de civilizaciones, dioses olvidados y secretos que solo la ficcion se atreve a contar."
-date: "2026-11-13"
+title: >-
+  La Ciudad de Mexico como Escenario Fantastico: La CDMX Secreta que la Ficcion
+  Revela
+description: >-
+  Descubre como la Ciudad de Mexico se ha convertido en el escenario perfecto
+  para la fantasia urbana. Construida sobre Tenochtitlan, la CDMX esconde...
+date: '2026-11-13'
 ---
 
 # La Ciudad de México como Escenario Fantástico: La CDMX Secreta que la Ficción Revela

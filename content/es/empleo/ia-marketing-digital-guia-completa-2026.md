@@ -1,7 +1,11 @@
 ---
-title: "IA para Marketing Digital: La Guia Completa para Profesionales Hispanohablantes en 2026"
-description: "Como los profesionales del marketing estan usando inteligencia artificial para crear contenido, optimizar campanas, analizar datos, automatizar procesos y escalar resultados. Guia practica con prompts, flujos de trabajo y cumplimiento RGPD/LGPD."
-date: "2026-11-24"
+title: >-
+  IA para Marketing Digital: La Guia Completa para Profesionales
+  Hispanohablantes en 2026
+description: >-
+  Como los profesionales del marketing estan usando inteligencia artificial para
+  crear contenido, optimizar campanas, analizar datos, automatizar...
+date: '2026-11-24'
 ---
 
 # IA para Marketing Digital: La Guia Completa para Profesionales Hispanohablantes en 2026

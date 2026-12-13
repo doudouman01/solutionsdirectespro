@@ -1,7 +1,11 @@
 ---
-title: "How to Deal With a Manipulative Boss: Workplace Survival Strategies That Protect Your Career"
-description: "Identify the 5 types of manipulative bosses, protect yourself with proven defense strategies, and plan your exit without burning bridges. Actionable workplace survival tactics backed by organizational psychology."
-date: "2026-10-26"
+title: >-
+  How to Deal With a Manipulative Boss: Workplace Survival Strategies That
+  Protect Your Career
+description: >-
+  Identify the 5 types of manipulative bosses, protect yourself with proven
+  defense strategies, and plan your exit without burning bridges. Actionable...
+date: '2026-10-26'
 ---
 
 # How to Deal With a Manipulative Boss: Workplace Survival Strategies That Protect Your Career

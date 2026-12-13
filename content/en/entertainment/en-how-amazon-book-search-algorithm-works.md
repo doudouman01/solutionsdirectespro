@@ -1,7 +1,10 @@
 ---
-title: "How Amazon's Book Search Algorithm Works: What Every Author Needs to Know"
-description: "Amazon's A9 algorithm decides which books appear when readers search. Understanding how it ranks results — and what signals it uses — is the difference between visibility and obscurity for self-published authors."
-date: "2026-09-10"
+title: 'How Amazon''s Book Search Algorithm Works: What Every Author Needs to Know'
+description: >-
+  Amazon's A9 algorithm decides which books appear when readers search.
+  Understanding how it ranks results — and what signals it uses — is the
+  difference...
+date: '2026-09-10'
 ---
 
 # How Amazon's Book Search Algorithm Works: What Every Author Needs to Know

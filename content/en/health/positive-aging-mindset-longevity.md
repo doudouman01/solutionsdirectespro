@@ -1,7 +1,9 @@
 ---
-title: "Why a Positive View of Aging Adds 7.5 Years to Your Life"
-description: "Yale research shows that how you think about aging is a stronger predictor of longevity than cholesterol, blood pressure, exercise, or smoking status. Here's the science behind it."
-date: "2026-09-01"
+title: Why a Positive View of Aging Adds 7.5 Years to Your Life
+description: >-
+  Yale research shows that how you think about aging is a stronger predictor of
+  longevity than cholesterol, blood pressure, exercise, or smoking status...
+date: '2026-09-01'
 ---
 
 # Why a Positive View of Aging Adds 7.5 Years to Your Life

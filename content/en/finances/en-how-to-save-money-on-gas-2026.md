@@ -1,7 +1,9 @@
 ---
-title: "How to Save Money on Gas in 2026: 15 Proven Strategies That Work Right Now"
-description: "With gas at $4.17 per gallon and climbing, American drivers are spending over $3,000 a year on fuel. These 15 strategies can cut your gas bill by 20-40% starting with your next tank."
-date: "2026-09-10"
+title: 'How to Save Money on Gas in 2026: 15 Proven Strategies That Work Right Now'
+description: >-
+  With gas at $4.17 per gallon and climbing, American drivers are spending over
+  $3,000 a year on fuel. These 15 strategies can cut your gas bill by...
+date: '2026-09-10'
 ---
 
 # How to Save Money on Gas in 2026: 15 Proven Strategies That Work Right Now

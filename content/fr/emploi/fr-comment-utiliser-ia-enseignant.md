@@ -1,7 +1,10 @@
 ---
-title: "Comment Utiliser l'Intelligence Artificielle Quand on est Enseignant"
-description: "Guide complet pour les enseignants qui veulent integrer l'IA dans leur pratique. Applications concretes de la maternelle au lycee, gain de temps reel, et limites a connaitre pour une utilisation pedagogique responsable."
-date: "2026-09-17"
+title: Comment Utiliser l'Intelligence Artificielle Quand on est Enseignant
+description: >-
+  Guide complet pour les enseignants qui veulent integrer l'IA dans leur
+  pratique. Applications concretes de la maternelle au lycee, gain de temps
+  reel...
+date: '2026-09-17'
 ---
 
 # Comment Utiliser l'Intelligence Artificielle Quand on est Enseignant

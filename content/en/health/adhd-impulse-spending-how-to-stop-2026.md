@@ -1,7 +1,11 @@
 ---
-title: "ADHD Impulse Spending: How to Stop the Cycle and Take Control of Your Finances in 2026"
-description: "Discover practical strategies to stop ADHD impulse spending, from pause techniques and checkout friction to trigger management and accountability systems that actually work."
-date: "2026-10-24"
+title: >-
+  ADHD Impulse Spending: How to Stop the Cycle and Take Control of Your Finances
+  in 2026
+description: >-
+  Discover practical strategies to stop ADHD impulse spending, from pause
+  techniques and checkout friction to trigger management and accountability...
+date: '2026-10-24'
 ---
 
 # ADHD Impulse Spending: How to Stop the Cycle and Take Control of Your Finances in 2026

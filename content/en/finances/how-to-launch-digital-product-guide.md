@@ -1,7 +1,9 @@
 ---
-title: "How to Launch a Digital Product: The Step-by-Step Guide That Actually Works"
-description: "Launch your digital product the right way — a complete 30-day launch plan with pre-launch, launch day, and post-launch strategies. Templates, timelines, and real examples included."
-date: "2026-10-26"
+title: 'How to Launch a Digital Product: The Step-by-Step Guide That Actually Works'
+description: >-
+  Launch your digital product the right way — a complete 30-day launch plan with
+  pre-launch, launch day, and post-launch strategies. Templates...
+date: '2026-10-26'
 ---
 
 # How to Launch a Digital Product: The Step-by-Step Guide That Actually Works

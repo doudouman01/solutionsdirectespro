@@ -1,7 +1,11 @@
 ---
-title: "Best Halloween Coloring Books for Kids 2026: Printable Activities They Can Start Right Now"
-description: "Discover the best printable Halloween coloring books for kids in 2026. Instant PDF downloads - cute monsters, ABC learning, color by number and mega bundles for ages 3-7."
-date: "2026-10-24"
+title: >-
+  Best Halloween Coloring Books for Kids 2026: Printable Activities They Can
+  Start Right Now
+description: >-
+  Discover the best printable Halloween coloring books for kids in 2026. Instant
+  PDF downloads - cute monsters, ABC learning, color by number and mega...
+date: '2026-10-24'
 ---
 
 # Best Halloween Coloring Books for Kids 2026: Printable Activities They Can Start Right Now

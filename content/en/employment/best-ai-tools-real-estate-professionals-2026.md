@@ -1,7 +1,9 @@
 ---
-title: "The Best AI Tools for Real Estate Professionals in 2026 — A Complete Guide"
-description: "From AI-powered CRMs to virtual staging and smart content creation, discover the best AI tools for real estate agents in 2026 and learn why having the right system matters more than having the right tool."
-date: "2026-11-14"
+title: The Best AI Tools for Real Estate Professionals in 2026 — A Complete Guide
+description: >-
+  From AI-powered CRMs to virtual staging and smart content creation, discover
+  the best AI tools for real estate agents in 2026 and learn why having the...
+date: '2026-11-14'
 ---
 
 # The Best AI Tools for Real Estate Professionals in 2026 — A Complete Guide

@@ -1,7 +1,9 @@
 ---
-title: "Jack-o'-Lantern History: From Ancient Turnip Lights to American Icon"
-description: "The jack-o'-lantern's journey from Irish turnip carvings to America's favorite Halloween symbol — the folklore, the mythology, and why we still carve pumpkins every October."
-date: "2026-10-01"
+title: 'Jack-o''-Lantern History: From Ancient Turnip Lights to American Icon'
+description: >-
+  The jack-o'-lantern's journey from Irish turnip carvings to America's favorite
+  Halloween symbol — the folklore, the mythology, and why we still carve...
+date: '2026-10-01'
 ---
 
 # Jack-o'-Lantern History: From Ancient Turnip Lights to American Icon

@@ -1,7 +1,9 @@
 ---
-title: "Hekserij in Den Haag en Rotterdam: Duistere verhalen uit Zuid-Holland"
-description: "Ontdek de vergeten geschiedenis van hekserij in Den Haag en Rotterdam. Van heksenprocessen op het Binnenhof tot mysterieuze verhalen uit Zuid-Holland die je niet kent."
-date: "2026-11-07"
+title: 'Hekserij in Den Haag en Rotterdam: Duistere verhalen uit Zuid-Holland'
+description: >-
+  Ontdek de vergeten geschiedenis van hekserij in Den Haag en Rotterdam. Van
+  heksenprocessen op het Binnenhof tot mysterieuze verhalen uit Zuid-Holland...
+date: '2026-11-07'
 ---
 
 # Hekserij in Den Haag en Rotterdam: Duistere verhalen uit Zuid-Holland

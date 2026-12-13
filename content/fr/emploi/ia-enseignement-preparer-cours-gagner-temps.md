@@ -1,7 +1,9 @@
 ---
-title: "IA et enseignement : comment préparer ses cours et gagner du temps en 2026"
-description: "L'IA transforme le métier d'enseignant. Découvrez comment utiliser ChatGPT, Claude et les outils IA pour préparer vos cours, différencier et retrouver du temps pour vos élèves."
-date: "2026-11-29"
+title: 'IA et enseignement : comment préparer ses cours et gagner du temps en 2026'
+description: >-
+  L'IA transforme le métier d'enseignant. Découvrez comment utiliser ChatGPT,
+  Claude et les outils IA pour préparer vos cours, différencier et retrouver...
+date: '2026-11-29'
 ---
 
 # IA et enseignement : comment préparer ses cours et gagner du temps en 2026

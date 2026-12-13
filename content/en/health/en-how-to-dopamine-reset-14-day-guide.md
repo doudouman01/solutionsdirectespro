@@ -1,7 +1,9 @@
 ---
-title: "How to Do a 14-Day Dopamine Reset: A Step-by-Step Guide"
-description: "A practical guide to doing a dopamine reset in 14 days. Preparation, daily structure, what to expect each phase, how to handle cravings, and how to reintroduce technology without relapsing."
-date: "2026-09-17"
+title: 'How to Do a 14-Day Dopamine Reset: A Step-by-Step Guide'
+description: >-
+  A practical guide to doing a dopamine reset in 14 days. Preparation, daily
+  structure, what to expect each phase, how to handle cravings, and how to...
+date: '2026-09-17'
 ---
 
 # How to Do a 14-Day Dopamine Reset: A Step-by-Step Guide

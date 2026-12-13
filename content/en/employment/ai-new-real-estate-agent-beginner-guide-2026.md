@@ -1,7 +1,9 @@
 ---
-title: "AI for New Real Estate Agents: From Zero to Top Producer in Your First Year"
-description: "New to real estate? AI can compress years of learning into months. This step-by-step guide shows new agents exactly how to use AI tools to generate leads, build authority, and close deals from day one."
-date: "2026-11-27"
+title: 'AI for New Real Estate Agents: From Zero to Top Producer in Your First Year'
+description: >-
+  New to real estate? AI can compress years of learning into months. This
+  step-by-step guide shows new agents exactly how to use AI tools to generate...
+date: '2026-11-27'
 ---
 
 # AI for New Real Estate Agents: From Zero to Top Producer in Your First Year

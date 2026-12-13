@@ -1,7 +1,10 @@
 ---
-title: "Die besten Romantasy-Bücher 2026: BookTok-Favoriten und Geheimtipps"
-description: "Romantasy dominiert BookTok Germany. Von Fae-Romantik bis mythologischer Fantasy — entdecke die heißesten Romantasy-Bücher 2026, die du nicht verpassen darfst."
-date: "2026-11-29"
+title: 'Die besten Romantasy-Bücher 2026: BookTok-Favoriten und Geheimtipps'
+description: >-
+  Romantasy dominiert BookTok Germany. Von Fae-Romantik bis mythologischer
+  Fantasy — entdecke die heißesten Romantasy-Bücher 2026, die du nicht
+  verpassen...
+date: '2026-11-29'
 ---
 
 # Die besten Romantasy-Bücher 2026: BookTok-Favoriten und Geheimtipps

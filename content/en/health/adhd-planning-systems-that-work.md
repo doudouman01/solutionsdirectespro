@@ -1,7 +1,9 @@
 ---
-title: "5 ADHD Planning Systems That Work When Traditional Planners Don't"
-description: "Traditional planners fail ADHD brains. Discover five planning systems — from dopamine menus to sprint cleaning — designed for neurodivergent adults who have tried everything."
-date: "2026-10-01"
+title: 5 ADHD Planning Systems That Work When Traditional Planners Don't
+description: >-
+  Traditional planners fail ADHD brains. Discover five planning systems — from
+  dopamine menus to sprint cleaning — designed for neurodivergent adults who...
+date: '2026-10-01'
 ---
 
 # 5 ADHD Planning Systems That Work When Traditional Planners Don't

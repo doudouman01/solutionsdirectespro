@@ -1,7 +1,11 @@
 ---
-title: "How Solo Practitioners Compete with Big Firms Using AI: The Small Law Firm's Guide to Artificial Intelligence"
-description: "How solo attorneys and small law firms use AI to match the research depth, drafting speed, and client service of large firms — without the overhead. Covers legal research, contract work, client management, marketing, and practice efficiency."
-date: "2026-11-24"
+title: >-
+  How Solo Practitioners Compete with Big Firms Using AI: The Small Law Firm's
+  Guide to Artificial Intelligence
+description: >-
+  How solo attorneys and small law firms use AI to match the research depth,
+  drafting speed, and client service of large firms — without the overhead...
+date: '2026-11-24'
 ---
 
 # How Solo Practitioners Compete with Big Firms Using AI: The Small Law Firm's Guide to Artificial Intelligence

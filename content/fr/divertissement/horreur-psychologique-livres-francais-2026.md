@@ -1,7 +1,9 @@
 ---
-title: "Horreur psychologique : les meilleurs livres français du genre en 2026"
-description: "L'horreur psychologique française est en plein renouveau. Pas de gore, mais une terreur insidieuse qui s'installe dans votre esprit. Découvrez les pépites du genre."
-date: "2026-11-29"
+title: 'Horreur psychologique : les meilleurs livres français du genre en 2026'
+description: >-
+  L'horreur psychologique française est en plein renouveau. Pas de gore, mais
+  une terreur insidieuse qui s'installe dans votre esprit. Découvrez les...
+date: '2026-11-29'
 ---
 
 # Horreur psychologique : les meilleurs livres français du genre en 2026

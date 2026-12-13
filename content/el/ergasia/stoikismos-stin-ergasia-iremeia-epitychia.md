@@ -1,7 +1,11 @@
 ---
-title: "Stoikismos stin Ergasia: Pos i Archaia Filosofia Dimiourgei Iremeia kai Epitychia"
-description: "O Markos Aurilios kyvernise tin Romaiki Autokratoria me stoikes arches. Eseis boreis na diacheiristeis to grafeio sas. Praktikos odigos stoikismou gia tin ergasia."
-date: "2026-11-14"
+title: >-
+  Stoikismos stin Ergasia: Pos i Archaia Filosofia Dimiourgei Iremeia kai
+  Epitychia
+description: >-
+  O Markos Aurilios kyvernise tin Romaiki Autokratoria me stoikes arches. Eseis
+  boreis na diacheiristeis to grafeio sas. Praktikos odigos stoikismou gia...
+date: '2026-11-14'
 ---
 
 # Στωικισμός στην Εργασία: Πώς η Αρχαία Φιλοσοφία Δημιουργεί Ηρεμία και Επιτυχία

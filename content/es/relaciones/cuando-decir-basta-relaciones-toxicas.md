@@ -1,7 +1,9 @@
 ---
-title: "Cuándo decir basta: cómo reconocer una relación tóxica y recuperar tu vida"
-description: "El 33 % de las mujeres y el 25 % de los hombres han experimentado violencia psicológica en pareja. Aquí están las señales que la ciencia identifica, por qué cuesta tanto irse, y cómo empezar a recuperarte."
-date: "2026-08-31"
+title: 'Cuándo decir basta: cómo reconocer una relación tóxica y recuperar tu vida'
+description: >-
+  El 33 % de las mujeres y el 25 % de los hombres han experimentado violencia
+  psicológica en pareja. Aquí están las señales que la ciencia identifica...
+date: '2026-08-31'
 ---
 
 # Cuándo decir basta: cómo reconocer una relación tóxica y recuperar tu vida

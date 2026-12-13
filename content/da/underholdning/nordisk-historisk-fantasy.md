@@ -1,7 +1,9 @@
 ---
-title: "Nordisk historisk fantasy: romaner der vaekker de gamle guder til live"
-description: "Historisk fantasy med nordiske roedder er en genre i eksplosiv vaekst. Opdag hvorfor vikinger, jarler og gamle guder fascinerer laesere, og find din naeste store laeseoplevelse."
-date: "2026-09-07"
+title: 'Nordisk historisk fantasy: romaner der vaekker de gamle guder til live'
+description: >-
+  Historisk fantasy med nordiske roedder er en genre i eksplosiv vaekst. Opdag
+  hvorfor vikinger, jarler og gamle guder fascinerer laesere, og find din...
+date: '2026-09-07'
 ---
 
 # Nordisk historisk fantasy: romaner der vaekker de gamle guder til live

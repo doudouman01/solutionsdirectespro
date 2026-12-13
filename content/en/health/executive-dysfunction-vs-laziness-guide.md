@@ -1,7 +1,11 @@
 ---
-title: "Executive Dysfunction vs Laziness: How to Tell the Difference and What to Do About It"
-description: "Understand the real difference between executive dysfunction and laziness, recognize the signs, and discover practical strategies to move forward when your brain won't cooperate."
-date: "2026-10-24"
+title: >-
+  Executive Dysfunction vs Laziness: How to Tell the Difference and What to Do
+  About It
+description: >-
+  Understand the real difference between executive dysfunction and laziness,
+  recognize the signs, and discover practical strategies to move forward when...
+date: '2026-10-24'
 ---
 
 # Executive Dysfunction vs Laziness: How to Tell the Difference and What to Do About It

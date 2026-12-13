@@ -1,7 +1,11 @@
 ---
-title: "AI for larare: Sa anvander du artificiell intelligens i undervisningen — med Skolverkets riktlinjer"
-description: "Praktisk guide for svenska larare som vill anvanda AI for lektionsplanering, bedomning, individualisering och administration. Covers ChatGPT i klassrummet, Skolverkets riktlinjer, GDPR for elevdata och praktiska promptar."
-date: "2026-11-24"
+title: >-
+  AI for larare: Sa anvander du artificiell intelligens i undervisningen — med
+  Skolverkets riktlinjer
+description: >-
+  Praktisk guide for svenska larare som vill anvanda AI for lektionsplanering,
+  bedomning, individualisering och administration. Covers ChatGPT i...
+date: '2026-11-24'
 ---
 
 # AI for larare: Sa anvander du artificiell intelligens i undervisningen — med Skolverkets riktlinjer

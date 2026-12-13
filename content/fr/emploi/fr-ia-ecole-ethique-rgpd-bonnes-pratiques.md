@@ -1,7 +1,10 @@
 ---
-title: "IA a l'Ecole : Ethique, RGPD et Bonnes Pratiques pour les Enseignants"
-description: "Guide complet sur l'utilisation ethique et legale de l'intelligence artificielle en milieu scolaire. Protection des donnees des eleves, RGPD, risques a connaitre et cadre de bonnes pratiques pour les enseignants."
-date: "2026-09-17"
+title: 'IA a l''Ecole : Ethique, RGPD et Bonnes Pratiques pour les Enseignants'
+description: >-
+  Guide complet sur l'utilisation ethique et legale de l'intelligence
+  artificielle en milieu scolaire. Protection des donnees des eleves, RGPD,
+  risques a...
+date: '2026-09-17'
 ---
 
 # IA à l'École : Éthique, RGPD et Bonnes Pratiques pour les Enseignants

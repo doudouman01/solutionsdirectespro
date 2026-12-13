@@ -1,7 +1,9 @@
 ---
-title: "A Lenda do Boto Rosa: Quando o Mito Amazonico Encontra a Literatura Moderna"
-description: "Descubra a lenda do boto rosa — o golfinho que se transforma em homem para seduzir mulheres nas festas da Amazonia. Como esse mito secular ganhou uma nova vida na ficcao brasileira contemporanea."
-date: "2026-11-13"
+title: 'A Lenda do Boto Rosa: Quando o Mito Amazonico Encontra a Literatura Moderna'
+description: >-
+  Descubra a lenda do boto rosa — o golfinho que se transforma em homem para
+  seduzir mulheres nas festas da Amazonia. Como esse mito secular ganhou uma...
+date: '2026-11-13'
 ---
 
 # A Lenda do Boto Rosa: Quando o Mito Amazônico Encontra a Literatura Moderna

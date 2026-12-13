@@ -1,7 +1,9 @@
 ---
-title: "Los Mejores Dark Romance en Espanol para Leer en 2026"
-description: "Descubre las novelas de dark romance en espanol que estan dominando BookTok en 2026. Heroes moralmente grises, pasion prohibida y tramas que no puedes soltar. Incluye la nueva ficcion de carteles mexicanos."
-date: "2026-11-13"
+title: Los Mejores Dark Romance en Espanol para Leer en 2026
+description: >-
+  Descubre las novelas de dark romance en espanol que estan dominando BookTok en
+  2026. Heroes moralmente grises, pasion prohibida y tramas que no puedes...
+date: '2026-11-13'
 ---
 
 # Los Mejores Dark Romance en Español para Leer en 2026

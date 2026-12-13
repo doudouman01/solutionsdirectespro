@@ -1,7 +1,9 @@
 ---
-title: "Suomen metsät ja niiden salaisuudet: miksi metsä on enemmän kuin puita"
-description: "Suomen pinta-alasta 73 % on metsää ja Kalevalan mytologiassa on yli 300 metsään liittyvää myyttiä. Tässä on tiede ja historia suomalaisten metsämyyttien takana — ja miksi ne ovat relevantteja vielä tänään."
-date: "2026-09-01"
+title: 'Suomen metsät ja niiden salaisuudet: miksi metsä on enemmän kuin puita'
+description: >-
+  Suomen pinta-alasta 73 % on metsää ja Kalevalan mytologiassa on yli 300
+  metsään liittyvää myyttiä. Tässä on tiede ja historia suomalaisten...
+date: '2026-09-01'
 ---
 
 # Suomen metsät ja niiden salaisuudet: miksi metsä on enemmän kuin puita

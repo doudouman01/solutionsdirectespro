@@ -1,7 +1,11 @@
 ---
-title: "Las Mejores Novelas de Fantasia Latinoamericana en 2026: El Auge de una Nueva Era Epica"
-description: "Descubre las novelas de fantasia latinoamericana que estan redefiniendo el genero en 2026. Desde mitologia inca hasta romantasy andino, la fantasia epica de America Latina conquista al mundo."
-date: "2026-11-13"
+title: >-
+  Las Mejores Novelas de Fantasia Latinoamericana en 2026: El Auge de una Nueva
+  Era Epica
+description: >-
+  Descubre las novelas de fantasia latinoamericana que estan redefiniendo el
+  genero en 2026. Desde mitologia inca hasta romantasy andino, la fantasia...
+date: '2026-11-13'
 ---
 
 # Las Mejores Novelas de Fantasía Latinoamericana en 2026: El Auge de una Nueva Era Épica

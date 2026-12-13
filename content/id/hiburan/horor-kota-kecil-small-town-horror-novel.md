@@ -1,7 +1,11 @@
 ---
-title: "Horor Kota Kecil: Mengapa Cerita Paling Menakutkan Terjadi di Tempat Semua Orang Saling Kenal"
-description: "Jelajahi tradisi horor kota kecil dalam novel dari Stephen King hingga KKN di Desa Penari. Mengapa komunitas kecil adalah latar sempurna untuk teror dan bagaimana Kebangkitan membawa formula ini ke level baru."
-date: "2026-11-14"
+title: >-
+  Horor Kota Kecil: Mengapa Cerita Paling Menakutkan Terjadi di Tempat Semua
+  Orang Saling Kenal
+description: >-
+  Jelajahi tradisi horor kota kecil dalam novel dari Stephen King hingga KKN di
+  Desa Penari. Mengapa komunitas kecil adalah latar sempurna untuk teror...
+date: '2026-11-14'
 ---
 
 # Horor Kota Kecil: Mengapa Cerita Paling Menakutkan Terjadi di Tempat Semua Orang Saling Kenal

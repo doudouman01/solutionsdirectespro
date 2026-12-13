@@ -1,7 +1,9 @@
 ---
-title: "Haunted Lighthouse Legends: Ghost Ships, Phantom Keepers, and Eternal Lights"
-description: "Explore the world's most haunted lighthouse legends — from ghostly keepers who never left their post to phantom ships sailing eternal storms — and how these maritime mysteries inspire dark art."
-date: "2026-10-01"
+title: 'Haunted Lighthouse Legends: Ghost Ships, Phantom Keepers, and Eternal Lights'
+description: >-
+  Explore the world's most haunted lighthouse legends — from ghostly keepers who
+  never left their post to phantom ships sailing eternal storms — and how...
+date: '2026-10-01'
 ---
 
 # Haunted Lighthouse Legends: Ghost Ships, Phantom Keepers, and Eternal Lights

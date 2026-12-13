@@ -1,7 +1,11 @@
 ---
-title: "Mesogeiaki diatrofi kai makrovioti: i elliniki diatrofi pou i epistimi apodeikniei oti parateinei ti zoi"
-description: "Giati i mesogeiaki diatrofi einai to kalytero anti-girasiako ergaleio meta ta 60. Praktikos odigos me ellinikes syntages, lista trophodon kai ebdomadiaio programma."
-date: "2026-11-14"
+title: >-
+  Mesogeiaki diatrofi kai makrovioti: i elliniki diatrofi pou i epistimi
+  apodeikniei oti parateinei ti zoi
+description: >-
+  Giati i mesogeiaki diatrofi einai to kalytero anti-girasiako ergaleio meta ta
+  60. Praktikos odigos me ellinikes syntages, lista trophodon kai...
+date: '2026-11-14'
 ---
 
 # Μεσογειακή διατροφή και μακροζωία: η ελληνική διατροφή που η επιστήμη αποδεικνύει ότι παρατείνει τη ζωή

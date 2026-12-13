@@ -1,7 +1,11 @@
 ---
-title: "How to Stop Reacting Emotionally: The Science-Backed Guide to Staying Calm When Provoked"
-description: "Learn why your brain hijacks your composure and how to override it. Practical techniques grounded in neuroscience and Stoic philosophy to stop reacting emotionally and respond with strategic calm — at work, in relationships, and under pressure."
-date: "2026-10-26"
+title: >-
+  How to Stop Reacting Emotionally: The Science-Backed Guide to Staying Calm
+  When Provoked
+description: >-
+  Learn why your brain hijacks your composure and how to override it. Practical
+  techniques grounded in neuroscience and Stoic philosophy to stop reacting...
+date: '2026-10-26'
 ---
 
 # How to Stop Reacting Emotionally: The Science-Backed Guide to Staying Calm When Provoked

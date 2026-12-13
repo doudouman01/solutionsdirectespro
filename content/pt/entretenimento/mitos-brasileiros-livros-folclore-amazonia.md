@@ -1,7 +1,11 @@
 ---
-title: "Mitos Brasileiros na Literatura: Do Curupira ao Boto, o Folclore que Merece Ficcao Seria"
-description: "O Brasil tem uma das mitologias mais ricas do mundo — indigena, africana, amazonica. Descubra como autores brasileiros estao transformando lendas em literatura de primeira linha e por que o folclore merece mais do que livros infantis."
-date: "2026-11-13"
+title: >-
+  Mitos Brasileiros na Literatura: Do Curupira ao Boto, o Folclore que Merece
+  Ficcao Seria
+description: >-
+  O Brasil tem uma das mitologias mais ricas do mundo — indigena, africana,
+  amazonica. Descubra como autores brasileiros estao transformando lendas em...
+date: '2026-11-13'
 ---
 
 # Mitos Brasileiros na Literatura: Do Curupira ao Boto, o Folclore que Merece Ficção Séria

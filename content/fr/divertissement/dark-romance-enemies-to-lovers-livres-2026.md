@@ -1,7 +1,9 @@
 ---
-title: "Dark romance et enemies-to-lovers : les meilleurs livres du genre en 2026"
-description: "Héros moralement gris, tension explosive, sentiments interdits... La dark romance séduit des millions de lecteurs. Guide complet du genre et recommandations 2026."
-date: "2026-11-29"
+title: 'Dark romance et enemies-to-lovers : les meilleurs livres du genre en 2026'
+description: >-
+  Héros moralement gris, tension explosive, sentiments interdits... La dark
+  romance séduit des millions de lecteurs. Guide complet du genre et...
+date: '2026-11-29'
 ---
 
 # Dark romance et enemies-to-lovers : les meilleurs livres du genre en 2026

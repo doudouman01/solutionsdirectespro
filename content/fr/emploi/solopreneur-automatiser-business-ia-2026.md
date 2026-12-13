@@ -1,7 +1,10 @@
 ---
-title: "Solopreneur : comment automatiser son business avec l'IA en 2026"
-description: "Vous gérez tout seul votre micro-entreprise ? Découvrez comment l'IA peut automatiser votre marketing, votre prospection et vos opérations pour scaler sans recruter."
-date: "2026-11-29"
+title: 'Solopreneur : comment automatiser son business avec l''IA en 2026'
+description: >-
+  Vous gérez tout seul votre micro-entreprise ? Découvrez comment l'IA peut
+  automatiser votre marketing, votre prospection et vos opérations pour
+  scaler...
+date: '2026-11-29'
 ---
 
 # Solopreneur : comment automatiser son business avec l'IA en 2026

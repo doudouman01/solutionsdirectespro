@@ -1,7 +1,9 @@
 ---
-title: "How to Go from Book Idea to Published in 7 Days with AI"
-description: "A day-by-day production timeline showing exactly how to write, edit, format, and publish a professional-quality nonfiction book in one week using AI-assisted workflows — with the quality checkpoints that prevent speed from becoming sloppiness."
-date: "2026-09-10"
+title: How to Go from Book Idea to Published in 7 Days with AI
+description: >-
+  A day-by-day production timeline showing exactly how to write, edit, format,
+  and publish a professional-quality nonfiction book in one week using...
+date: '2026-09-10'
 ---
 
 # How to Go from Book Idea to Published in 7 Days with AI

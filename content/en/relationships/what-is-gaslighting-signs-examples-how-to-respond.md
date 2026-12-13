@@ -1,7 +1,9 @@
 ---
-title: "What Is Gaslighting? Signs, Examples, and How to Respond"
-description: "Understand gaslighting — the manipulation tactic that makes you doubt your own reality. Learn the 10 most common gaslighting phrases, how to tell it apart from genuine disagreement, and science-backed strategies to respond and recover."
-date: "2026-10-26"
+title: 'What Is Gaslighting? Signs, Examples, and How to Respond'
+description: >-
+  Understand gaslighting — the manipulation tactic that makes you doubt your own
+  reality. Learn the 10 most common gaslighting phrases, how to tell it...
+date: '2026-10-26'
 ---
 
 # What Is Gaslighting? Signs, Examples, and How to Respond

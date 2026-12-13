@@ -1,7 +1,9 @@
 ---
-title: "50 Prompts ChatGPT pour les Agents Immobiliers : Gagnez 2 Heures par Jour"
-description: "Des prompts testés et optimisés pour chaque situation du quotidien d'un agent immobilier — prospection, annonces, estimation, emails, réseaux sociaux. Copiez, collez, adaptez, gagnez du temps."
-date: "2026-09-10"
+title: '50 Prompts ChatGPT pour les Agents Immobiliers : Gagnez 2 Heures par Jour'
+description: >-
+  Des prompts testés et optimisés pour chaque situation du quotidien d'un agent
+  immobilier — prospection, annonces, estimation, emails, réseaux sociaux...
+date: '2026-09-10'
 ---
 
 # 50 Prompts ChatGPT pour les Agents Immobiliers : Gagnez 2 Heures par Jour

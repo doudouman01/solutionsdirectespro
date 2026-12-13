@@ -1,7 +1,9 @@
 ---
-title: "Wrongful Convictions: How Innocent People End Up Behind Bars"
-description: "Over 3,400 people have been exonerated in the U.S. since 1989, serving an average of 10+ years each. Here's how the justice system convicts innocent people and what can be done about it."
-date: "2026-08-31"
+title: 'Wrongful Convictions: How Innocent People End Up Behind Bars'
+description: >-
+  Over 3,400 people have been exonerated in the U.S. since 1989, serving an
+  average of 10+ years each. Here's how the justice system convicts innocent...
+date: '2026-08-31'
 ---
 
 # Wrongful Convictions: How Innocent People End Up Behind Bars

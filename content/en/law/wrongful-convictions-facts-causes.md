@@ -1,7 +1,9 @@
 ---
-title: "Wrongful Convictions: Facts, Causes, and the Fight for Justice"
-description: "Thousands of innocent people sit in prison for crimes they didn't commit. Here are the key facts about wrongful convictions, what causes them, and how the justice system is slowly changing."
-date: "2026-09-02"
+title: 'Wrongful Convictions: Facts, Causes, and the Fight for Justice'
+description: >-
+  Thousands of innocent people sit in prison for crimes they didn't commit. Here
+  are the key facts about wrongful convictions, what causes them, and how...
+date: '2026-09-02'
 ---
 
 # Wrongful Convictions: Facts, Causes, and the Fight for Justice

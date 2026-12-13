@@ -1,7 +1,9 @@
 ---
-title: "Thrillers psicologicos en espanol: novelas que no te dejan respirar"
-description: "Los thrillers psicologicos son el genero de ficcion con mayor crecimiento. Descubre que hace que un thriller psicologico sea imposible de soltar, cuales son las tendencias actuales y como encontrar tu proximo favorito."
-date: "2026-09-07"
+title: 'Thrillers psicologicos en espanol: novelas que no te dejan respirar'
+description: >-
+  Los thrillers psicologicos son el genero de ficcion con mayor crecimiento.
+  Descubre que hace que un thriller psicologico sea imposible de soltar...
+date: '2026-09-07'
 ---
 
 # Thrillers psicologicos en espanol: novelas que no te dejan respirar

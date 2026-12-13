@@ -1,7 +1,9 @@
 ---
-title: "Printable Halloween Decorations: The Elegant Alternative to Plastic Junk"
-description: "Skip the dollar-store plastic this year. Learn how printable art creates sophisticated Halloween decor that looks expensive, takes minutes to set up, and stores flat until next October."
-date: "2026-10-01"
+title: 'Printable Halloween Decorations: The Elegant Alternative to Plastic Junk'
+description: >-
+  Skip the dollar-store plastic this year. Learn how printable art creates
+  sophisticated Halloween decor that looks expensive, takes minutes to set up...
+date: '2026-10-01'
 ---
 
 # Printable Halloween Decorations: The Elegant Alternative to Plastic Junk

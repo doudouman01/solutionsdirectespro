@@ -1,7 +1,9 @@
 ---
-title: "Havet i Svensk Litteratur: Maritima Mysterier, Kustskrack och Vad Havet Gommer"
-description: "Utforska havets roll i svensk litteratur -- fran Strindbergs Hemsoborna till modern kustskrack. Varfor havet ar den mest skrammande platsen i nordisk fiktion."
-date: "2026-11-13"
+title: 'Havet i Svensk Litteratur: Maritima Mysterier, Kustskrack och Vad Havet Gommer'
+description: >-
+  Utforska havets roll i svensk litteratur -- fran Strindbergs Hemsoborna till
+  modern kustskrack. Varfor havet ar den mest skrammande platsen i nordisk...
+date: '2026-11-13'
 ---
 
 # Havet i Svensk Litteratur: Maritima Mysterier, Kustskräck och Vad Havet Gömmer

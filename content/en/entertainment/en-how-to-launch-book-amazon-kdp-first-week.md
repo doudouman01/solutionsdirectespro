@@ -1,7 +1,9 @@
 ---
-title: "How to Launch a Book on Amazon KDP: The First-Week Playbook"
-description: "Amazon's algorithm decides your book's fate in its first seven days. Here is the exact launch sequence — from 30 days out to day seven — that maximizes sales velocity, reviews, and long-term visibility."
-date: "2026-09-10"
+title: 'How to Launch a Book on Amazon KDP: The First-Week Playbook'
+description: >-
+  Amazon's algorithm decides your book's fate in its first seven days. Here is
+  the exact launch sequence — from 30 days out to day seven — that maximizes...
+date: '2026-09-10'
 ---
 
 # How to Launch a Book on Amazon KDP: The First-Week Playbook

@@ -1,7 +1,9 @@
 ---
-title: "Halloween Activities for Kids: Easy Ideas for Home and Classroom"
-description: "A practical guide to Halloween activities for kids ages 3-7, from crafts and games to coloring and storytelling. Includes low-prep ideas for parents and teachers."
-date: "2026-10-01"
+title: 'Halloween Activities for Kids: Easy Ideas for Home and Classroom'
+description: >-
+  A practical guide to Halloween activities for kids ages 3-7, from crafts and
+  games to coloring and storytelling. Includes low-prep ideas for parents...
+date: '2026-10-01'
 ---
 
 # Halloween Activities for Kids: Easy Ideas for Home and Classroom

@@ -1,7 +1,9 @@
 ---
-title: "5 Dark Psychology Tactics Used in the Workplace (And How to Defend Yourself)"
-description: "Learn to recognize the 5 most common dark psychology tactics in professional settings — from credit stealing to gaslighting bosses — and the strategic responses that protect your career."
-date: "2026-11-27"
+title: 5 Dark Psychology Tactics Used in the Workplace (And How to Defend Yourself)
+description: >-
+  Learn to recognize the 5 most common dark psychology tactics in professional
+  settings — from credit stealing to gaslighting bosses — and the strategic...
+date: '2026-11-27'
 ---
 
 # 5 Dark Psychology Tactics Used in the Workplace (And How to Defend Yourself)

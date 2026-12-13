@@ -1,7 +1,11 @@
 ---
-title: "Detectives Sobrenaturales: Los Mejores Libros de Misterio Paranormal que No Puedes Dejar de Leer"
-description: "Descubre el fascinante subgenero del detective sobrenatural: investigadores que son parte del mundo que persiguen. De Harry Dresden a El Detective de Sangre, los mejores libros de misterio paranormal."
-date: "2026-11-13"
+title: >-
+  Detectives Sobrenaturales: Los Mejores Libros de Misterio Paranormal que No
+  Puedes Dejar de Leer
+description: >-
+  Descubre el fascinante subgenero del detective sobrenatural: investigadores
+  que son parte del mundo que persiguen. De Harry Dresden a El Detective de...
+date: '2026-11-13'
 ---
 
 # Detectives Sobrenaturales: Los Mejores Libros de Misterio Paranormal que No Puedes Dejar de Leer

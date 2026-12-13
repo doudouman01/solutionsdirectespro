@@ -1,7 +1,9 @@
 ---
-title: "Romance suspense avec garde du corps : pourquoi ce trope fonctionne si bien"
-description: "Le trope du garde du corps en romance est l'un des plus addictifs du genre. Decouvrez pourquoi la dynamique protecteur-protegee genere une tension romanesque unique et quels livres le font le mieux."
-date: "2026-09-07"
+title: 'Romance suspense avec garde du corps : pourquoi ce trope fonctionne si bien'
+description: >-
+  Le trope du garde du corps en romance est l'un des plus addictifs du genre.
+  Decouvrez pourquoi la dynamique protecteur-protegee genere une tension...
+date: '2026-09-07'
 ---
 
 # Romance suspense avec garde du corps : pourquoi ce trope fonctionne si bien

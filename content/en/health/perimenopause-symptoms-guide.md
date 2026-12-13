@@ -1,7 +1,11 @@
 ---
-title: "Perimenopause Symptoms at 40: What's Happening to Your Body and How to Take Control"
-description: "Perimenopause affects every woman, typically starting between 40 and 44, and lasts 4 to 10 years. Here are the 8 most common symptoms, what causes them, and 6 evidence-based strategies to manage them."
-date: "2026-08-31"
+title: >-
+  Perimenopause Symptoms at 40: What's Happening to Your Body and How to Take
+  Control
+description: >-
+  Perimenopause affects every woman, typically starting between 40 and 44, and
+  lasts 4 to 10 years. Here are the 8 most common symptoms, what causes...
+date: '2026-08-31'
 ---
 
 # Perimenopause Symptoms at 40: What's Happening to Your Body and How to Take Control

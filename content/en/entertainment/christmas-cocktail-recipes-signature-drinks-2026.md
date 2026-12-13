@@ -1,7 +1,9 @@
 ---
-title: "15 Signature Christmas Cocktail Recipes for 2026: Classic and Modern"
-description: "Discover 15 signature Christmas cocktail recipes for 2026, from reinvented eggnog to trending cranberry spritz. Includes batch-making tips and non-alcoholic alternatives."
-date: "2026-11-07"
+title: '15 Signature Christmas Cocktail Recipes for 2026: Classic and Modern'
+description: >-
+  Discover 15 signature Christmas cocktail recipes for 2026, from reinvented
+  eggnog to trending cranberry spritz. Includes batch-making tips and...
+date: '2026-11-07'
 ---
 
 # 15 Signature Christmas Cocktail Recipes for 2026: Classic and Modern
@@ -126,4 +128,4 @@ Invest in clear ice — large, crystal-clear cubes look stunning in dark spirits
 
 Want all fifteen recipes plus fifty more in a beautifully formatted guide? Our Christmas Cocktail Bible covers classic and modern cocktails, non-alcoholic alternatives, batch recipes for parties, and food pairing suggestions for the entire holiday season.
 
-**[>>> Get the recipes: The Christmas Cocktail Bible <<<](/boutique/en/christmas-cocktail-bible)**
+**[>>> Get the recipes: The Christmas Cocktail Bible <<<](/boutique/en/the-christmas-cocktail-bible)**

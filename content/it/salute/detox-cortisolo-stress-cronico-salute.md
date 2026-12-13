@@ -1,7 +1,9 @@
 ---
-title: "Detox dal cortisolo: come lo stress cronico sabota la tua salute"
-description: "Il cortisolo alto cronico e collegato ad aumento di peso, insonnia, ansia e invecchiamento precoce. Scopri cosa dice la scienza sulla detox dal cortisolo e quali strategie funzionano davvero."
-date: "2026-09-07"
+title: 'Detox dal cortisolo: come lo stress cronico sabota la tua salute'
+description: >-
+  Il cortisolo alto cronico e collegato ad aumento di peso, insonnia, ansia e
+  invecchiamento precoce. Scopri cosa dice la scienza sulla detox dal...
+date: '2026-09-07'
 ---
 
 # Detox dal cortisolo: come lo stress cronico sabota la tua salute

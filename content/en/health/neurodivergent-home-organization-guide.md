@@ -1,7 +1,9 @@
 ---
-title: "Neurodivergent Home Organization: Systems That Work for ADHD Brains"
-description: "Traditional organization fails neurodivergent people. Learn home organization systems designed for ADHD — visible storage, one-step routines and sprint cleaning that actually stick."
-date: "2026-10-01"
+title: 'Neurodivergent Home Organization: Systems That Work for ADHD Brains'
+description: >-
+  Traditional organization fails neurodivergent people. Learn home organization
+  systems designed for ADHD — visible storage, one-step routines and sprint...
+date: '2026-10-01'
 ---
 
 # Neurodivergent Home Organization: Systems That Work for ADHD Brains

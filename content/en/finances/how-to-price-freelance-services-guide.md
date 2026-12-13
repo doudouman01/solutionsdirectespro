@@ -1,7 +1,11 @@
 ---
-title: "How to Price Freelance Services: The Complete Guide to Charging What You're Worth"
-description: "Learn exactly how to price your freelance services with proven formulas, rate calculators, and negotiation scripts. Stop undercharging and start earning what you deserve."
-date: "2026-10-26"
+title: >-
+  How to Price Freelance Services: The Complete Guide to Charging What You're
+  Worth
+description: >-
+  Learn exactly how to price your freelance services with proven formulas, rate
+  calculators, and negotiation scripts. Stop undercharging and start...
+date: '2026-10-26'
 ---
 
 # How to Price Freelance Services: The Complete Guide to Charging What You're Worth

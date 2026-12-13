@@ -1,7 +1,9 @@
 ---
-title: "Misteri dan Dunia Gaib Bali dalam Fiksi Indonesia: Antara Niskala dan Sekala"
-description: "Bali bukan hanya pantai dan pura — ia adalah tempat di mana batas antara dunia yang terlihat dan yang tidak terlihat begitu tipis. Inilah mengapa Bali menjadi latar paling kaya untuk fiksi supernatural Indonesia."
-date: "2026-09-10"
+title: 'Misteri dan Dunia Gaib Bali dalam Fiksi Indonesia: Antara Niskala dan Sekala'
+description: >-
+  Bali bukan hanya pantai dan pura — ia adalah tempat di mana batas antara dunia
+  yang terlihat dan yang tidak terlihat begitu tipis. Inilah mengapa Bali...
+date: '2026-09-10'
 ---
 
 # Misteri dan Dunia Gaib Bali dalam Fiksi Indonesia: Antara Niskala dan Sekala

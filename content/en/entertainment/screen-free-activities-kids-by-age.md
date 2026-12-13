@@ -1,7 +1,9 @@
 ---
-title: "120+ Screen-Free Activities for Kids by Age — The Complete Boredom-Proof List"
-description: "Over 120 specific, parent-tested screen-free activities organized by age group (toddlers to teens) and type. Creative, physical, educational, social, and calming ideas that replace screen time without the meltdowns."
-date: "2026-10-26"
+title: 120+ Screen-Free Activities for Kids by Age — The Complete Boredom-Proof List
+description: >-
+  Over 120 specific, parent-tested screen-free activities organized by age group
+  (toddlers to teens) and type. Creative, physical, educational, social...
+date: '2026-10-26'
 ---
 
 # 120+ Screen-Free Activities for Kids by Age — The Complete Boredom-Proof List

@@ -1,7 +1,9 @@
 ---
-title: "How to Build a Freelance Client Onboarding Process That Wins Repeat Business"
-description: "First impressions decide whether a client stays for one project or ten. A structured onboarding process sets expectations, prevents miscommunication, and turns new clients into long-term partnerships."
-date: "2026-10-04"
+title: How to Build a Freelance Client Onboarding Process That Wins Repeat Business
+description: >-
+  First impressions decide whether a client stays for one project or ten. A
+  structured onboarding process sets expectations, prevents miscommunication...
+date: '2026-10-04'
 ---
 
 # How to Build a Freelance Client Onboarding Process That Wins Repeat Business

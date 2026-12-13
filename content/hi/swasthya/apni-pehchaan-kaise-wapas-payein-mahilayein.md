@@ -1,7 +1,11 @@
 ---
-title: "Apni Pehchaan Kaise Wapas Payein: Un Mahilaon Ke Liye Jo Khud Ko Bhool Gayi Hain"
-description: "Kya aap bahu, patni, maa ke kirdar mein khud ko kho chuki hain? Janiye kaise apni pehchaan wapas payein, apna aatmvishwas dobara banayein, aur apni zindagi apni sharton par jiyein."
-date: "2026-11-13"
+title: >-
+  Apni Pehchaan Kaise Wapas Payein: Un Mahilaon Ke Liye Jo Khud Ko Bhool Gayi
+  Hain
+description: >-
+  Kya aap bahu, patni, maa ke kirdar mein khud ko kho chuki hain? Janiye kaise
+  apni pehchaan wapas payein, apna aatmvishwas dobara banayein, aur apni...
+date: '2026-11-13'
 ---
 
 # अपनी पहचान कैसे वापस पाएं: उन महिलाओं के लिए जो खुद को भूल गई हैं

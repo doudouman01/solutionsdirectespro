@@ -1,7 +1,9 @@
 ---
-title: "Screen Addiction in Teenagers: A Science-Based Guide for Parents"
-description: "How to recognize screen addiction in your teenager and what to do about it. The developing brain, warning signs, evidence-based strategies, and how to set boundaries that actually work without destroying your relationship."
-date: "2026-09-17"
+title: 'Screen Addiction in Teenagers: A Science-Based Guide for Parents'
+description: >-
+  How to recognize screen addiction in your teenager and what to do about it.
+  The developing brain, warning signs, evidence-based strategies, and how to...
+date: '2026-09-17'
 ---
 
 # Screen Addiction in Teenagers: A Science-Based Guide for Parents

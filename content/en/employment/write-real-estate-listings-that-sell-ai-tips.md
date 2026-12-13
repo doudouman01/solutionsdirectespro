@@ -1,7 +1,11 @@
 ---
-title: "How to Write Real Estate Listings That Sell — AI-Powered Tips and Techniques for Agents"
-description: "Most real estate listings sound the same. Learn how top-producing agents use AI to write property descriptions that stop the scroll, generate more showings, and win more seller leads."
-date: "2026-11-14"
+title: >-
+  How to Write Real Estate Listings That Sell — AI-Powered Tips and Techniques
+  for Agents
+description: >-
+  Most real estate listings sound the same. Learn how top-producing agents use
+  AI to write property descriptions that stop the scroll, generate more...
+date: '2026-11-14'
 ---
 
 # How to Write Real Estate Listings That Sell — AI-Powered Tips and Techniques for Agents

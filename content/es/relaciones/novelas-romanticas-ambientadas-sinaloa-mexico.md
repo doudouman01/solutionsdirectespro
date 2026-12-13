@@ -1,7 +1,9 @@
 ---
-title: "Novelas romanticas ambientadas en Sinaloa: ficcion que captura el Mexico real"
-description: "Las mejores novelas romanticas ambientadas en Sinaloa y Culiacan no solo cuentan historias de amor — capturan un mundo entero. Descubre ficcion que huele a tierra mexicana, con personajes que hablan como se habla de verdad."
-date: "2026-09-07"
+title: 'Novelas romanticas ambientadas en Sinaloa: ficcion que captura el Mexico real'
+description: >-
+  Las mejores novelas romanticas ambientadas en Sinaloa y Culiacan no solo
+  cuentan historias de amor — capturan un mundo entero. Descubre ficcion que...
+date: '2026-09-07'
 ---
 
 # Novelas romanticas ambientadas en Sinaloa: ficcion que captura el Mexico real

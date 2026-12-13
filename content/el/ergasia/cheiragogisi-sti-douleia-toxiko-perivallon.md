@@ -1,7 +1,9 @@
 ---
-title: "Cheiragogisi sti Douleia: Pos na Epivioseis se Toxiko Ergasiako Perivallon"
-description: "Anagnoriste ti cheiragogisi sto choro ergasias: gaslighting, mobbing, toxikos proistamenos, trigonpoiisi. Praktikes technikes amynas gia ton elliniko ergasiako choro."
-date: "2026-11-14"
+title: 'Cheiragogisi sti Douleia: Pos na Epivioseis se Toxiko Ergasiako Perivallon'
+description: >-
+  Anagnoriste ti cheiragogisi sto choro ergasias: gaslighting, mobbing, toxikos
+  proistamenos, trigonpoiisi. Praktikes technikes amynas gia ton elliniko...
+date: '2026-11-14'
 ---
 
 # Χειραγώγηση στη Δουλειά: Πώς να Επιβιώσεις σε Τοξικό Εργασιακό Περιβάλλον

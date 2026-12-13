@@ -1,7 +1,9 @@
 ---
-title: "How to Track Freelance Income and Expenses Without Missing a Dollar"
-description: "The shoebox of receipts approach is not a financial system. A proper tracking method takes minutes per week and saves thousands at tax time while revealing exactly where your money goes."
-date: "2026-10-04"
+title: How to Track Freelance Income and Expenses Without Missing a Dollar
+description: >-
+  The shoebox of receipts approach is not a financial system. A proper tracking
+  method takes minutes per week and saves thousands at tax time while...
+date: '2026-10-04'
 ---
 
 # How to Track Freelance Income and Expenses Without Missing a Dollar

@@ -1,7 +1,9 @@
 ---
-title: "How Much Money Are You Really Wasting on Gas? A Complete Breakdown"
-description: "Most drivers have no idea how much fuel they waste through habits, maintenance gaps, and poor planning. Here is a complete dollar-by-dollar breakdown of where your gas money actually goes — and what you can reclaim."
-date: "2026-09-10"
+title: How Much Money Are You Really Wasting on Gas? A Complete Breakdown
+description: >-
+  Most drivers have no idea how much fuel they waste through habits, maintenance
+  gaps, and poor planning. Here is a complete dollar-by-dollar breakdown...
+date: '2026-09-10'
 ---
 
 # How Much Money Are You Really Wasting on Gas? A Complete Breakdown

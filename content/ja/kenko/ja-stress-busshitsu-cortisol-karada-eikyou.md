@@ -153,7 +153,7 @@ date: "2026-11-07"
 **あわせて読みたい：**
 - [コルチゾールを自然に減らす7つの習慣](/articles/ja/kenko/ja-cortisol-herasu-shizen-houhou)
 - [コルチゾールとは？ストレスホルモンの仕組みと対策ガイド](/articles/ja/kenko/ja-cortisol-stress-hormone-guide)
-- [ストイック哲学で心をリセットする方法](/articles/ja/jiko-keihatsu/ja-stoic-philosophy-mental-reset-guide)
+- [ストイック哲学で心をリセットする方法](/articles/ja/kenko/stoicism-bushido-mental-reset-nihon)
 
 ---
 

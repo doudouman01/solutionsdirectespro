@@ -1,7 +1,10 @@
 ---
-title: "Geld sparen im Alltag: 10 Strategien, die wirklich funktionieren"
-description: "Ein deutscher Haushalt kann durchschnittlich 3.000 bis 5.000 Euro pro Jahr sparen, ohne auf Lebensqualität zu verzichten. Hier sind 10 wissenschaftlich fundierte Strategien mit konkreten Zahlen."
-date: "2026-08-31"
+title: 'Geld sparen im Alltag: 10 Strategien, die wirklich funktionieren'
+description: >-
+  Ein deutscher Haushalt kann durchschnittlich 3.000 bis 5.000 Euro pro Jahr
+  sparen, ohne auf Lebensqualität zu verzichten. Hier sind 10
+  wissenschaftlich...
+date: '2026-08-31'
 ---
 
 # Geld sparen im Alltag: 10 Strategien, die wirklich funktionieren
@@ -84,4 +87,4 @@ Laut dem DIW ist der größte Feind des Sparens nicht ein zu niedriges Einkommen
 
 Sparen beginnt nicht mit Zahlen — es beginnt mit Gewohnheiten. Dieses Buch zeigt dir die psychologischen Mechanismen, die dein Ausgabeverhalten steuern, und gibt dir konkrete Werkzeuge, um dein Verhältnis zu Geld dauerhaft zu verändern.
 
-**[>>> Zum Buch: Rewire Your Money Mind <<<](/boutique/de/rewire-money-mind)**
+**[>>> Zum Buch: Rewire Your Money Mind <<<](#)**

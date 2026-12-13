@@ -1,7 +1,10 @@
 ---
-title: "Thrillers d'espionnage français : les meilleurs romans à lire en 2026"
-description: "Les thrillers d'espionnage français rivalisent avec les meilleurs du genre anglo-saxon. Voici pourquoi le thriller francophone vit un âge d'or et quels romans méritent votre attention."
-date: "2026-09-02"
+title: 'Thrillers d''espionnage français : les meilleurs romans à lire en 2026'
+description: >-
+  Les thrillers d'espionnage français rivalisent avec les meilleurs du genre
+  anglo-saxon. Voici pourquoi le thriller francophone vit un âge d'or et
+  quels...
+date: '2026-09-02'
 ---
 
 # Thrillers d'espionnage français : les meilleurs romans à lire en 2026

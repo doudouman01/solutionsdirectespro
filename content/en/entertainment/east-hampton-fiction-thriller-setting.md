@@ -1,7 +1,12 @@
 ---
-title: "East Hampton in Fiction: Why the Hamptons Are the Perfect Setting for Thrillers"
-description: "East Hampton's world of inherited wealth, gated estates, and social performance makes it the ideal backdrop for domestic thrillers and family dynasty fiction. Here's why authors keep returning to the Hamptons."
-date: "2026-09-02"
+title: >-
+  East Hampton in Fiction: Why the Hamptons Are the Perfect Setting for
+  Thrillers
+description: >-
+  East Hampton's world of inherited wealth, gated estates, and social
+  performance makes it the ideal backdrop for domestic thrillers and family
+  dynasty...
+date: '2026-09-02'
 ---
 
 # East Hampton in Fiction: Why the Hamptons Are the Perfect Setting for Thrillers

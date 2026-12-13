@@ -1,7 +1,10 @@
 ---
-title: "BookTok Polska 2026: Jakie książki są teraz na topie?"
-description: "BookTok zmienia polski rynek książki. Sprawdź, jakie gatunki i książki są teraz popularne na polskim BookToku — słowiańska fantasy, kryminał regionalny i więcej."
-date: "2026-11-29"
+title: 'BookTok Polska 2026: Jakie książki są teraz na topie?'
+description: >-
+  BookTok zmienia polski rynek książki. Sprawdź, jakie gatunki i książki są
+  teraz popularne na polskim BookToku — słowiańska fantasy, kryminał
+  regionalny...
+date: '2026-11-29'
 ---
 
 # BookTok Polska 2026: Jakie książki są teraz na topie?

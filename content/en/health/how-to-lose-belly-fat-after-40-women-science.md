@@ -1,7 +1,9 @@
 ---
-title: "How to Lose Belly Fat After 40: Science-Based Strategies for Women"
-description: "Belly fat after 40 is driven by hormones, not willpower. Learn the science behind visceral fat accumulation in women over 40 and the evidence-based strategies that actually reduce it."
-date: "2026-11-27"
+title: 'How to Lose Belly Fat After 40: Science-Based Strategies for Women'
+description: >-
+  Belly fat after 40 is driven by hormones, not willpower. Learn the science
+  behind visceral fat accumulation in women over 40 and the evidence-based...
+date: '2026-11-27'
 ---
 
 # How to Lose Belly Fat After 40: Science-Based Strategies for Women

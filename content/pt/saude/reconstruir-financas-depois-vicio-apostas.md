@@ -1,7 +1,12 @@
 ---
-title: "Como Reconstruir Suas Finanças Depois do Vício em Apostas: Um Guia Prático Passo a Passo"
-description: "O impacto financeiro do vício em apostas é devastador. Este guia prático mostra como mapear dívidas, renegociar, retomar o controle e reconstruir sua vida financeira."
-date: "2026-09-01"
+title: >-
+  Como Reconstruir Suas Finanças Depois do Vício em Apostas: Um Guia Prático
+  Passo a Passo
+description: >-
+  O impacto financeiro do vício em apostas é devastador. Este guia prático
+  mostra como mapear dívidas, renegociar, retomar o controle e reconstruir
+  sua...
+date: '2026-09-01'
 ---
 
 # Como Reconstruir Suas Finanças Depois do Vício em Apostas: Um Guia Prático

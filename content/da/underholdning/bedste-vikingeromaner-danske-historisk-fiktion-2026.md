@@ -1,7 +1,9 @@
 ---
-title: "De Bedste Vikingeromaner og Dansk Historisk Fiktion i 2026"
-description: "Oplev de bedste vikingeromaner og dansk historisk fiktion i 2026. Fra Saxo Grammaticus til moderne fortaellinger om skjoldmoer, haevn og eksil — vikingernes verden som aldrig foer."
-date: "2026-11-14"
+title: De Bedste Vikingeromaner og Dansk Historisk Fiktion i 2026
+description: >-
+  Oplev de bedste vikingeromaner og dansk historisk fiktion i 2026. Fra Saxo
+  Grammaticus til moderne fortaellinger om skjoldmoer, haevn og eksil...
+date: '2026-11-14'
 ---
 
 # De Bedste Vikingeromaner og Dansk Historisk Fiktion i 2026

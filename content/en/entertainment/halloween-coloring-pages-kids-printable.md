@@ -1,7 +1,9 @@
 ---
-title: "Halloween Coloring Pages for Kids: Why Printable Beats Free Every Time"
-description: "Looking for Halloween coloring pages your kids will actually enjoy? Learn why printable coloring books outperform free online pages and how to pick the right ones for ages 3-7."
-date: "2026-10-01"
+title: 'Halloween Coloring Pages for Kids: Why Printable Beats Free Every Time'
+description: >-
+  Looking for Halloween coloring pages your kids will actually enjoy? Learn why
+  printable coloring books outperform free online pages and how to pick the...
+date: '2026-10-01'
 ---
 
 # Halloween Coloring Pages for Kids: Why Printable Beats Free Every Time

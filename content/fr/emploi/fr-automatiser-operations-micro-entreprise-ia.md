@@ -1,7 +1,9 @@
 ---
-title: "Automatiser les Operations de sa Micro-Entreprise avec l'IA"
-description: "Comment utiliser l'intelligence artificielle pour automatiser la gestion operationnelle de votre micro-entreprise. Administration, gestion de projet, productivite et scaling : workflows concrets pour solopreneurs."
-date: "2026-09-17"
+title: Automatiser les Operations de sa Micro-Entreprise avec l'IA
+description: >-
+  Comment utiliser l'intelligence artificielle pour automatiser la gestion
+  operationnelle de votre micro-entreprise. Administration, gestion de projet...
+date: '2026-09-17'
 ---
 
 # Automatiser les Opérations de sa Micro-Entreprise avec l'IA

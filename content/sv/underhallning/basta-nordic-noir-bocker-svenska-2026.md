@@ -1,7 +1,9 @@
 ---
-title: "Basta Nordic Noir-bockerna 2026: En guide till skandinavisk spanning"
-description: "Utforska de basta Nordic Noir-bockerna 2026 fran Sverige, Norge, Danmark och Island. Fran polisdeckare till psykologiska thrillers med tips for alla smaker."
-date: "2026-11-07"
+title: 'Basta Nordic Noir-bockerna 2026: En guide till skandinavisk spanning'
+description: >-
+  Utforska de basta Nordic Noir-bockerna 2026 fran Sverige, Norge, Danmark och
+  Island. Fran polisdeckare till psykologiska thrillers med tips for alla...
+date: '2026-11-07'
 ---
 
 # Bästa Nordic Noir-böckerna 2026: En guide till skandinavisk spänning

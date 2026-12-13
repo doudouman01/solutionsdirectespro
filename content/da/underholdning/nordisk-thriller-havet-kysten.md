@@ -1,7 +1,9 @@
 ---
-title: "Nordisk thriller: naar havet og kysten gemmer doedelige hemmeligheder"
-description: "De bedste nordiske thrillere bruger havet og kysten som mere end kulisse — de goer dem til medspillere i forbrydelsen. Opdag hvorfor kyst-thrillere er saa effektive og find din naeste spaendingsroman."
-date: "2026-09-07"
+title: 'Nordisk thriller: naar havet og kysten gemmer doedelige hemmeligheder'
+description: >-
+  De bedste nordiske thrillere bruger havet og kysten som mere end kulisse — de
+  goer dem til medspillere i forbrydelsen. Opdag hvorfor kyst-thrillere er...
+date: '2026-09-07'
 ---
 
 # Nordisk thriller: naar havet og kysten gemmer doedelige hemmeligheder

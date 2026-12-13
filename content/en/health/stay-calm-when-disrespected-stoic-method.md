@@ -1,7 +1,9 @@
 ---
-title: "How to Stay Calm When Someone Disrespects You: The Stoic Method"
-description: "Learn the exact Stoic technique for staying calm when someone disrespects you. A step-by-step method used by Marcus Aurelius, Seneca, and modern psychologists to turn provocations into power."
-date: "2026-11-27"
+title: 'How to Stay Calm When Someone Disrespects You: The Stoic Method'
+description: >-
+  Learn the exact Stoic technique for staying calm when someone disrespects you.
+  A step-by-step method used by Marcus Aurelius, Seneca, and modern...
+date: '2026-11-27'
 ---
 
 # How to Stay Calm When Someone Disrespects You: The Stoic Method

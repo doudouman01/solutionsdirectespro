@@ -1,7 +1,9 @@
 ---
-title: "Stoikismos: Praktikos Odigos gia tin Kathimerini Zoi"
-description: "Pos na efarmoseis ti stoiki filosofia stin kathimerini zoi sou -- apo tin proiní routina tou Markou Auriliou mechri 5 praktikes pou mporeis na xekiniseis simera."
-date: "2026-11-14"
+title: 'Stoikismos: Praktikos Odigos gia tin Kathimerini Zoi'
+description: >-
+  Pos na efarmoseis ti stoiki filosofia stin kathimerini zoi sou -- apo tin
+  proiní routina tou Markou Auriliou mechri 5 praktikes pou mporeis na...
+date: '2026-11-14'
 ---
 
 # Στωικισμός: Πρακτικός Οδηγός για την Καθημερινή Ζωή

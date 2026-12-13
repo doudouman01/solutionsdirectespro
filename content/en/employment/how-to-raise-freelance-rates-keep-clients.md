@@ -1,7 +1,9 @@
 ---
-title: "How to Raise Your Freelance Rates Without Losing Clients"
-description: "Practical guide to raising your freelance rates — when to do it, how to communicate it, scripts for the conversation, and how to handle pushback without backing down."
-date: "2026-11-05"
+title: How to Raise Your Freelance Rates Without Losing Clients
+description: >-
+  Practical guide to raising your freelance rates — when to do it, how to
+  communicate it, scripts for the conversation, and how to handle pushback...
+date: '2026-11-05'
 ---
 
 # How to Raise Your Freelance Rates Without Losing Clients

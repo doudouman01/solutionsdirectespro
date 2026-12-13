@@ -1,7 +1,11 @@
 ---
-title: "Psychiki Ygeia kai Mnimioniki Oxytita meta ta 60: Pos na Kratisete to Myalo sas Neo"
-description: "Praktikos odigos gia psychiki ygeia kai noitiki oxytita meta ta 60. Askiseis egkefalou, prolipsi anoias, antimetopisi katathilipsis kai symvoules gia energo myalo stin triti ilikia."
-date: "2026-11-14"
+title: >-
+  Psychiki Ygeia kai Mnimioniki Oxytita meta ta 60: Pos na Kratisete to Myalo
+  sas Neo
+description: >-
+  Praktikos odigos gia psychiki ygeia kai noitiki oxytita meta ta 60. Askiseis
+  egkefalou, prolipsi anoias, antimetopisi katathilipsis kai symvoules gia...
+date: '2026-11-14'
 ---
 
 # Ψυχική Υγεία και Μνημονική Οξύτητα μετά τα 60: Πώς να Κρατήσετε το Μυαλό σας Νέο

@@ -1,7 +1,11 @@
 ---
-title: "Dark Side of Persuasion: How Advertisers, Politicians, and Cults Use the 7 Laws Against You"
-description: "Learn how the 7 laws of influence are weaponized by advertisers, politicians, scammers, and cults — and the defense frameworks that make you immune. Includes the Speed Audit and Influence Audit."
-date: "2026-10-26"
+title: >-
+  Dark Side of Persuasion: How Advertisers, Politicians, and Cults Use the 7
+  Laws Against You
+description: >-
+  Learn how the 7 laws of influence are weaponized by advertisers, politicians,
+  scammers, and cults — and the defense frameworks that make you immune...
+date: '2026-10-26'
 ---
 
 # Dark Side of Persuasion: How Advertisers, Politicians, and Cults Use the 7 Laws Against You

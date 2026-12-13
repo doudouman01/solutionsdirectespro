@@ -1,7 +1,9 @@
 ---
-title: "Gothic Victorian Interior Design: A Guide to Haunted Elegance"
-description: "Master the art of Gothic Victorian interior design — from dark color palettes and ornate furniture to atmospheric lighting and haunted gallery walls that channel 19th-century elegance."
-date: "2026-10-01"
+title: 'Gothic Victorian Interior Design: A Guide to Haunted Elegance'
+description: >-
+  Master the art of Gothic Victorian interior design — from dark color palettes
+  and ornate furniture to atmospheric lighting and haunted gallery walls...
+date: '2026-10-01'
 ---
 
 # Gothic Victorian Interior Design: A Guide to Haunted Elegance

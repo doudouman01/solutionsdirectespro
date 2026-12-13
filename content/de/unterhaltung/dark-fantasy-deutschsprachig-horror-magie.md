@@ -1,7 +1,10 @@
 ---
-title: "Dark Fantasy deutschsprachig: Romane zwischen Horror und Magie"
-description: "Dark Fantasy verbindet das Beste aus Fantasy, Horror und psychologischem Thriller. Warum das Genre boomt, was die besten Buecher auszeichnet, und wie man seinen naechsten Favoriten findet."
-date: "2026-09-07"
+title: 'Dark Fantasy deutschsprachig: Romane zwischen Horror und Magie'
+description: >-
+  Dark Fantasy verbindet das Beste aus Fantasy, Horror und psychologischem
+  Thriller. Warum das Genre boomt, was die besten Buecher auszeichnet, und
+  wie...
+date: '2026-09-07'
 ---
 
 # Dark Fantasy deutschsprachig: Romane zwischen Horror und Magie

@@ -1,9 +1,11 @@
 ---
-title: "Sach hay vien tuong sieu nhien tieng Viet - Goi y doc 2026"
-description: "Kham pha nhung cuon sach vien tuong sieu nhien bang tieng Viet dang doc nhat 2026. Tu truyen ma kinh di den ky ao huyen bi -- tai sao van hoc sieu nhien tieng Viet dang bung no."
-date: "2026-11-14"
-category: "van-hoc"
-slug: "sach-hay-vien-tuong-sieu-nhien-tieng-viet"
+title: Sach hay vien tuong sieu nhien tieng Viet - Goi y doc 2026
+description: >-
+  Kham pha nhung cuon sach vien tuong sieu nhien bang tieng Viet dang doc nhat
+  2026. Tu truyen ma kinh di den ky ao huyen bi -- tai sao van hoc sieu...
+date: '2026-11-14'
+category: van-hoc
+slug: sach-hay-vien-tuong-sieu-nhien-tieng-viet
 ---
 
 # Sách Hay Viễn Tưởng Siêu Nhiên Tiếng Việt — Gợi Ý Đọc 2026

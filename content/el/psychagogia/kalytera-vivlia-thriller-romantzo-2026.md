@@ -1,7 +1,11 @@
 ---
-title: "Ta Kalytera Vivlia Thriller kai Romantzo gia to 2026 - Odigos Anagnosis sta Ellinika"
-description: "Anakalaypste ta kalytera vivlia thriller, romantzo kai mystiriou gia to 2026 sta ellinika. Apo skoteini psychologia mechri stoikismo, apo sinaistimata mechri peripeteia — o plirestaros odigos anagnosis."
-date: "2026-11-14"
+title: >-
+  Ta Kalytera Vivlia Thriller kai Romantzo gia to 2026 - Odigos Anagnosis sta
+  Ellinika
+description: >-
+  Anakalaypste ta kalytera vivlia thriller, romantzo kai mystiriou gia to 2026
+  sta ellinika. Apo skoteini psychologia mechri stoikismo, apo sinaistimata...
+date: '2026-11-14'
 ---
 
 # Τα Καλύτερα Βιβλία Thriller και Ρομάντζο για το 2026 — Οδηγός Ανάγνωσης στα Ελληνικά

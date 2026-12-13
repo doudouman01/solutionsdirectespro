@@ -1,7 +1,12 @@
 ---
-title: "Halloween ABC Activities for Preschoolers: How to Teach the Alphabet With Spooky Fun"
-description: "Creative Halloween-themed alphabet activities for preschoolers and kindergarteners. How to combine letter recognition, phonics practice, and Halloween excitement into engaging learning sessions at home or in the classroom."
-date: "2026-10-03"
+title: >-
+  Halloween ABC Activities for Preschoolers: How to Teach the Alphabet With
+  Spooky Fun
+description: >-
+  Creative Halloween-themed alphabet activities for preschoolers and
+  kindergarteners. How to combine letter recognition, phonics practice, and
+  Halloween...
+date: '2026-10-03'
 ---
 
 # Halloween ABC Activities for Preschoolers: How to Teach the Alphabet With Spooky Fun

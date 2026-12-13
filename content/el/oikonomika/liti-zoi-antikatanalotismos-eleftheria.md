@@ -1,7 +1,9 @@
 ---
-title: "Liti Zoi stin Ellada: O Anti-katanalotismos os Epilogi Eleftherias"
-description: "O antikatanalotismos stin Ellada den einai ftochia. Einai epilogi. Pos na ziseis apla, syneidita kai me axioprepia se mia koinonia pou se piezei na katanalonis."
-date: "2026-12-07"
+title: 'Liti Zoi stin Ellada: O Anti-katanalotismos os Epilogi Eleftherias'
+description: >-
+  O antikatanalotismos stin Ellada den einai ftochia. Einai epilogi. Pos na
+  ziseis apla, syneidita kai me axioprepia se mia koinonia pou se piezei na...
+date: '2026-12-07'
 ---
 
 # Λιτή Ζωή στην Ελλάδα: Ο Αντι-καταναλωτισμός ως Επιλογή Ελευθερίας

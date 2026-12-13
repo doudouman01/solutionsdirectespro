@@ -1,7 +1,11 @@
 ---
-title: "Apostas Online e Familia: Como o Vicio Destrói Relacoes e Como Reconstruir a Confianca"
-description: "O impacto oculto das apostas online nas familias brasileiras. Para quem aposta e para quem ama alguem que aposta: como enfrentar juntos e reconstruir o que foi quebrado."
-date: "2026-11-13"
+title: >-
+  Apostas Online e Familia: Como o Vicio Destrói Relacoes e Como Reconstruir a
+  Confianca
+description: >-
+  O impacto oculto das apostas online nas familias brasileiras. Para quem aposta
+  e para quem ama alguem que aposta: como enfrentar juntos e reconstruir o...
+date: '2026-11-13'
 ---
 
 # Apostas Online e Família: Como o Vício Destrói Relações e Como Reconstruir a Confiança

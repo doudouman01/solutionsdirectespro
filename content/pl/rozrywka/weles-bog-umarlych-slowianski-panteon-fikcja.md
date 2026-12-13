@@ -1,7 +1,11 @@
 ---
-title: "Weles — bog umarlych: najbardziej fascynujace bostwo slowianskie, o ktorym nigdy nie czytales"
-description: "Kim jest Weles? Bog zaswiatow, opiekun zmarlych, pan magii i podstepu. Odkryj najwazniejsze bostwo slowianskiego panteonu i ksiazki, ktore przywracaja go do zycia."
-date: "2026-11-14"
+title: >-
+  Weles — bog umarlych: najbardziej fascynujace bostwo slowianskie, o ktorym
+  nigdy nie czytales
+description: >-
+  Kim jest Weles? Bog zaswiatow, opiekun zmarlych, pan magii i podstepu. Odkryj
+  najwazniejsze bostwo slowianskiego panteonu i ksiazki, ktore przywracaja...
+date: '2026-11-14'
 ---
 
 # Weles — bóg umarłych: najbardziej fascynujące bóstwo słowiańskie, o którym nigdy nie czytałeś

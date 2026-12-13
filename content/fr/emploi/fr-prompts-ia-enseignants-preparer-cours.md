@@ -1,7 +1,10 @@
 ---
-title: "Prompts IA pour Enseignants : Preparer ses Cours Efficacement"
-description: "Exemples de prompts d'intelligence artificielle pour les enseignants. Preparation de cours, creation d'exercices differencies, evaluations et feedbacks : des prompts prets a l'emploi adaptes a chaque niveau scolaire."
-date: "2026-09-17"
+title: 'Prompts IA pour Enseignants : Preparer ses Cours Efficacement'
+description: >-
+  Exemples de prompts d'intelligence artificielle pour les enseignants.
+  Preparation de cours, creation d'exercices differencies, evaluations et
+  feedbacks...
+date: '2026-09-17'
 ---
 
 # Prompts IA pour Enseignants : Préparer ses Cours Efficacement

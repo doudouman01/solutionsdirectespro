@@ -1,7 +1,11 @@
 ---
-title: "How Stoic Philosophy Transforms Your Relationship with Anger: What Marcus Aurelius, Seneca, and Epictetus Knew"
-description: "The Stoics didn't suppress anger — they dismantled it at the judgment level. Modern psychology confirms their 2,000-year-old framework is more effective than conventional anger management."
-date: "2026-09-01"
+title: >-
+  How Stoic Philosophy Transforms Your Relationship with Anger: What Marcus
+  Aurelius, Seneca, and Epictetus Knew
+description: >-
+  The Stoics didn't suppress anger — they dismantled it at the judgment level.
+  Modern psychology confirms their 2,000-year-old framework is more...
+date: '2026-09-01'
 ---
 
 # How Stoic Philosophy Transforms Your Relationship with Anger

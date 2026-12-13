@@ -1,7 +1,11 @@
 ---
-title: "Cosmologia Mesoamericana en Novelas: Cuando los Dioses de Tenochtitlan Caminan por Calles Modernas"
-description: "Trece cielos, nueve inframundos y cinco soles: como la ficcion contemporanea esta devolviendo la vida a la cosmologia azteca y mesoamericana en novelas que se sienten mas reales que cualquier libro de historia."
-date: "2026-11-13"
+title: >-
+  Cosmologia Mesoamericana en Novelas: Cuando los Dioses de Tenochtitlan Caminan
+  por Calles Modernas
+description: >-
+  Trece cielos, nueve inframundos y cinco soles: como la ficcion contemporanea
+  esta devolviendo la vida a la cosmologia azteca y mesoamericana en novelas...
+date: '2026-11-13'
 ---
 
 # Cosmología Mesoamericana en Novelas: Cuando los Dioses de Tenochtitlán Caminan por Calles Modernas

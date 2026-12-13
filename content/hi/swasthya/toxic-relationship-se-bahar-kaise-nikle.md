@@ -1,7 +1,12 @@
 ---
-title: "Toxic Relationship Se Bahar Kaise Nikle: Bhartiya Mahilaon Ke Liye Vyavaharik Guide"
-description: "Toxic rishte ko pehchanne ke tarike, bahar nikalne ke practical steps, aur apni zindagi wapas paane ka complete guide — Bhartiya mahilaon ke liye likha gaya."
-date: "2026-11-13"
+title: >-
+  Toxic Relationship Se Bahar Kaise Nikle: Bhartiya Mahilaon Ke Liye Vyavaharik
+  Guide
+description: >-
+  Toxic rishte ko pehchanne ke tarike, bahar nikalne ke practical steps, aur
+  apni zindagi wapas paane ka complete guide — Bhartiya mahilaon ke liye
+  likha...
+date: '2026-11-13'
 ---
 
 # टॉक्सिक रिश्ते से बाहर कैसे निकलें: भारतीय महिलाओं के लिए व्यावहारिक गाइड

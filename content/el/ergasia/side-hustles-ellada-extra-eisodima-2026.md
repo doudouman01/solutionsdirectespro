@@ -1,7 +1,9 @@
 ---
-title: "Side Hustles stin Ellada 2026: Realistikoi Tropoi gia Extra Eisodima"
-description: "Praktikos odigos side hustles gia Ellines to 2026: freelancing, tutoring, tourismos, psifiakes dexiotites kai pathitiko eisodima -- me realistikes apodoseis kai forologikes symvoules."
-date: "2026-11-14"
+title: 'Side Hustles stin Ellada 2026: Realistikoi Tropoi gia Extra Eisodima'
+description: >-
+  Praktikos odigos side hustles gia Ellines to 2026: freelancing, tutoring,
+  tourismos, psifiakes dexiotites kai pathitiko eisodima -- me realistikes...
+date: '2026-11-14'
 ---
 
 # Side Hustles στην Ελλάδα 2026: Ρεαλιστικοί Τρόποι για Έξτρα Εισόδημα

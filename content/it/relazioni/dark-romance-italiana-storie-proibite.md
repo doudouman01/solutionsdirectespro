@@ -1,7 +1,9 @@
 ---
-title: "Dark romance italiana: perche le storie proibite ci conquistano"
-description: "La dark romance e il genere piu in crescita nella narrativa romantica. Scopri perche le storie con antiheroi moralmente ambigui e passione pericolosa attraggono milioni di lettori — e come trovare il tuo prossimo libro."
-date: "2026-09-07"
+title: 'Dark romance italiana: perche le storie proibite ci conquistano'
+description: >-
+  La dark romance e il genere piu in crescita nella narrativa romantica. Scopri
+  perche le storie con antiheroi moralmente ambigui e passione pericolosa...
+date: '2026-09-07'
 ---
 
 # Dark romance italiana: perche le storie proibite ci conquistano

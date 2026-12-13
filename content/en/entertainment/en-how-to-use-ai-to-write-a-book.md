@@ -1,7 +1,9 @@
 ---
-title: "How to Use AI to Write a Book: The Honest Guide for Authors in 2026"
-description: "AI can dramatically accelerate book production — but only if you use it correctly. Here is exactly where AI helps, where it fails, and the workflow that lets you go from idea to published book in days without sacrificing quality."
-date: "2026-09-10"
+title: 'How to Use AI to Write a Book: The Honest Guide for Authors in 2026'
+description: >-
+  AI can dramatically accelerate book production — but only if you use it
+  correctly. Here is exactly where AI helps, where it fails, and the workflow...
+date: '2026-09-10'
 ---
 
 # How to Use AI to Write a Book: The Honest Guide for Authors in 2026

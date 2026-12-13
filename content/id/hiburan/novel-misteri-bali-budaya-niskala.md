@@ -1,7 +1,9 @@
 ---
-title: "Novel Misteri Bali dan Budaya Niskala Terbaik 2026"
-description: "Jelajahi novel misteri dan supernatural berlatar Bali — dunia Niskala, penjaga gaib, dan rahsia pulau dewata. Rekomendasi bacaan terbaik untuk pencinta misteri budaya."
-date: "2026-10-27"
+title: Novel Misteri Bali dan Budaya Niskala Terbaik 2026
+description: >-
+  Jelajahi novel misteri dan supernatural berlatar Bali — dunia Niskala, penjaga
+  gaib, dan rahsia pulau dewata. Rekomendasi bacaan terbaik untuk pencinta...
+date: '2026-10-27'
 ---
 
 # Novel Misteri Bali dan Budaya Niskala: Panduan Lengkap Bacaan Supernatural Berlatar Pulau Dewata

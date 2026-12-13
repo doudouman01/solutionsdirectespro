@@ -1,7 +1,9 @@
 ---
-title: "AI for Nurses: Solving Documentation Overload and Burnout in 2026"
-description: "Nurses spend 35% of their shift on paperwork instead of patients. AI can cut that in half while staying HIPAA compliant. Here's how the best nurses are using it."
-date: "2026-11-29"
+title: 'AI for Nurses: Solving Documentation Overload and Burnout in 2026'
+description: >-
+  Nurses spend 35% of their shift on paperwork instead of patients. AI can cut
+  that in half while staying HIPAA compliant. Here's how the best nurses are...
+date: '2026-11-29'
 ---
 
 # AI for Nurses: Solving Documentation Overload and Burnout in 2026

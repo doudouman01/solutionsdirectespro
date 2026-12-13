@@ -1,7 +1,11 @@
 ---
-title: "How to Host a Christmas Cocktail Party: The Complete Planning Guide for an Unforgettable Holiday Evening"
-description: "Master every detail of hosting a Christmas cocktail party — from the 4-week planning timeline and drink menu design to glassware, bar setup, garnish stations, atmosphere, and food pairings for any party size."
-date: "2026-10-26"
+title: >-
+  How to Host a Christmas Cocktail Party: The Complete Planning Guide for an
+  Unforgettable Holiday Evening
+description: >-
+  Master every detail of hosting a Christmas cocktail party — from the 4-week
+  planning timeline and drink menu design to glassware, bar setup, garnish...
+date: '2026-10-26'
 ---
 
 # How to Host a Christmas Cocktail Party: The Complete Planning Guide for an Unforgettable Holiday Evening
@@ -417,8 +421,8 @@ The last impression is the one that stays. Make it warm, personal, and worth rem
 **Also read:**
 - [Christmas Cocktail Recipes: Warm, Cold & Mocktail Recipes for the Perfect Holiday](/articles/en/entertainment/christmas-cocktail-recipes-warm-cold-mocktails)
 - [20 Best Christmas Mocktail Recipes for a Festive Alcohol-Free Holiday](/articles/en/health/christmas-mocktail-recipes-alcohol-free-holiday)
-- [Warm Winter Cocktails: 15 Recipes That Turn Cold Nights Into Celebrations](/articles/en/relationships/warm-winter-cocktails-recipes-cold-nights)
-- [Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season](/articles/en/entertainment/signature-christmas-drinks-recipes-2026)
+- [Warm Winter Cocktails: 15 Recipes That Turn Cold Nights Into Celebrations](/articles/en/entertainment/warm-winter-cocktails-recipes-cold-nights)
+- [Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season](/articles/en/relationships/signature-christmas-drinks-recipes-2026)
 
 ---
 

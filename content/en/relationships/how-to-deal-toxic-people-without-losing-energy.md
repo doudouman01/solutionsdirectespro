@@ -1,7 +1,9 @@
 ---
-title: "How to Deal with Toxic People Without Losing Your Energy"
-description: "Toxic people drain you because you let them. Learn 5 evidence-based strategies to protect your energy, set boundaries, and stay calm around difficult people — without cutting everyone off."
-date: "2026-11-27"
+title: How to Deal with Toxic People Without Losing Your Energy
+description: >-
+  Toxic people drain you because you let them. Learn 5 evidence-based strategies
+  to protect your energy, set boundaries, and stay calm around difficult...
+date: '2026-11-27'
 ---
 
 # How to Deal with Toxic People Without Losing Your Energy

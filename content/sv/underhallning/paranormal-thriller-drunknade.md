@@ -1,7 +1,10 @@
 ---
-title: "Svensk paranormal thriller: naar de drunknade talar"
-description: "Den paranormala thrillern blandar verklig spaenning med oevernaturliga element. Upptaeck varfoer den svenska kusten aer den perfekta skadeplatsen och vilka boeacker som definierar genren."
-date: "2026-09-07"
+title: 'Svensk paranormal thriller: naar de drunknade talar'
+description: >-
+  Den paranormala thrillern blandar verklig spaenning med oevernaturliga
+  element. Upptaeck varfoer den svenska kusten aer den perfekta skadeplatsen
+  och...
+date: '2026-09-07'
 ---
 
 # Svensk paranormal thriller: naar de drunknade talar

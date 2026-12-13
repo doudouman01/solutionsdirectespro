@@ -1,7 +1,9 @@
 ---
-title: "How to Detect Lies Through Body Language: The Cluster Method Explained"
-description: "Learn how professionals actually detect deception — not through eye contact myths, but through the cluster method, cognitive load theory, and baseline analysis. Evidence-based lie detection techniques."
-date: "2026-10-26"
+title: 'How to Detect Lies Through Body Language: The Cluster Method Explained'
+description: >-
+  Learn how professionals actually detect deception — not through eye contact
+  myths, but through the cluster method, cognitive load theory, and baseline...
+date: '2026-10-26'
 ---
 
 # How to Detect Lies Through Body Language: The Cluster Method Explained

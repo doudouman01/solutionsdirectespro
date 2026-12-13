@@ -1,7 +1,11 @@
 ---
-title: "Executive Dysfunction at Work: Practical Strategies for Thriving in Your Career in 2026"
-description: "Discover actionable strategies for managing executive dysfunction at work, from environmental design and digital tools to workplace accommodations and sustainable routines."
-date: "2026-10-24"
+title: >-
+  Executive Dysfunction at Work: Practical Strategies for Thriving in Your
+  Career in 2026
+description: >-
+  Discover actionable strategies for managing executive dysfunction at work,
+  from environmental design and digital tools to workplace accommodations and...
+date: '2026-10-24'
 ---
 
 # Executive Dysfunction at Work: Practical Strategies for Thriving in Your Career in 2026

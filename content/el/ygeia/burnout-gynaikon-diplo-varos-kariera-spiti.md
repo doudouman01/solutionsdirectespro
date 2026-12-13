@@ -1,7 +1,9 @@
 ---
-title: "Burnout Gynaikon: To Diplo Varos Karieras kai Spitiou stin Ellada"
-description: "Giati oi Ellinides exantlountai perisotero: dipli vardeia, mental load, mitriki enochi kai stratigikes anakampsis. Odigos gia gynaikes pou den antechoun allo."
-date: "2026-11-14"
+title: 'Burnout Gynaikon: To Diplo Varos Karieras kai Spitiou stin Ellada'
+description: >-
+  Giati oi Ellinides exantlountai perisotero: dipli vardeia, mental load,
+  mitriki enochi kai stratigikes anakampsis. Odigos gia gynaikes pou den...
+date: '2026-11-14'
 ---
 
 # Burnout Γυναικών: Το Διπλό Βάρος Καριέρας και Σπιτιού στην Ελλάδα

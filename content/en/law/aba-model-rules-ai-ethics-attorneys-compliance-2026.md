@@ -1,7 +1,12 @@
 ---
-title: "ABA Model Rules and AI: The Complete Ethics Compliance Guide for Attorneys Using Artificial Intelligence in 2026"
-description: "How ABA Model Rules apply to AI use in legal practice. Covers competence (1.1), confidentiality (1.6), supervision (5.3), candor (3.3), communication (1.4), and state bar ethics opinions on AI. Practical compliance framework for law firms."
-date: "2026-11-24"
+title: >-
+  ABA Model Rules and AI: The Complete Ethics Compliance Guide for Attorneys
+  Using Artificial Intelligence in 2026
+description: >-
+  How ABA Model Rules apply to AI use in legal practice. Covers competence
+  (1.1), confidentiality (1.6), supervision (5.3), candor (3.3),
+  communication...
+date: '2026-11-24'
 ---
 
 # ABA Model Rules and AI: The Complete Ethics Compliance Guide for Attorneys Using Artificial Intelligence in 2026

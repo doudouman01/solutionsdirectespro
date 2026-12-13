@@ -1,7 +1,11 @@
 ---
-title: "Cerita Horor Kos-kosan Indonesia: Kenapa Tempat Tinggal Mahasiswa Jadi Latar Paling Menyeramkan"
-description: "Lorong sempit, kamar bekas penghuni yang hilang, suara-suara di malam hari — kos-kosan Indonesia menyimpan potensi horor yang unik dan sangat personal. Inilah mengapa cerita horor berlatar kos begitu menghantui."
-date: "2026-09-10"
+title: >-
+  Cerita Horor Kos-kosan Indonesia: Kenapa Tempat Tinggal Mahasiswa Jadi Latar
+  Paling Menyeramkan
+description: >-
+  Lorong sempit, kamar bekas penghuni yang hilang, suara-suara di malam hari —
+  kos-kosan Indonesia menyimpan potensi horor yang unik dan sangat personal...
+date: '2026-09-10'
 ---
 
 # Cerita Horor Kos-kosan Indonesia: Kenapa Tempat Tinggal Mahasiswa Jadi Latar Paling Menyeramkan

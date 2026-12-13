@@ -1,7 +1,9 @@
 ---
-title: "How to Write a Book Description That Sells: The Indie Author's Guide"
-description: "Your book description is the most important piece of sales copy you will ever write. Here is exactly how to structure it, what to include, what to cut, and how to turn browsers into buyers on Amazon."
-date: "2026-09-10"
+title: 'How to Write a Book Description That Sells: The Indie Author''s Guide'
+description: >-
+  Your book description is the most important piece of sales copy you will ever
+  write. Here is exactly how to structure it, what to include, what to cut...
+date: '2026-09-10'
 ---
 
 # How to Write a Book Description That Sells: The Indie Author's Guide

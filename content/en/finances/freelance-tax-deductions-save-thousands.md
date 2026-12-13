@@ -1,7 +1,9 @@
 ---
-title: "The Freelance Tax Deduction Checklist That Saves Thousands Every Year"
-description: "You are probably overpaying your taxes. Not because the rate is wrong but because you are missing deductions that the IRS allows and most freelancers never claim. This checklist fixes that."
-date: "2026-10-04"
+title: The Freelance Tax Deduction Checklist That Saves Thousands Every Year
+description: >-
+  You are probably overpaying your taxes. Not because the rate is wrong but
+  because you are missing deductions that the IRS allows and most freelancers...
+date: '2026-10-04'
 ---
 
 # The Freelance Tax Deduction Checklist That Saves Thousands Every Year

@@ -1,7 +1,9 @@
 ---
-title: "Dark romance de cartel en espanol: novelas que no te dejan dormir"
-description: "Buscas dark romance ambientado en el mundo de los carteles, escrito en espanol autentico? Descubre las novelas mas intensas del genero, con antiheroes peligrosos, secretos mortales y pasion sin filtros."
-date: "2026-09-07"
+title: 'Dark romance de cartel en espanol: novelas que no te dejan dormir'
+description: >-
+  Buscas dark romance ambientado en el mundo de los carteles, escrito en espanol
+  autentico? Descubre las novelas mas intensas del genero, con antiheroes...
+date: '2026-09-07'
 ---
 
 # Dark romance de cartel en espanol: novelas que no te dejan dormir

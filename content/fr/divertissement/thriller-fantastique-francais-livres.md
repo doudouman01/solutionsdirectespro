@@ -1,7 +1,12 @@
 ---
-title: "Thrillers Fantastiques en Francais : Les Romans qui Melent Suspense et Surnaturel"
-description: "Decouvrez les meilleurs thrillers fantastiques en francais : suspense haletant, elements surnaturels, conspirations occultes et sites sacres du monde entier."
-date: "2026-10-01"
+title: >-
+  Thrillers Fantastiques en Francais : Les Romans qui Melent Suspense et
+  Surnaturel
+description: >-
+  Decouvrez les meilleurs thrillers fantastiques en francais : suspense
+  haletant, elements surnaturels, conspirations occultes et sites sacres du
+  monde...
+date: '2026-10-01'
 ---
 
 # Thrillers Fantastiques en Francais : Les Romans qui Melent Suspense et Surnaturel

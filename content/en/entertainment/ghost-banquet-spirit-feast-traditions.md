@@ -1,7 +1,10 @@
 ---
-title: "Ghost Banquets and Spirit Feasts: The Tradition of Dining With the Dead"
-description: "From ancient Roman Parentalia to Victorian séance suppers and Día de los Muertos — explore the worldwide tradition of feasting with spirits and how it inspires gothic decor today."
-date: "2026-10-01"
+title: 'Ghost Banquets and Spirit Feasts: The Tradition of Dining With the Dead'
+description: >-
+  From ancient Roman Parentalia to Victorian séance suppers and Día de los
+  Muertos — explore the worldwide tradition of feasting with spirits and how
+  it...
+date: '2026-10-01'
 ---
 
 # Ghost Banquets and Spirit Feasts: The Tradition of Dining With the Dead

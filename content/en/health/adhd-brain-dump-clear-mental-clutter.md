@@ -1,7 +1,9 @@
 ---
-title: "Brain Dumping for ADHD: How to Clear Mental Clutter in 10 Minutes"
-description: "Learn the brain dump method — a simple system for emptying the racing thoughts in your ADHD brain onto paper, sorting them into action, and finally finding clarity."
-date: "2026-10-01"
+title: 'Brain Dumping for ADHD: How to Clear Mental Clutter in 10 Minutes'
+description: >-
+  Learn the brain dump method — a simple system for emptying the racing thoughts
+  in your ADHD brain onto paper, sorting them into action, and finally...
+date: '2026-10-01'
 ---
 
 # Brain Dumping for ADHD: How to Clear Mental Clutter in 10 Minutes

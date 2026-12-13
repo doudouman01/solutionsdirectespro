@@ -1,7 +1,11 @@
 ---
-title: "Enemies to Lovers: Las Mejores Novelas de Amor Prohibido que No Puedes Dejar de Leer"
-description: "Por que nos fascina el amor entre enemigos? Descubre las mejores novelas enemies-to-lovers en espanol, la psicologia detras del tropo y el romantasy inca que esta redefiniendo el amor prohibido."
-date: "2026-11-13"
+title: >-
+  Enemies to Lovers: Las Mejores Novelas de Amor Prohibido que No Puedes Dejar
+  de Leer
+description: >-
+  Por que nos fascina el amor entre enemigos? Descubre las mejores novelas
+  enemies-to-lovers en espanol, la psicologia detras del tropo y el romantasy...
+date: '2026-11-13'
 ---
 
 # Enemies to Lovers: Las Mejores Novelas de Amor Prohibido que No Puedes Dejar de Leer

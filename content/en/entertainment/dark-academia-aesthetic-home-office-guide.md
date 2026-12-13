@@ -1,7 +1,9 @@
 ---
-title: "Dark Academia Home Office: How to Design a Workspace That Inspires Deep Work"
-description: "Create a dark academia home office with bookshelves, warm wood, brass accents, and vintage touches. A complete design guide for a workspace that looks as good as it works."
-date: "2026-11-07"
+title: 'Dark Academia Home Office: How to Design a Workspace That Inspires Deep Work'
+description: >-
+  Create a dark academia home office with bookshelves, warm wood, brass accents,
+  and vintage touches. A complete design guide for a workspace that looks...
+date: '2026-11-07'
 ---
 
 # Dark Academia Home Office: How to Design a Workspace That Inspires Deep Work

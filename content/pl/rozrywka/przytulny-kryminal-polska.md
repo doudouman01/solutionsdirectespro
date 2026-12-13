@@ -1,7 +1,9 @@
 ---
-title: "Przytulny kryminal z Polski: zagadki, herbata i babcia, ktora nie odpuszcza"
-description: "Przytulny kryminal (cozy mystery) po polsku to gatunek, ktory laczy cieplo z zagadka. Odkryj dlaczego polskie miasteczka sa idealnym tlem dla kryminalu, ktory mozna czytac przy kawie."
-date: "2026-09-07"
+title: 'Przytulny kryminal z Polski: zagadki, herbata i babcia, ktora nie odpuszcza'
+description: >-
+  Przytulny kryminal (cozy mystery) po polsku to gatunek, ktory laczy cieplo z
+  zagadka. Odkryj dlaczego polskie miasteczka sa idealnym tlem dla...
+date: '2026-09-07'
 ---
 
 # Przytulny kryminal z Polski: zagadki, herbata i babcia, ktora nie odpuszcza

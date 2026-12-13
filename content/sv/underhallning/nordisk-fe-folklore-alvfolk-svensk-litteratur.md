@@ -1,7 +1,12 @@
 ---
-title: "Nordisk fe-folklore: alvfolk, nacken och den svenska fe-traditionen i litteraturen"
-description: "Fran alvor och troll till skogsra och vittror — upptack den nordiska fe-traditionen som ar morkare, vildare och farligare an du trodde. Och hur En skuld betald i manljus ger den nytt liv."
-date: "2026-11-13"
+title: >-
+  Nordisk fe-folklore: alvfolk, nacken och den svenska fe-traditionen i
+  litteraturen
+description: >-
+  Fran alvor och troll till skogsra och vittror — upptack den nordiska
+  fe-traditionen som ar morkare, vildare och farligare an du trodde. Och hur
+  En...
+date: '2026-11-13'
 ---
 
 # Nordisk fe-folklore: älvfolk, näcken och den svenska fe-traditionen i litteraturen

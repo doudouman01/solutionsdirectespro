@@ -1,7 +1,11 @@
 ---
-title: "Dining with the Dead: A History of Ghost Feasts, Spirit Suppers, and Modern Death Dinners"
-description: "Explore the fascinating history of dining with the dead, from ancient Roman feasts to Victorian seance suppers and modern death cafes sweeping cities worldwide."
-date: "2026-11-07"
+title: >-
+  Dining with the Dead: A History of Ghost Feasts, Spirit Suppers, and Modern
+  Death Dinners
+description: >-
+  Explore the fascinating history of dining with the dead, from ancient Roman
+  feasts to Victorian seance suppers and modern death cafes sweeping cities...
+date: '2026-11-07'
 ---
 
 # Dining with the Dead: A History of Ghost Feasts, Spirit Suppers, and Modern Death Dinners

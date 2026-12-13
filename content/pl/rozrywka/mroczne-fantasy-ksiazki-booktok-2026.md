@@ -1,7 +1,9 @@
 ---
-title: "Mroczne fantasy z BookToka — książki, o których wszyscy mówią w 2026"
-description: "Mroczne fantasy to najszybciej rosnący gatunek literacki na świecie, z 60% wzrostem sprzedaży od 2023 roku. Oto dlaczego gatunek podbija miliony czytelniczek, co mówi psychologia i jakie książki warto przeczytać."
-date: "2026-09-01"
+title: 'Mroczne fantasy z BookToka — książki, o których wszyscy mówią w 2026'
+description: >-
+  Mroczne fantasy to najszybciej rosnący gatunek literacki na świecie, z 60%
+  wzrostem sprzedaży od 2023 roku. Oto dlaczego gatunek podbija miliony...
+date: '2026-09-01'
 ---
 
 # Mroczne fantasy z BookToka — książki, o których wszyscy mówią w 2026

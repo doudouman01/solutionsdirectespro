@@ -1,7 +1,10 @@
 ---
-title: "Protagonistas Sem Poder na Fantasia: Por Que os Melhores Herois Nao Tem Magia"
-description: "Por que os protagonistas sem poderes magicos sao os mais fascinantes da fantasia? De Frodo a Kaz Brekker, descubra por que ser fraco e a maior forca — e o livro brasileiro que leva essa ideia ao extremo."
-date: "2026-11-13"
+title: 'Protagonistas Sem Poder na Fantasia: Por Que os Melhores Herois Nao Tem Magia'
+description: >-
+  Por que os protagonistas sem poderes magicos sao os mais fascinantes da
+  fantasia? De Frodo a Kaz Brekker, descubra por que ser fraco e a maior
+  forca...
+date: '2026-11-13'
 ---
 
 # Protagonistas Sem Poder na Fantasia: Por Que os Melhores Heróis Não Têm Magia

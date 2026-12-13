@@ -1,7 +1,11 @@
 ---
-title: "Romance oscuro entre una doctora y un heredero del cartel: el tropo que lo cambia todo"
-description: "El tropo de doctora y mafioso lleva el dark romance a otro nivel: ella salva vidas, el las destruye. Descubre por que esta dinamica genera las historias mas intensas del genero."
-date: "2026-09-07"
+title: >-
+  Romance oscuro entre una doctora y un heredero del cartel: el tropo que lo
+  cambia todo
+description: >-
+  El tropo de doctora y mafioso lleva el dark romance a otro nivel: ella salva
+  vidas, el las destruye. Descubre por que esta dinamica genera las...
+date: '2026-09-07'
 ---
 
 # Romance oscuro entre una doctora y un heredero del cartel: el tropo que lo cambia todo

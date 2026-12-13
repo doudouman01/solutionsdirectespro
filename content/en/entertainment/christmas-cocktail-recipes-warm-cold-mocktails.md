@@ -1,7 +1,11 @@
 ---
-title: "Christmas Cocktail Recipes: 25 Warm, Cold, and Mocktail Recipes for the Perfect Holiday Celebration"
-description: "The best Christmas cocktail recipes for 2026 — warm cocktails, cold cocktails, and premium mocktails with full ingredients, instructions, batch scaling tips, garnish ideas, and food pairings for every holiday gathering."
-date: "2026-10-26"
+title: >-
+  Christmas Cocktail Recipes: 25 Warm, Cold, and Mocktail Recipes for the
+  Perfect Holiday Celebration
+description: >-
+  The best Christmas cocktail recipes for 2026 — warm cocktails, cold cocktails,
+  and premium mocktails with full ingredients, instructions, batch scaling...
+date: '2026-10-26'
 ---
 
 # Christmas Cocktail Recipes: 25 Warm, Cold, and Mocktail Recipes for the Perfect Holiday Celebration
@@ -335,8 +339,8 @@ If you are buying one set of glasses for holiday entertaining, choose 12 coupes 
 **Also read:**
 - [20 Best Christmas Mocktail Recipes for a Festive Alcohol-Free Holiday](/articles/en/health/christmas-mocktail-recipes-alcohol-free-holiday)
 - [How to Host the Perfect Christmas Cocktail Party: Complete Planning Guide](/articles/en/luxury/christmas-cocktail-party-hosting-guide)
-- [Warm Winter Cocktails: 15 Recipes That Turn Cold Nights Into Celebrations](/articles/en/relationships/warm-winter-cocktails-recipes-cold-nights)
-- [Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season](/articles/en/entertainment/signature-christmas-drinks-recipes-2026)
+- [Warm Winter Cocktails: 15 Recipes That Turn Cold Nights Into Celebrations](/articles/en/entertainment/warm-winter-cocktails-recipes-cold-nights)
+- [Signature Christmas Drinks Recipes for a Festive 2026 Holiday Season](/articles/en/relationships/signature-christmas-drinks-recipes-2026)
 
 ---
 

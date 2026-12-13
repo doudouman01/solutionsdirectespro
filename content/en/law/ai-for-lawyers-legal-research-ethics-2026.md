@@ -1,7 +1,9 @@
 ---
-title: "AI for Lawyers: Legal Research, Ethics, and Technology in 2026"
-description: "AI is transforming legal practice — from research to contract review. Learn how lawyers are using AI tools while navigating ABA ethics rules and malpractice risks."
-date: "2026-11-29"
+title: 'AI for Lawyers: Legal Research, Ethics, and Technology in 2026'
+description: >-
+  AI is transforming legal practice — from research to contract review. Learn
+  how lawyers are using AI tools while navigating ABA ethics rules and...
+date: '2026-11-29'
 ---
 
 # AI for Lawyers: Legal Research, Ethics, and Technology in 2026

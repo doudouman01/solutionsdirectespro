@@ -1,7 +1,11 @@
 ---
-title: "Skoteini Triada: Narkissismos, Makiavelismos, Psychopatheia - Ti Einai kai Pos na Prostatefseis"
-description: "Ti einai i Skoteini Triada? Narkissismos, Makiavelismos kai Psychopatheia: ta charaktiristika, pos na anagnoriseis kathe typo kai pos na prostatefseis ton eafto sou."
-date: "2026-11-14"
+title: >-
+  Skoteini Triada: Narkissismos, Makiavelismos, Psychopatheia - Ti Einai kai Pos
+  na Prostatefseis
+description: >-
+  Ti einai i Skoteini Triada? Narkissismos, Makiavelismos kai Psychopatheia: ta
+  charaktiristika, pos na anagnoriseis kathe typo kai pos na prostatefseis...
+date: '2026-11-14'
 ---
 
 # Σκοτεινή Τριάδα: Ναρκισσισμός, Μακιαβελισμός, Ψυχοπάθεια — Τι Είναι και Πώς να Προστατευτείς

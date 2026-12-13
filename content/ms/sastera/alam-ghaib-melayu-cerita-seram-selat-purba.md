@@ -1,9 +1,22 @@
 ---
-title: "Alam Ghaib Melayu dalam Sastera: Mengapa Cerita Seram Bukan Sekadar Hiburan tetapi Cerminan Jiwa Kita"
-description: "Dari kisah pontianak kampung hingga novel thriller ghaib moden -- teroka mengapa tradisi supernatural Melayu lebih dalam daripada sekadar ketakutan dan bagaimana Pelabuhan Melaka menghidupkan semula warisan ini."
-date: "2026-11-14"
-category: "sastera"
-tags: ["alam ghaib Melayu", "cerita seram Melayu", "novel seram Malaysia", "hantu Melayu sastera", "pontianak", "penanggalan", "supernatural Melayu", "Pelabuhan Melaka"]
+title: >-
+  Alam Ghaib Melayu dalam Sastera: Mengapa Cerita Seram Bukan Sekadar Hiburan
+  tetapi Cerminan Jiwa Kita
+description: >-
+  Dari kisah pontianak kampung hingga novel thriller ghaib moden -- teroka
+  mengapa tradisi supernatural Melayu lebih dalam daripada sekadar ketakutan
+  dan...
+date: '2026-11-14'
+category: sastera
+tags:
+  - alam ghaib Melayu
+  - cerita seram Melayu
+  - novel seram Malaysia
+  - hantu Melayu sastera
+  - pontianak
+  - penanggalan
+  - supernatural Melayu
+  - Pelabuhan Melaka
 ---
 
 # Alam Ghaib Melayu dalam Sastera: Mengapa Cerita Seram Menyentuh Jiwa Kita Lebih Dalam daripada yang Kita Sangka

@@ -1,7 +1,9 @@
 ---
-title: "Basta Svenska Skrackromaner 2026: De Morkaste Bockerna Du Maste Lasa"
-description: "Upptack de basta svenska skrackromanerna 2026 -- fran gotisk kustskrack till folkskrack och overnaturlig thriller. En guide for dig som alskar mork svensk litteratur."
-date: "2026-11-13"
+title: 'Basta Svenska Skrackromaner 2026: De Morkaste Bockerna Du Maste Lasa'
+description: >-
+  Upptack de basta svenska skrackromanerna 2026 -- fran gotisk kustskrack till
+  folkskrack och overnaturlig thriller. En guide for dig som alskar mork...
+date: '2026-11-13'
 ---
 
 # Bästa Svenska Skräckromaner 2026: De Mörkaste Böckerna Du Måste Läsa

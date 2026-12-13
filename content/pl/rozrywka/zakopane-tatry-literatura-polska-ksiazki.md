@@ -1,7 +1,11 @@
 ---
-title: "Zakopane i Tatry w literaturze polskiej: dlaczego to miasto gorskie skrywa najwiecej tajemnic"
-description: "Zakopane to nie tylko narty i oscypki. W polskiej literaturze Tatry sa scena zbrodni, tajemnic i sekretow zakopanych pod podlogami pensjonatow. Odkryj ksiazki, ktore pokazuja drugie oblicze stolicy polskich gor."
-date: "2026-11-13"
+title: >-
+  Zakopane i Tatry w literaturze polskiej: dlaczego to miasto gorskie skrywa
+  najwiecej tajemnic
+description: >-
+  Zakopane to nie tylko narty i oscypki. W polskiej literaturze Tatry sa scena
+  zbrodni, tajemnic i sekretow zakopanych pod podlogami pensjonatow. Odkryj...
+date: '2026-11-13'
 ---
 
 # Zakopane i Tatry w literaturze polskiej: dlaczego to miasto górskie skrywa najwięcej tajemnic

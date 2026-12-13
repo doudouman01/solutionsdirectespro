@@ -1,7 +1,12 @@
 ---
-title: "Regime mediterraneen apres 40 ans : pourquoi c'est le meilleur choix pour les femmes"
-description: "Le regime mediterraneen est le seul mode alimentaire systematiquement recommande apres 40 ans par les chercheurs. Decouvrez pourquoi il bat tous les regimes pour les femmes en perimenopause et menopause."
-date: "2026-11-27"
+title: >-
+  Regime mediterraneen apres 40 ans : pourquoi c'est le meilleur choix pour les
+  femmes
+description: >-
+  Le regime mediterraneen est le seul mode alimentaire systematiquement
+  recommande apres 40 ans par les chercheurs. Decouvrez pourquoi il bat tous
+  les...
+date: '2026-11-27'
 ---
 
 # Régime méditerranéen après 40 ans : pourquoi c'est le meilleur choix pour les femmes

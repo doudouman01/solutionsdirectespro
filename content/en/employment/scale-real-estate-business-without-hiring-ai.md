@@ -1,7 +1,11 @@
 ---
-title: "How to Scale Your Real Estate Business Without Hiring — The AI Advantage for Solo Agents and Small Teams"
-description: "Stuck at 20 transactions a year because you can't afford to hire? Learn how AI gives solo real estate agents the output of a team without the overhead, management headaches, or payroll."
-date: "2026-11-14"
+title: >-
+  How to Scale Your Real Estate Business Without Hiring — The AI Advantage for
+  Solo Agents and Small Teams
+description: >-
+  Stuck at 20 transactions a year because you can't afford to hire? Learn how AI
+  gives solo real estate agents the output of a team without the overhead...
+date: '2026-11-14'
 ---
 
 # How to Scale Your Real Estate Business Without Hiring — The AI Advantage for Solo Agents and Small Teams

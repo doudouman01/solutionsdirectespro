@@ -1,7 +1,9 @@
 ---
-title: "How to Create Your First Digital Product in a Weekend: A Step-by-Step Sprint"
-description: "A practical weekend sprint to go from zero to a live digital product. Friday evening: validate. Saturday: build. Sunday: launch. No experience needed — just a weekend and a real plan."
-date: "2026-11-05"
+title: 'How to Create Your First Digital Product in a Weekend: A Step-by-Step Sprint'
+description: >-
+  A practical weekend sprint to go from zero to a live digital product. Friday
+  evening: validate. Saturday: build. Sunday: launch. No experience needed...
+date: '2026-11-05'
 ---
 
 # How to Create Your First Digital Product in a Weekend: A Step-by-Step Sprint

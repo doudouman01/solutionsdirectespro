@@ -1,7 +1,11 @@
 ---
-title: "What Causes Executive Dysfunction? A Complete Guide to Understanding Why Your Brain Gets Stuck"
-description: "Discover the real causes of executive dysfunction, from ADHD and depression to sleep deprivation and chronic stress, and learn what you can do to get unstuck."
-date: "2026-10-24"
+title: >-
+  What Causes Executive Dysfunction? A Complete Guide to Understanding Why Your
+  Brain Gets Stuck
+description: >-
+  Discover the real causes of executive dysfunction, from ADHD and depression to
+  sleep deprivation and chronic stress, and learn what you can do to get...
+date: '2026-10-24'
 ---
 
 # What Causes Executive Dysfunction? A Complete Guide to Understanding Why Your Brain Gets Stuck

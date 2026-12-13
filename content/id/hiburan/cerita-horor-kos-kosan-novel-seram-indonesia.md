@@ -1,7 +1,11 @@
 ---
-title: "Cerita Horor Kos-Kosan: Kenapa Tempat Kos Adalah Setting Paling Seram dalam Horor Indonesia"
-description: "Jutaan anak muda Indonesia tinggal di kos-kosan. Jutaan dari mereka punya cerita seram. Dari pintu kamar yang terbuka sendiri sampai penghuni sebelumnya yang menghilang tanpa jejak -- horor kos-kosan adalah horor paling nyata karena kita semua pernah merasakannya."
-date: "2026-11-14"
+title: >-
+  Cerita Horor Kos-Kosan: Kenapa Tempat Kos Adalah Setting Paling Seram dalam
+  Horor Indonesia
+description: >-
+  Jutaan anak muda Indonesia tinggal di kos-kosan. Jutaan dari mereka punya
+  cerita seram. Dari pintu kamar yang terbuka sendiri sampai penghuni...
+date: '2026-11-14'
 ---
 
 # Cerita Horor Kos-Kosan: Kenapa Tempat Kos Adalah Setting Paling Seram dalam Horor Indonesia

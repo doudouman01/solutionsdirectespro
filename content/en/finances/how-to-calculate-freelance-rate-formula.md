@@ -1,7 +1,9 @@
 ---
-title: "How to Calculate Your Freelance Rate (Without Guessing or Undercharging)"
-description: "Picking a number that feels right is not a pricing strategy. This step-by-step formula turns your expenses, goals, and market position into a freelance rate backed by real math."
-date: "2026-10-04"
+title: How to Calculate Your Freelance Rate (Without Guessing or Undercharging)
+description: >-
+  Picking a number that feels right is not a pricing strategy. This step-by-step
+  formula turns your expenses, goals, and market position into a freelance...
+date: '2026-10-04'
 ---
 
 # How to Calculate Your Freelance Rate (Without Guessing or Undercharging)

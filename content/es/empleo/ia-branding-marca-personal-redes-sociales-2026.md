@@ -1,7 +1,11 @@
 ---
-title: "IA para Branding y Marca Personal: Como Construir tu Presencia Digital con Inteligencia Artificial"
-description: "Guia practica para construir una marca personal o empresarial con IA. Covers identidad de marca, storytelling, redes sociales, contenido de liderazgo de pensamiento, diseno visual y reputacion online."
-date: "2026-11-24"
+title: >-
+  IA para Branding y Marca Personal: Como Construir tu Presencia Digital con
+  Inteligencia Artificial
+description: >-
+  Guia practica para construir una marca personal o empresarial con IA. Covers
+  identidad de marca, storytelling, redes sociales, contenido de liderazgo...
+date: '2026-11-24'
 ---
 
 # IA para Branding y Marca Personal: Como Construir tu Presencia Digital con Inteligencia Artificial

@@ -1,7 +1,11 @@
 ---
-title: "Dopamine Menu for ADHD: A Step-by-Step Guide to Building Your Personal Dopamenu in 2026"
-description: "Learn how to build a dopamine menu tailored to your ADHD brain. This step-by-step guide covers the four categories, real-world examples, and science-backed strategies to beat understimulation and decision fatigue."
-date: "2026-10-24"
+title: >-
+  Dopamine Menu for ADHD: A Step-by-Step Guide to Building Your Personal
+  Dopamenu in 2026
+description: >-
+  Learn how to build a dopamine menu tailored to your ADHD brain. This
+  step-by-step guide covers the four categories, real-world examples, and...
+date: '2026-10-24'
 ---
 
 # Dopamine Menu for ADHD: A Step-by-Step Guide to Building Your Personal Dopamenu in 2026

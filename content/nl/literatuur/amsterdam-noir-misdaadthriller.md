@@ -1,7 +1,11 @@
 ---
-title: "Amsterdam Noir: waarom de grachtenstad het perfecte decor is voor misdaadfictie"
-description: "De Nederlandse thrillerliteratuur is met 30 % gegroeid sinds 2020. Hier lees je waarom Amsterdam uniek is als misdaadsetting, wat het genre drijft, en welke boeken je aandacht verdienen in 2026."
-date: "2026-09-01"
+title: >-
+  Amsterdam Noir: waarom de grachtenstad het perfecte decor is voor
+  misdaadfictie
+description: >-
+  De Nederlandse thrillerliteratuur is met 30 % gegroeid sinds 2020. Hier lees
+  je waarom Amsterdam uniek is als misdaadsetting, wat het genre drijft, en...
+date: '2026-09-01'
 ---
 
 # Amsterdam Noir: waarom de grachtenstad het perfecte decor is voor misdaadfictie

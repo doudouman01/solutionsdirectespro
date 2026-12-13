@@ -1,7 +1,9 @@
 ---
-title: "Why So Many Men Feel Lost (And What to Do About It)"
-description: "1 in 10 men experience depression, men account for 75% of suicides in the U.S., and most never seek help. Here's the psychology behind why men feel lost and 6 steps to rebuild."
-date: "2026-08-31"
+title: Why So Many Men Feel Lost (And What to Do About It)
+description: >-
+  1 in 10 men experience depression, men account for 75% of suicides in the
+  U.S., and most never seek help. Here's the psychology behind why men feel...
+date: '2026-08-31'
 ---
 
 # Why So Many Men Feel Lost (And What to Do About It)

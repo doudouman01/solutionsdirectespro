@@ -1,7 +1,11 @@
 ---
-title: "The 7 Laws of Machiavelli: How to Reclaim Silent Power in a World That Rewards Reaction"
-description: "Discover the 7 Laws of Machiavelli for silent power — Silence, Opacity, Strategic Indifference, The Cold Mirror, Observation, Timing, and Presence. Each law explained with its historical roots, modern neuroscience validation, real-world applications, and practical exercises."
-date: "2026-10-26"
+title: >-
+  The 7 Laws of Machiavelli: How to Reclaim Silent Power in a World That Rewards
+  Reaction
+description: >-
+  Discover the 7 Laws of Machiavelli for silent power — Silence, Opacity,
+  Strategic Indifference, The Cold Mirror, Observation, Timing, and Presence...
+date: '2026-10-26'
 ---
 
 # The 7 Laws of Machiavelli: How to Reclaim Silent Power in a World That Rewards Reaction

@@ -1,7 +1,10 @@
 ---
-title: "Nordic Noir: Miksi pohjoinen pimeys kiehtoo lukijoita maailmanlaajuisesti"
-description: "Nordic noir on valloittanut maailman. Mika tekee pohjoismaisesta rikoskirjallisuudesta niin vetovoimaista? Ja miten suomalainen nordic noir eroaa ruotsalaisesta ja norjalaisesta?"
-date: "2026-11-13"
+title: 'Nordic Noir: Miksi pohjoinen pimeys kiehtoo lukijoita maailmanlaajuisesti'
+description: >-
+  Nordic noir on valloittanut maailman. Mika tekee pohjoismaisesta
+  rikoskirjallisuudesta niin vetovoimaista? Ja miten suomalainen nordic noir
+  eroaa...
+date: '2026-11-13'
 ---
 
 # Nordic Noir: Miksi pohjoinen pimeys kiehtoo lukijoita maailmanlaajuisesti

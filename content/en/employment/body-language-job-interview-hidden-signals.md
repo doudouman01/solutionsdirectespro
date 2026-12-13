@@ -1,7 +1,11 @@
 ---
-title: "Body Language in Job Interviews: 15 Hidden Signals That Reveal What They Really Think"
-description: "Decode the nonverbal signals interviewers send — and learn to control your own. 15 science-backed body language cues that predict interview outcomes before the decision is made."
-date: "2026-10-26"
+title: >-
+  Body Language in Job Interviews: 15 Hidden Signals That Reveal What They
+  Really Think
+description: >-
+  Decode the nonverbal signals interviewers send — and learn to control your
+  own. 15 science-backed body language cues that predict interview outcomes...
+date: '2026-10-26'
 ---
 
 # Body Language in Job Interviews: 15 Hidden Signals That Reveal What They Really Think

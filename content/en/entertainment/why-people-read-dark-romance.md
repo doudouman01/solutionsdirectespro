@@ -1,7 +1,9 @@
 ---
-title: "Why Do People Read Dark Romance? The Psychology Behind the Genre"
-description: "Dark romance is one of the fastest-growing book genres. Here's why millions of readers are drawn to morally complex love stories with danger, power, and forbidden desire."
-date: "2026-09-02"
+title: Why Do People Read Dark Romance? The Psychology Behind the Genre
+description: >-
+  Dark romance is one of the fastest-growing book genres. Here's why millions of
+  readers are drawn to morally complex love stories with danger, power...
+date: '2026-09-02'
 ---
 
 # Why Do People Read Dark Romance? The Psychology Behind the Genre

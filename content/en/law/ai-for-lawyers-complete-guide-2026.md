@@ -1,7 +1,9 @@
 ---
-title: "AI for Lawyers: The Complete Guide to Transforming Your Legal Practice in 2026"
-description: "How attorneys are using artificial intelligence for legal research, contract drafting, e-discovery, litigation preparation, and client management. The definitive 2026 guide with prompts, workflows, ethics compliance, and the CREA Method."
-date: "2026-11-24"
+title: 'AI for Lawyers: The Complete Guide to Transforming Your Legal Practice in 2026'
+description: >-
+  How attorneys are using artificial intelligence for legal research, contract
+  drafting, e-discovery, litigation preparation, and client management. The...
+date: '2026-11-24'
 ---
 
 # AI for Lawyers: The Complete Guide to Transforming Your Legal Practice in 2026

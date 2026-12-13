@@ -1,7 +1,11 @@
 ---
-title: "How to Write Job Descriptions That Attract Top Talent — With AI: Templates, Examples, and the Science Behind High-Converting Postings"
-description: "Why most job descriptions repel top candidates and how to fix them with AI. Covers inclusive language, SEO optimization, compliance, conversion psychology, and templates for every role type."
-date: "2026-11-24"
+title: >-
+  How to Write Job Descriptions That Attract Top Talent — With AI: Templates,
+  Examples, and the Science Behind High-Converting Postings
+description: >-
+  Why most job descriptions repel top candidates and how to fix them with AI.
+  Covers inclusive language, SEO optimization, compliance, conversion...
+date: '2026-11-24'
 ---
 
 # How to Write Job Descriptions That Attract Top Talent — With AI: Templates, Examples, and the Science Behind High-Converting Postings

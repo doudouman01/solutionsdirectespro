@@ -1,7 +1,9 @@
 ---
-title: "Where to Read Paranormal Romance for Free in 2026"
-description: "The complete guide to finding free and affordable paranormal romance books — Kindle Unlimited, library apps, BookBub, Wattpad, and more. Read more, spend less."
-date: "2026-11-05"
+title: Where to Read Paranormal Romance for Free in 2026
+description: >-
+  The complete guide to finding free and affordable paranormal romance books —
+  Kindle Unlimited, library apps, BookBub, Wattpad, and more. Read more...
+date: '2026-11-05'
 ---
 
 # Where to Read Paranormal Romance for Free in 2026

@@ -1,7 +1,12 @@
 ---
-title: "Medication Safety and AI: How Nurses Prevent Errors, Catch Interactions, and Protect Patients"
-description: "How AI tools enhance medication safety in nursing practice — covering interaction checking, high-alert medication protocols, polypharmacy management, patient counseling, and building a culture of safety. Includes HIPAA-compliant workflows."
-date: "2026-11-24"
+title: >-
+  Medication Safety and AI: How Nurses Prevent Errors, Catch Interactions, and
+  Protect Patients
+description: >-
+  How AI tools enhance medication safety in nursing practice — covering
+  interaction checking, high-alert medication protocols, polypharmacy
+  management...
+date: '2026-11-24'
 ---
 
 # Medication Safety and AI: How Nurses Prevent Errors, Catch Interactions, and Protect Patients

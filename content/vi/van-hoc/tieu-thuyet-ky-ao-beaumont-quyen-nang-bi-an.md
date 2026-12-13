@@ -1,9 +1,11 @@
 ---
-title: "Tieu thuyet ky ao Beaumont - Quyen nang bi an va thi tran day bi mat"
-description: "Kham pha Beaumont -- thi tran nho bi an noi nhung nguoi binh thuong thuc tinh voi quyen nang sieu nhien. Mot tieu thuyet ky ao hap dan ve the gioi an dau duoi ve binh yen."
-date: "2026-11-14"
-category: "van-hoc"
-slug: "tieu-thuyet-ky-ao-beaumont-quyen-nang-bi-an"
+title: Tieu thuyet ky ao Beaumont - Quyen nang bi an va thi tran day bi mat
+description: >-
+  Kham pha Beaumont -- thi tran nho bi an noi nhung nguoi binh thuong thuc tinh
+  voi quyen nang sieu nhien. Mot tieu thuyet ky ao hap dan ve the gioi an...
+date: '2026-11-14'
+category: van-hoc
+slug: tieu-thuyet-ky-ao-beaumont-quyen-nang-bi-an
 ---
 
 # Tiểu Thuyết Kỳ Ảo Beaumont — Quyền Năng Bí Ẩn và Thị Trấn Đầy Bí Mật

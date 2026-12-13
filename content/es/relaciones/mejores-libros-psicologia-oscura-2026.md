@@ -1,7 +1,10 @@
 ---
-title: "Mejores libros de psicologia oscura 2026: 10 libros para aprender a defenderte"
-description: "El ranking definitivo de los mejores libros de psicologia oscura y manipulacion en 2026. Deteccion, persuasion, defensa emocional — los libros que realmente valen la pena."
-date: "2026-11-21"
+title: 'Mejores libros de psicologia oscura 2026: 10 libros para aprender a defenderte'
+description: >-
+  El ranking definitivo de los mejores libros de psicologia oscura y
+  manipulacion en 2026. Deteccion, persuasion, defensa emocional — los libros
+  que...
+date: '2026-11-21'
 ---
 
 # Mejores libros de psicologia oscura 2026: 10 libros para aprender a defenderte

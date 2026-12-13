@@ -1,7 +1,9 @@
 ---
-title: "Real Estate Email Templates: 10 AI-Powered Scripts That Convert in 2026"
-description: "Stop writing emails from scratch. These 10 real estate email templates — with AI prompts to customize each one — cover every stage of the client lifecycle, from first contact to closing day."
-date: "2026-11-27"
+title: 'Real Estate Email Templates: 10 AI-Powered Scripts That Convert in 2026'
+description: >-
+  Stop writing emails from scratch. These 10 real estate email templates — with
+  AI prompts to customize each one — cover every stage of the client...
+date: '2026-11-27'
 ---
 
 # Real Estate Email Templates: 10 AI-Powered Scripts That Convert in 2026

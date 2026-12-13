@@ -1,7 +1,9 @@
 ---
-title: "The 30-Day Digital Product Launch Plan That Actually Works"
-description: "Most digital product launches fail because creators wing it. A structured 30-day plan breaks the launch into daily tasks so nothing gets missed and momentum builds on schedule."
-date: "2026-10-04"
+title: The 30-Day Digital Product Launch Plan That Actually Works
+description: >-
+  Most digital product launches fail because creators wing it. A structured
+  30-day plan breaks the launch into daily tasks so nothing gets missed and...
+date: '2026-10-04'
 ---
 
 # The 30-Day Digital Product Launch Plan That Actually Works

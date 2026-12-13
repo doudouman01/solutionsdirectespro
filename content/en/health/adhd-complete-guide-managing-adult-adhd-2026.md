@@ -1,7 +1,9 @@
 ---
-title: "ADHD in Adults: The Complete Guide to Managing Your Brain in 2026"
-description: "The definitive guide to managing adult ADHD in 2026. Practical systems for task initiation, dopamine management, meal planning, budgeting, cleaning, and time management — built for neurodivergent brains."
-date: "2026-11-21"
+title: 'ADHD in Adults: The Complete Guide to Managing Your Brain in 2026'
+description: >-
+  The definitive guide to managing adult ADHD in 2026. Practical systems for
+  task initiation, dopamine management, meal planning, budgeting, cleaning...
+date: '2026-11-21'
 ---
 
 # ADHD in Adults: The Complete Guide to Managing Your Brain in 2026

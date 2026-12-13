@@ -1,7 +1,10 @@
 ---
-title: "Dark Academia Home Styling: Turn Your Space Into an Old-World Study"
-description: "Bring the dark academia aesthetic home — from moody wall art and antique-inspired decor to book-filled shelves and atmospheric lighting. A complete guide to scholarly gothic style."
-date: "2026-10-01"
+title: 'Dark Academia Home Styling: Turn Your Space Into an Old-World Study'
+description: >-
+  Bring the dark academia aesthetic home — from moody wall art and
+  antique-inspired decor to book-filled shelves and atmospheric lighting. A
+  complete...
+date: '2026-10-01'
 ---
 
 # Dark Academia Home Styling: Turn Your Space Into an Old-World Study

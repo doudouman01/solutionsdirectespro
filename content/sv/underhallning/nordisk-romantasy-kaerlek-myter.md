@@ -1,7 +1,9 @@
 ---
-title: "Nordisk romantasy: kaerlek, myter och magi i det gamla Norden"
-description: "Romantasy med nordiska roetter aer en av de snabbast vaexande genrerna. Upptaeck varfoer nordisk mytologi och romantik skapar en oemotstaaendlig kombination."
-date: "2026-09-07"
+title: 'Nordisk romantasy: kaerlek, myter och magi i det gamla Norden'
+description: >-
+  Romantasy med nordiska roetter aer en av de snabbast vaexande genrerna.
+  Upptaeck varfoer nordisk mytologi och romantik skapar en oemotstaaendlig...
+date: '2026-09-07'
 ---
 
 # Nordisk romantasy: kaerlek, myter och magi i det gamla Norden

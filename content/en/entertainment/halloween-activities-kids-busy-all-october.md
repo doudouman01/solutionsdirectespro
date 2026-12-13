@@ -1,7 +1,11 @@
 ---
-title: "Halloween Activities to Keep Kids Busy All October: How 260 Pages of Coloring Covers the Whole Month"
-description: "How to use a large collection of Halloween coloring pages to keep kids ages 3-7 engaged every day of October. Strategies for daily routines, rainy day entertainment, classroom planning, and screen-free activity across the full Halloween season."
-date: "2026-10-03"
+title: >-
+  Halloween Activities to Keep Kids Busy All October: How 260 Pages of Coloring
+  Covers the Whole Month
+description: >-
+  How to use a large collection of Halloween coloring pages to keep kids ages
+  3-7 engaged every day of October. Strategies for daily routines, rainy day...
+date: '2026-10-03'
 ---
 
 # Halloween Activities to Keep Kids Busy All October: How 260 Pages of Coloring Covers the Whole Month

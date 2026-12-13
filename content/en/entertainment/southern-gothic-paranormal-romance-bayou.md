@@ -1,7 +1,12 @@
 ---
-title: "Southern Gothic Paranormal Romance: Why Readers Can't Get Enough of Bayou Magic and Dark Family Secrets"
-description: "Southern Gothic paranormal romance blends atmospheric bayou settings, generational curses, and forbidden love. Here's why this subgenre is captivating readers in 2026."
-date: "2026-09-02"
+title: >-
+  Southern Gothic Paranormal Romance: Why Readers Can't Get Enough of Bayou
+  Magic and Dark Family Secrets
+description: >-
+  Southern Gothic paranormal romance blends atmospheric bayou settings,
+  generational curses, and forbidden love. Here's why this subgenre is
+  captivating...
+date: '2026-09-02'
 ---
 
 # Southern Gothic Paranormal Romance: Why Readers Can't Get Enough of Bayou Magic and Dark Family Secrets

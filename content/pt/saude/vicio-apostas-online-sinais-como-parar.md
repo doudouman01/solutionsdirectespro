@@ -1,7 +1,9 @@
 ---
-title: "Vicio em Apostas Online: 10 Sinais de Alerta e Como Parar Antes que Seja Tarde"
-description: "Descubra os sinais de dependencia em apostas online, entenda os mecanismos psicologicos por tras do vicio e saiba quando e hora de buscar ajuda. Guia completo com base em neurociencia e experiencia real."
-date: "2026-11-13"
+title: 'Vicio em Apostas Online: 10 Sinais de Alerta e Como Parar Antes que Seja Tarde'
+description: >-
+  Descubra os sinais de dependencia em apostas online, entenda os mecanismos
+  psicologicos por tras do vicio e saiba quando e hora de buscar ajuda. Guia...
+date: '2026-11-13'
 ---
 
 # Vício em Apostas Online: 10 Sinais de Alerta e Como Parar Antes que Seja Tarde

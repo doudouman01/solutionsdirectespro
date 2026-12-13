@@ -1,7 +1,11 @@
 ---
-title: "Real Estate Social Media Content Strategy with AI: How to Generate a Month of Content in One Afternoon"
-description: "Most real estate agents waste hours on social media with zero results. Learn how AI can transform your content strategy — from Instagram Reels and TikTok to LinkedIn authority posts — and generate a full month of engaging content in a single afternoon."
-date: "2026-11-14"
+title: >-
+  Real Estate Social Media Content Strategy with AI: How to Generate a Month of
+  Content in One Afternoon
+description: >-
+  Most real estate agents waste hours on social media with zero results. Learn
+  how AI can transform your content strategy — from Instagram Reels and...
+date: '2026-11-14'
 ---
 
 # Real Estate Social Media Content Strategy with AI: How to Generate a Month of Content in One Afternoon

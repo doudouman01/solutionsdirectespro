@@ -1,7 +1,12 @@
 ---
-title: "Como crear contenido de marketing con IA: Guia practica para redes sociales, blog y SEO en 2026"
-description: "Guia paso a paso para crear contenido de marketing con inteligencia artificial. Covers blogs, Instagram, LinkedIn, TikTok, SEO, calendarios editoriales y produccion a escala. Para profesionales del marketing hispanohablante."
-date: "2026-11-24"
+title: >-
+  Como crear contenido de marketing con IA: Guia practica para redes sociales,
+  blog y SEO en 2026
+description: >-
+  Guia paso a paso para crear contenido de marketing con inteligencia
+  artificial. Covers blogs, Instagram, LinkedIn, TikTok, SEO, calendarios
+  editoriales...
+date: '2026-11-24'
 ---
 
 # Como crear contenido de marketing con IA: Guia practica para redes sociales, blog y SEO en 2026

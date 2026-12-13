@@ -1,7 +1,9 @@
 ---
-title: "Folk Horror: Kun muinaiset uskomukset muuttuvat nykyajan painajaisiksi"
-description: "Mita on folk horror ja miksi pohjoismaiset kansanuskot tarjoavat genren pelottavimmat tarinat? Haltijat, metsanpeitto ja kansanperinne kauhukirjallisuudessa."
-date: "2026-11-14"
+title: 'Folk Horror: Kun muinaiset uskomukset muuttuvat nykyajan painajaisiksi'
+description: >-
+  Mita on folk horror ja miksi pohjoismaiset kansanuskot tarjoavat genren
+  pelottavimmat tarinat? Haltijat, metsanpeitto ja kansanperinne...
+date: '2026-11-14'
 ---
 
 # Folk Horror: Kun muinaiset uskomukset muuttuvat nykyajan painajaisiksi

@@ -1,7 +1,11 @@
 ---
-title: "Automatiser les Missions Comptables avec l'IA : Saisie, Cloture et Declarations"
-description: "Comment utiliser l'intelligence artificielle pour accelerer les missions comptables courantes. Saisie comptable, revision des comptes, cloture annuelle, declarations fiscales et paie : workflows concrets pour cabinets et services comptables."
-date: "2026-09-17"
+title: >-
+  Automatiser les Missions Comptables avec l'IA : Saisie, Cloture et
+  Declarations
+description: >-
+  Comment utiliser l'intelligence artificielle pour accelerer les missions
+  comptables courantes. Saisie comptable, revision des comptes, cloture...
+date: '2026-09-17'
 ---
 
 # Automatiser les Missions Comptables avec l'IA : Saisie, Clôture et Déclarations

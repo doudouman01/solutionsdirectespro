@@ -1,7 +1,10 @@
 ---
-title: "10 Weight Loss Myths Women Over 40 Should Stop Believing in 2026"
-description: "Still counting calories and doing endless cardio? These 10 myths are sabotaging your weight loss after 40. Discover what science actually says about metabolism, hormones, and fat loss for women."
-date: "2026-11-27"
+title: 10 Weight Loss Myths Women Over 40 Should Stop Believing in 2026
+description: >-
+  Still counting calories and doing endless cardio? These 10 myths are
+  sabotaging your weight loss after 40. Discover what science actually says
+  about...
+date: '2026-11-27'
 ---
 
 # 10 Weight Loss Myths Women Over 40 Should Stop Believing in 2026

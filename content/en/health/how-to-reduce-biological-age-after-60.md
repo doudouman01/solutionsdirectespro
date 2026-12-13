@@ -1,7 +1,9 @@
 ---
-title: "How to Reduce Your Biological Age After 60: What Science Actually Says"
-description: "Your biological age can be years younger than your chronological age. Research from Harvard, Stanford, and the Blue Zones reveals exactly how to close the gap after 60."
-date: "2026-09-01"
+title: 'How to Reduce Your Biological Age After 60: What Science Actually Says'
+description: >-
+  Your biological age can be years younger than your chronological age. Research
+  from Harvard, Stanford, and the Blue Zones reveals exactly how to close...
+date: '2026-09-01'
 ---
 
 # How to Reduce Your Biological Age After 60: What Science Actually Says

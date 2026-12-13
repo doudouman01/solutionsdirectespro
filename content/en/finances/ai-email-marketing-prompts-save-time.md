@@ -1,7 +1,9 @@
 ---
-title: "AI Prompts for Email Marketing That Save You Hours Every Week"
-description: "Writing marketing emails drains your schedule. These AI prompting strategies help you craft welcome sequences, launch campaigns, and newsletters in a fraction of the time."
-date: "2026-10-04"
+title: AI Prompts for Email Marketing That Save You Hours Every Week
+description: >-
+  Writing marketing emails drains your schedule. These AI prompting strategies
+  help you craft welcome sequences, launch campaigns, and newsletters in a...
+date: '2026-10-04'
 ---
 
 # AI Prompts for Email Marketing That Save You Hours Every Week

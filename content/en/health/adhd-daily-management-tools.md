@@ -1,7 +1,9 @@
 ---
-title: "ADHD in Adults: Daily Management Tools That Make Life Easier"
-description: "Practical daily management tools for adults with ADHD — from morning launch routines to evening shutdowns. Build structure that flexes with your brain instead of breaking against it."
-date: "2026-10-01"
+title: 'ADHD in Adults: Daily Management Tools That Make Life Easier'
+description: >-
+  Practical daily management tools for adults with ADHD — from morning launch
+  routines to evening shutdowns. Build structure that flexes with your brain...
+date: '2026-10-01'
 ---
 
 # ADHD in Adults: Daily Management Tools That Make Life Easier

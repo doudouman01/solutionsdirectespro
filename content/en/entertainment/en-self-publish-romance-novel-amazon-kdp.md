@@ -1,7 +1,11 @@
 ---
-title: "How to Self-Publish a Romance Novel on Amazon KDP: The Complete Step-by-Step Guide"
-description: "From manuscript to money — a complete walkthrough of publishing your romance novel on Amazon KDP, covering formatting, covers, keywords, pricing, KDP Select, and the launch strategies that drive first-week sales."
-date: "2026-09-10"
+title: >-
+  How to Self-Publish a Romance Novel on Amazon KDP: The Complete Step-by-Step
+  Guide
+description: >-
+  From manuscript to money — a complete walkthrough of publishing your romance
+  novel on Amazon KDP, covering formatting, covers, keywords, pricing, KDP...
+date: '2026-09-10'
 ---
 
 # How to Self-Publish a Romance Novel on Amazon KDP: The Complete Step-by-Step Guide

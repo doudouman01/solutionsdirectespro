@@ -1,7 +1,9 @@
 ---
-title: "Por qué la fantasía épica nos atrapa: el poder de los mundos que no existen"
-description: "La fantasía épica genera más de $800 millones anuales en ventas de libros. Aquí explicamos la psicología detrás de su atractivo, qué hace que un libro de fantasía sea imposible de soltar, y cómo elegir tu próxima lectura."
-date: "2026-08-31"
+title: 'Por qué la fantasía épica nos atrapa: el poder de los mundos que no existen'
+description: >-
+  La fantasía épica genera más de $800 millones anuales en ventas de libros.
+  Aquí explicamos la psicología detrás de su atractivo, qué hace que un libro...
+date: '2026-08-31'
 ---
 
 # Por qué la fantasía épica nos atrapa: el poder de los mundos que no existen

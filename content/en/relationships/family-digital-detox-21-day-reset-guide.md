@@ -1,7 +1,9 @@
 ---
-title: "How to Do a Family Digital Detox: The 21-Day Reset That Actually Works"
-description: "A practical, week-by-week family digital detox plan that starts with parents first. Includes the 72-hour reset, the Two-Question Protocol, how to handle meltdowns, and screen-free rituals that stick."
-date: "2026-10-26"
+title: 'How to Do a Family Digital Detox: The 21-Day Reset That Actually Works'
+description: >-
+  A practical, week-by-week family digital detox plan that starts with parents
+  first. Includes the 72-hour reset, the Two-Question Protocol, how to...
+date: '2026-10-26'
 ---
 
 # How to Do a Family Digital Detox: The 21-Day Reset That Actually Works

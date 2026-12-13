@@ -1,7 +1,9 @@
 ---
-title: "Como Parar de Apostar: Guia Pratico de Recuperacao para Quem Quer Mudar Hoje"
-description: "Um guia passo a passo para quem quer parar de apostar online. Do primeiro dia ao primeiro ano: acoes praticas, recursos brasileiros e estrategias de recuperacao que funcionam."
-date: "2026-11-13"
+title: 'Como Parar de Apostar: Guia Pratico de Recuperacao para Quem Quer Mudar Hoje'
+description: >-
+  Um guia passo a passo para quem quer parar de apostar online. Do primeiro dia
+  ao primeiro ano: acoes praticas, recursos brasileiros e estrategias de...
+date: '2026-11-13'
 ---
 
 # Como Parar de Apostar: Guia Prático de Recuperação para Quem Quer Mudar Hoje

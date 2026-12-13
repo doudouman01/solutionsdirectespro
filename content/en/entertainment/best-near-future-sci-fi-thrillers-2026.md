@@ -1,7 +1,10 @@
 ---
-title: "The Best Near-Future Sci-Fi Thrillers of 2026: Technology That Feels Too Real"
-description: "The best near-future sci-fi thrillers blur the line between fiction and reality. These novels use technology that already exists — or nearly does — to create suspense that lingers long after the last page."
-date: "2026-09-02"
+title: 'The Best Near-Future Sci-Fi Thrillers of 2026: Technology That Feels Too Real'
+description: >-
+  The best near-future sci-fi thrillers blur the line between fiction and
+  reality. These novels use technology that already exists — or nearly does —
+  to...
+date: '2026-09-02'
 ---
 
 # The Best Near-Future Sci-Fi Thrillers of 2026: Technology That Feels Too Real
@@ -43,7 +46,7 @@ Three markers distinguish excellent near-future sci-fi from mediocre entries. Fi
 The genre is at its best when it makes you look at your phone differently on the way home.
 
 **Also read:**
-- [Can Invisible Signals Control Your Mind? The Science Behind the Fiction](/articles/en/entertainment/invisible-signals-mind-control-science)
+- [Can Invisible Signals Control Your Mind? The Science Behind the Fiction](/articles/en/entertainment/invisible-signals-mind-control-science-fiction)
 - [The Best Baltimore Crime Thrillers](/articles/en/entertainment/best-baltimore-crime-thrillers-detective-fiction)
 
 ---

@@ -1,7 +1,11 @@
 ---
-title: "HR Compliance and AI in 2026: Title VII, EEOC Guidance, Local Law 144, and Every Framework You Need to Know"
-description: "The complete guide to AI compliance in human resources. Covers Title VII, ADA, EEOC AI Guidance, NYC Local Law 144, Illinois AIPA, Colorado AI Act, CCPA, and OFCCP requirements for employers using AI in hiring, performance, and workforce decisions."
-date: "2026-11-24"
+title: >-
+  HR Compliance and AI in 2026: Title VII, EEOC Guidance, Local Law 144, and
+  Every Framework You Need to Know
+description: >-
+  The complete guide to AI compliance in human resources. Covers Title VII, ADA,
+  EEOC AI Guidance, NYC Local Law 144, Illinois AIPA, Colorado AI Act...
+date: '2026-11-24'
 ---
 
 # HR Compliance and AI in 2026: Title VII, EEOC Guidance, Local Law 144, and Every Framework You Need to Know

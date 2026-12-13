@@ -1,7 +1,9 @@
 ---
-title: "Romantasy dark academia : les meilleurs livres avec académie de magie en 2026"
-description: "Découvrez les meilleurs romans romantasy dark academia avec académie de magie à dévorer en 2026 : sociétés secrètes, ennemis à amants, magie interdite et slow burn."
-date: "2026-10-24"
+title: 'Romantasy dark academia : les meilleurs livres avec académie de magie en 2026'
+description: >-
+  Découvrez les meilleurs romans romantasy dark academia avec académie de magie
+  à dévorer en 2026 : sociétés secrètes, ennemis à amants, magie interdite...
+date: '2026-10-24'
 ---
 
 # Romantasy dark academia : les meilleurs livres avec académie de magie en 2026

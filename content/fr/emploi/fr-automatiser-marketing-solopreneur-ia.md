@@ -1,7 +1,9 @@
 ---
-title: "Automatiser son Marketing de Solopreneur avec l'Intelligence Artificielle"
-description: "Comment utiliser l'IA pour automatiser le marketing de votre micro-entreprise. Strategie de contenu, email marketing, reseaux sociaux et SEO : methodes concretes pour un solopreneur qui gere tout seul."
-date: "2026-09-17"
+title: Automatiser son Marketing de Solopreneur avec l'Intelligence Artificielle
+description: >-
+  Comment utiliser l'IA pour automatiser le marketing de votre micro-entreprise.
+  Strategie de contenu, email marketing, reseaux sociaux et SEO : methodes...
+date: '2026-09-17'
 ---
 
 # Automatiser son Marketing de Solopreneur avec l'Intelligence Artificielle

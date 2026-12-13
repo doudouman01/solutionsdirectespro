@@ -1,7 +1,9 @@
 ---
-title: "Best Languages to Translate Your Book Into for Maximum Sales on Amazon"
-description: "Not all languages are equal for self-published authors. Here is a data-driven ranking of the best languages to translate your book into — based on marketplace size, competition, translation cost, and real-world ROI from authors who publish in 15+ languages."
-date: "2026-09-10"
+title: Best Languages to Translate Your Book Into for Maximum Sales on Amazon
+description: >-
+  Not all languages are equal for self-published authors. Here is a data-driven
+  ranking of the best languages to translate your book into — based on...
+date: '2026-09-10'
 ---
 
 # Best Languages to Translate Your Book Into for Maximum Sales on Amazon

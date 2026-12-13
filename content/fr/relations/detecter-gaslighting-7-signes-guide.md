@@ -1,7 +1,9 @@
 ---
-title: "Comment detecter le gaslighting : 7 signes que quelqu'un reecrit votre realite"
-description: "Le gaslighting est la forme de manipulation la plus insidieuse. Apprenez a reconnaitre les 7 signes qu'une personne reecrit votre realite — et comment reprendre confiance en vos propres perceptions."
-date: "2026-11-27"
+title: 'Comment detecter le gaslighting : 7 signes que quelqu''un reecrit votre realite'
+description: >-
+  Le gaslighting est la forme de manipulation la plus insidieuse. Apprenez a
+  reconnaitre les 7 signes qu'une personne reecrit votre realite — et comment...
+date: '2026-11-27'
 ---
 
 # Comment détecter le gaslighting : 7 signes que quelqu'un réécrit votre réalité

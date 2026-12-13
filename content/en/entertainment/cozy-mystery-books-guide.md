@@ -1,7 +1,9 @@
 ---
-title: "Why Cozy Mysteries Are the Most Addictive Genre You're Not Reading Yet"
-description: "Cozy mysteries are the fastest-growing fiction subgenre, with sales up 35% since 2020. Here's what defines the genre, why readers get hooked, and how to find your first series."
-date: "2026-08-31"
+title: Why Cozy Mysteries Are the Most Addictive Genre You're Not Reading Yet
+description: >-
+  Cozy mysteries are the fastest-growing fiction subgenre, with sales up 35%
+  since 2020. Here's what defines the genre, why readers get hooked, and how...
+date: '2026-08-31'
 ---
 
 # Why Cozy Mysteries Are the Most Addictive Genre You're Not Reading Yet

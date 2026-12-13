@@ -1,7 +1,9 @@
 ---
-title: "Realismo Magico Brasileiro: De Jorge Amado a Nova Geracao da Fantasia Nacional"
-description: "Descubra como a literatura brasileira transforma magia em identidade — de Macunaima ao Candomble, do sertao encantado a fantasia urbana. Os melhores livros de realismo magico brasileiro e a nova geracao que esta reinventando o genero."
-date: "2026-11-13"
+title: 'Realismo Magico Brasileiro: De Jorge Amado a Nova Geracao da Fantasia Nacional'
+description: >-
+  Descubra como a literatura brasileira transforma magia em identidade — de
+  Macunaima ao Candomble, do sertao encantado a fantasia urbana. Os melhores...
+date: '2026-11-13'
 ---
 
 # Realismo Mágico Brasileiro: De Jorge Amado à Nova Geração da Fantasia Nacional
