@@ -29,7 +29,7 @@ Cialdini spent decades studying compliance professionals — salespeople, con ar
 
 📄 336 pages · 🌐 English · ⭐ Psychology / Persuasion
 
-[View on Amazon →](https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650)
+[View on Amazon →](https://www.amazon.com/Influence-New-Expanded-Psychology-Persuasion/dp/0062937650?tag=mypagematch20-20)
 
 ---
 
@@ -59,7 +59,7 @@ Greene maps out 48 laws drawn from historical figures — Machiavelli, Sun Tzu, 
 
 📄 452 pages · 🌐 English · ⭐ Psychology / Power Dynamics
 
-[View on Amazon →](https://www.amazon.com/48-Laws-Power-Robert-Greene/dp/0140280197)
+[View on Amazon →](https://www.amazon.com/48-Laws-Power-Robert-Greene/dp/0140280197?tag=mypagematch20-20)
 
 ---
 
@@ -87,7 +87,7 @@ Simon focuses on the specific subset of manipulators who use passive-aggressive,
 
 📄 176 pages · 🌐 English · ⭐ Psychology / Covert Aggression
 
-[View on Amazon →](https://www.amazon.com/Sheeps-Clothing-Understanding-Dealing-Manipulative/dp/1935166301)
+[View on Amazon →](https://www.amazon.com/Sheeps-Clothing-Understanding-Dealing-Manipulative/dp/1935166301?tag=mypagematch20-20)
 
 ---
 
@@ -115,7 +115,7 @@ Hare created the PCL-R (Psychopathy Checklist), the gold standard assessment use
 
 📄 236 pages · 🌐 English · ⭐ Psychology / Psychopathy
 
-[View on Amazon →](https://www.amazon.com/Without-Conscience-Disturbing-World-Psychopaths/dp/1572304510)
+[View on Amazon →](https://www.amazon.com/Without-Conscience-Disturbing-World-Psychopaths/dp/1572304510?tag=mypagematch20-20)
 
 ---
 
@@ -143,7 +143,7 @@ Ronson travels the world interviewing psychopaths, psychiatrists, Scientologists
 
 📄 275 pages · 🌐 English · ⭐ Journalism / Psychology
 
-[View on Amazon →](https://www.amazon.com/Psychopath-Test-Journey-Through-Industry/dp/1594485755)
+[View on Amazon →](https://www.amazon.com/Psychopath-Test-Journey-Through-Industry/dp/1594485755?tag=mypagematch20-20)
 
 ---
 

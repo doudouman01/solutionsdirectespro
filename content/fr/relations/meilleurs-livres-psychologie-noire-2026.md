@@ -29,7 +29,7 @@ Cialdini a passe des decennies a etudier les professionnels de la compliance —
 
 📄 336 pages · 🌐 Francais disponible · ⭐ Psychologie / Persuasion
 
-[Voir sur Amazon →](https://www.amazon.fr/Influence-Manipulation-Robert-Cialdini/dp/2412078610)
+[Voir sur Amazon →](https://www.amazon.fr/Influence-Manipulation-Robert-Cialdini/dp/2412078610?tag=mypagematch-21)
 
 ---
 
@@ -57,7 +57,7 @@ Greene cartographie 48 lois tirees de figures historiques — Machiavel, Sun Tzu
 
 📄 452 pages · 🌐 Francais disponible · ⭐ Psychologie / Dynamiques de pouvoir
 
-[Voir sur Amazon →](https://www.amazon.fr/Power-48-lois-pouvoir/dp/2846170568)
+[Voir sur Amazon →](https://www.amazon.fr/Power-48-lois-pouvoir/dp/2846170568?tag=mypagematch-21)
 
 ---
 
@@ -71,7 +71,7 @@ Reference incontournable de la psychologie sociale francaise, ce livre decortiqu
 
 📄 320 pages · 🌐 Francais · ⭐ Psychologie sociale
 
-[Voir sur Amazon →](https://www.amazon.fr/Petit-trait%C3%A9-manipulation-lusage-honn%C3%AAtes/dp/2706118857)
+[Voir sur Amazon →](https://www.amazon.fr/Petit-trait%C3%A9-manipulation-lusage-honn%C3%AAtes/dp/2706118857?tag=mypagematch-21)
 
 ---
 
@@ -85,7 +85,7 @@ Nazare-Aga propose une grille de detection en 30 points pour identifier les pers
 
 📄 286 pages · 🌐 Francais · ⭐ Psychologie / Relations
 
-[Voir sur Amazon →](https://www.amazon.fr/manipulateurs-sont-parmi-nous/dp/2761919718)
+[Voir sur Amazon →](https://www.amazon.fr/manipulateurs-sont-parmi-nous/dp/2761919718?tag=mypagematch-21)
 
 ---
 
@@ -99,7 +99,7 @@ Simon se concentre sur les manipulateurs qui utilisent des tactiques passives-ag
 
 📄 176 pages · 🌐 Anglais (pas de traduction FR) · ⭐ Psychologie / Agression couverte
 
-[Voir sur Amazon →](https://www.amazon.com/Sheeps-Clothing-Understanding-Dealing-Manipulative/dp/1935166301)
+[Voir sur Amazon →](https://www.amazon.com/Sheeps-Clothing-Understanding-Dealing-Manipulative/dp/1935166301?tag=mypagematch20-20)
 
 ---
 
@@ -113,7 +113,7 @@ Hare a cree le PCL-R (Psychopathy Checklist), l'evaluation de reference utilisee
 
 📄 236 pages · 🌐 Francais disponible · ⭐ Psychologie / Psychopathie
 
-[Voir sur Amazon →](https://www.amazon.fr/Sans-conscience-Robert-Hare/dp/289544080X)
+[Voir sur Amazon →](https://www.amazon.fr/Sans-conscience-Robert-Hare/dp/289544080X?tag=mypagematch-21)
 
 ---
 
@@ -127,7 +127,7 @@ Guide pratique francophone axe sur la reconstruction apres une relation manipula
 
 📄 240 pages · 🌐 Francais · ⭐ Psychologie / Reconstruction
 
-[Voir sur Amazon →](https://www.amazon.fr/manipulateur-Pascale-Chapaux-Morelli/dp/2501084535)
+[Voir sur Amazon →](https://www.amazon.fr/manipulateur-Pascale-Chapaux-Morelli/dp/2501084535?tag=mypagematch-21)
 
 ---
 
@@ -141,7 +141,7 @@ Ronson parcourt le monde en interviewant psychopathes, psychiatres et dirigeants
 
 📄 275 pages · 🌐 Anglais (traduction FR limitee) · ⭐ Journalisme / Psychologie
 
-[Voir sur Amazon →](https://www.amazon.com/Psychopath-Test-Journey-Through-Industry/dp/1594485755)
+[Voir sur Amazon →](https://www.amazon.com/Psychopath-Test-Journey-Through-Industry/dp/1594485755?tag=mypagematch20-20)
 
 ---
 
@@ -155,7 +155,7 @@ Suite spirituelle des 48 Lois du Pouvoir, ce livre explore 18 lois de la nature 
 
 📄 624 pages · 🌐 Francais disponible · ⭐ Psychologie / Nature humaine
 
-[Voir sur Amazon →](https://www.amazon.fr/lois-nature-humaine-Robert-Greene/dp/2379350620)
+[Voir sur Amazon →](https://www.amazon.fr/lois-nature-humaine-Robert-Greene/dp/2379350620?tag=mypagematch-21)
 
 ---
 
