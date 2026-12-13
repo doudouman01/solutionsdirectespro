@@ -9,12 +9,12 @@ markets:
   - id: JP
     format: Kindle
     kindle_link: "https://www.amazon.co.jp/dp/B0HGR37Q6V"
-google_play_link: "https://play.google.com/store/books/details?id=J4IrEgAAQBAJ"
     price: "699 JPY"
   - id: JP
     format: Paperback
     amazon_link: "https://www.amazon.co.jp/dp/B0HGRBJ6B5"
     price: "1780 JPY"
+google_play_link: "https://play.google.com/store/books/details?id=J4IrEgAAQBAJ"
 excerpt: "ストア哲学と武士道の叡智を融合した14日間の実践プロトコル。精神的過負荷を軽減し、明晰さ、回復力、内なる平和を取り戻す。"
 benefits:
   - "エピクテトスの「コントロールの二分法」を日本社会で実践"
