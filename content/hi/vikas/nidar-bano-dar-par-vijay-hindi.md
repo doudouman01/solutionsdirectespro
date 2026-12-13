@@ -65,5 +65,5 @@ date: "2026-12-07"
 
 ### संबंधित लेख
 
-- [निडर बनो: डर पर विजय](/hi/vikas/nidar-bano-dar-par-vijay-hindi)
-- [भारत में युवाओं का मानसिक स्वास्थ्य](/hi/vikas/bharat-yuva-mansik-swasthya-nidarata)
+- [निडर बनो: डर पर विजय](/articles/hi/vikas/nidar-bano-dar-par-vijay-hindi)
+- [भारत में युवाओं का मानसिक स्वास्थ्य](/articles/hi/vikas/bharat-yuva-mansik-swasthya-nidarata)

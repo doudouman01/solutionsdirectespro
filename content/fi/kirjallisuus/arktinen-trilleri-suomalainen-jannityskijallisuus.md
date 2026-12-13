@@ -45,5 +45,5 @@ Jos etsit trilleriä, jossa Suomen talvi on päähenkilö siinä missä ihmisetk
 
 ### Aiheeseen liittyvät artikkelit
 
-- [Kuollut metsä: suomalainen kauhutarina](/fi/kirjallisuus/suomalainen-metsakauhu-kansanperinne)
-- [Arktinen trilleri: suomalainen jännityskirjallisuus](/fi/kirjallisuus/arktinen-trilleri-suomalainen-jannityskijallisuus)
+- [Kuollut metsä: suomalainen kauhutarina](/articles/fi/kirjallisuus/suomalainen-metsakauhu-kansanperinne)
+- [Arktinen trilleri: suomalainen jännityskirjallisuus](/articles/fi/kirjallisuus/arktinen-trilleri-suomalainen-jannityskijallisuus)

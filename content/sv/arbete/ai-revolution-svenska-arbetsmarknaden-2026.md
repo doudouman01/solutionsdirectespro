@@ -50,4 +50,4 @@ Om du vill förstå AI:s påverkan på din karriär — och lära dig använda A
 
 ### Relaterade artiklar
 
-- [AI-revolutionen på svenska arbetsmarknaden](/sv/arbete/ai-revolution-svenska-arbetsmarknaden-2026)
+- [AI-revolutionen på svenska arbetsmarknaden](/articles/sv/arbete/ai-revolution-svenska-arbetsmarknaden-2026)

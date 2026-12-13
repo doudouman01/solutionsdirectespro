@@ -48,4 +48,4 @@ Jika anda mencari novel yang menggabungkan sejarah Melaka, dunia ghaib Melayu, d
 
 ### Artikel berkaitan
 
-- [Kisah seram Melayu: pelabuhan kuno Melaka](/ms/sastera/kisah-seram-melayu-pelabuhan-kuno-melaka)
+- [Kisah seram Melayu: pelabuhan kuno Melaka](/articles/ms/sastera/kisah-seram-melayu-pelabuhan-kuno-melaka)

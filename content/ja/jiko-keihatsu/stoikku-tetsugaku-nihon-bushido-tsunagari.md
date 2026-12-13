@@ -54,5 +54,5 @@ TikTokの60秒では足りない。ストイック哲学を本当に理解し、
 
 ### 関連記事
 
-- [ストイック哲学と武士道](/ja/jiko-keihatsu/stoikku-tetsugaku-nihon-bushido-tsunagari)
-- [日本のストレス社会とストイック思想](/ja/jiko-keihatsu/nihon-stress-shakai-stoikku-taiou)
+- [ストイック哲学と武士道](/articles/ja/jiko-keihatsu/stoikku-tetsugaku-nihon-bushido-tsunagari)
+- [日本のストレス社会とストイック思想](/articles/ja/jiko-keihatsu/nihon-stress-shakai-stoikku-taiou)

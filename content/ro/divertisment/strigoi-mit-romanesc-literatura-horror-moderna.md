@@ -60,5 +60,5 @@ Dacă vrei să descoperi un roman care ia mitul strigoiului și îl transformă 
 
 ### Articole similare
 
-- [Cele mai bune cărți horror românești 2026](/ro/divertisment/cele-mai-bune-carti-horror-romanesti-2026)
-- [Strigoi: mit, legendă, ficțiune](/ro/divertisment/strigoi-literatura-romana-mit-legenda-fictiune)
+- [Cele mai bune cărți horror românești 2026](/articles/ro/divertisment/cele-mai-bune-carti-horror-romanesti-2026)
+- [Strigoi: mit, legendă, ficțiune](/articles/ro/divertisment/strigoi-literatura-romana-mit-legenda-fictiune)

@@ -50,5 +50,5 @@ Nếu bạn đang tìm kiếm một tiểu thuyết siêu nhiên Việt Nam — 
 
 ### Bài viết liên quan
 
-- [Tiểu thuyết kinh dị hay nhất 2026](/vi/entertainment/tieu-thuyet-kinh-di-hay-nhat-2026)
-- [Truyện siêu nhiên thức tỉnh tâm linh](/vi/entertainment/truyen-sieu-nhien-thuc-tinh-tam-linh)
+- [Tiểu thuyết kinh dị hay nhất 2026](/articles/vi/entertainment/tieu-thuyet-kinh-di-hay-nhat-2026)
+- [Truyện siêu nhiên thức tỉnh tâm linh](/articles/vi/entertainment/truyen-sieu-nhien-thuc-tinh-tam-linh)

@@ -62,5 +62,5 @@ Jeśli szukasz thrillera, który łączy szpiegowską intrygę z polską histori
 
 ### Powiązane artykuły
 
-- [Córka Śmierci: słowiańska mitologia w literaturze](/pl/rozrywka/slowianska-mitologia-dark-fantasy-polska)
-- [Polskie thrillery szpiegowskie: zimna wojna](/pl/rozrywka/polskie-thrillery-szpiegowskie-zimna-wojna)
+- [Córka Śmierci: słowiańska mitologia w literaturze](/articles/pl/rozrywka/slowianska-mitologia-dark-fantasy-polska)
+- [Polskie thrillery szpiegowskie: zimna wojna](/articles/pl/rozrywka/polskie-thrillery-szpiegowskie-zimna-wojna)

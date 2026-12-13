@@ -60,4 +60,4 @@ Hvis du leder efter vikinge-fantasy der respekterer den nordiske tradition — m
 
 ### Relaterede artikler
 
-- [Vikinge-fantasy: nordisk saga møder moderne litteratur](/da/litteratur/vikinge-fantasy-nordisk-saga-moderne)
+- [Vikinge-fantasy: nordisk saga møder moderne litteratur](/articles/da/litteratur/vikinge-fantasy-nordisk-saga-moderne)

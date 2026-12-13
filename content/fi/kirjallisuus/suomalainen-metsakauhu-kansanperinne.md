@@ -49,5 +49,5 @@ Jos etsit tarinaa, jossa suomalainen metsä herää henkiin — jossa kansanperi
 
 ### Aiheeseen liittyvät artikkelit
 
-- [Arktinen trilleri: suomalainen jännityskirjallisuus](/fi/kirjallisuus/arktinen-trilleri-suomalainen-jannityskijallisuus)
-- [Suomalainen metsäkauhu: kansanperinne](/fi/kirjallisuus/suomalainen-metsakauhu-kansanperinne)
+- [Arktinen trilleri: suomalainen jännityskirjallisuus](/articles/fi/kirjallisuus/arktinen-trilleri-suomalainen-jannityskijallisuus)
+- [Suomalainen metsäkauhu: kansanperinne](/articles/fi/kirjallisuus/suomalainen-metsakauhu-kansanperinne)

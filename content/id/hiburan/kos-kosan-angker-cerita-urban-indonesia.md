@@ -45,7 +45,7 @@ Jika kamu mencari novel horor yang membawa teror kos-kosan ke level baru — den
 
 ### Artikel terkait
 
-- [Novel horor kos-kosan dan rumah berhantu](/id/hiburan/novel-horor-kos-kosan-rumah-berhantu)
-- [Novel supernatural terbaik 2026](/id/hiburan/novel-supernatural-terbaik-2026)
-- [Kisah seram asrama: legenda urban Asia Tenggara](/id/hiburan/kisah-seram-asrama-legenda-urban-asia-tenggara)
-- [Novel horor budaya Indonesia](/id/hiburan/novel-horor-budaya-indonesia-kearifan-lokal)
+- [Novel horor kos-kosan dan rumah berhantu](/articles/id/hiburan/novel-horor-kos-kosan-rumah-berhantu)
+- [Novel supernatural terbaik 2026](/articles/id/hiburan/novel-supernatural-terbaik-2026)
+- [Kisah seram asrama: legenda urban Asia Tenggara](/articles/id/hiburan/kisah-seram-asrama-legenda-urban-asia-tenggara)
+- [Novel horor budaya Indonesia](/articles/id/hiburan/novel-horor-budaya-indonesia-kearifan-lokal)
