@@ -161,8 +161,8 @@ export default function PrivacyPolicyPage() {
       <p>
         You can unsubscribe at any time by clicking the &quot;unsubscribe&quot;
         link included in every email. For questions, contact us at{" "}
-        <a href="mailto:contact@solutionsdirectespro.com" style={linkStyle}>
-          contact@solutionsdirectespro.com
+        <a href="mailto:decoderlesgens@gmail.com" style={linkStyle}>
+          decoderlesgens@gmail.com
         </a>
         .
       </p>
@@ -270,8 +270,8 @@ export default function PrivacyPolicyPage() {
       </ul>
       <p>
         To exercise any of these rights, please contact us at{" "}
-        <a href="mailto:contact@solutionsdirectespro.com" style={linkStyle}>
-          contact@solutionsdirectespro.com
+        <a href="mailto:decoderlesgens@gmail.com" style={linkStyle}>
+          decoderlesgens@gmail.com
         </a>
         .
       </p>
@@ -369,8 +369,8 @@ export default function PrivacyPolicyPage() {
       </p>
       <p>
         <strong>Email:</strong>{" "}
-        <a href="mailto:contact@solutionsdirectespro.com" style={linkStyle}>
-          contact@solutionsdirectespro.com
+        <a href="mailto:decoderlesgens@gmail.com" style={linkStyle}>
+          decoderlesgens@gmail.com
         </a>
         <br />
         <strong>Website:</strong>{" "}
