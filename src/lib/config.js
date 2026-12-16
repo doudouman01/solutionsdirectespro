@@ -599,12 +599,55 @@ export const boutiqueCategories = {
   },
 };
 
-// Navigation labels (main site chrome)
+// Navigation labels (main site chrome) — all 20 languages
 export const navigation = {
-  home: { fr: 'Accueil', en: 'Home', de: 'Startseite' },
-  about: { fr: 'À propos', en: 'About', de: 'Über uns' },
-  domains: { fr: 'Domaines', en: 'Domains', de: 'Bereiche' },
-  resources: { fr: 'Ressources', en: 'Resources', de: 'Ressourcen' },
-  articles: { fr: 'Articles', en: 'Articles', de: 'Artikel' },
-  blogs: { fr: 'Blogs', en: 'Blogs', de: 'Blogs' },
+  home: {
+    fr: 'Accueil', en: 'Home', de: 'Startseite', es: 'Inicio', it: 'Home',
+    hi: 'होम', ja: 'ホーム', da: 'Hjem', nl: 'Home', sv: 'Hem',
+    pl: 'Strona główna', pt: 'Início', fi: 'Etusivu', id: 'Beranda',
+    ms: 'Laman Utama', ro: 'Acasă', el: 'Αρχική', cs: 'Úvod',
+    vi: 'Trang chủ', is: 'Forsíða',
+  },
+  about: {
+    fr: 'À propos', en: 'About', de: 'Über uns', es: 'Acerca de', it: 'Chi siamo',
+    hi: 'हमारे बारे में', ja: '概要', da: 'Om os', nl: 'Over ons', sv: 'Om oss',
+    pl: 'O nas', pt: 'Sobre', fi: 'Tietoa', id: 'Tentang', ms: 'Tentang Kami',
+    ro: 'Despre noi', el: 'Σχετικά', cs: 'O nás', vi: 'Giới thiệu', is: 'Um okkur',
+  },
+  domains: {
+    fr: 'Domaines', en: 'Topics', de: 'Bereiche', es: 'Temas', it: 'Argomenti',
+    hi: 'विषय', ja: 'トピック', da: 'Emner', nl: 'Onderwerpen', sv: 'Ämnen',
+    pl: 'Tematy', pt: 'Tópicos', fi: 'Aiheet', id: 'Topik', ms: 'Topik',
+    ro: 'Domenii', el: 'Θέματα', cs: 'Témata', vi: 'Chủ đề', is: 'Efni',
+  },
+  resources: {
+    fr: 'Ressources', en: 'Resources', de: 'Ressourcen', es: 'Recursos', it: 'Risorse',
+    hi: 'संसाधन', ja: 'リソース', da: 'Ressourcer', nl: 'Bronnen', sv: 'Resurser',
+    pl: 'Zasoby', pt: 'Recursos', fi: 'Resurssit', id: 'Sumber Daya', ms: 'Sumber',
+    ro: 'Resurse', el: 'Πόροι', cs: 'Zdroje', vi: 'Tài nguyên', is: 'Úrræði',
+  },
+  articles: {
+    fr: 'Articles', en: 'Articles', de: 'Artikel', es: 'Artículos', it: 'Articoli',
+    hi: 'लेख', ja: '記事', da: 'Artikler', nl: 'Artikelen', sv: 'Artiklar',
+    pl: 'Artykuły', pt: 'Artigos', fi: 'Artikkelit', id: 'Artikel', ms: 'Artikel',
+    ro: 'Articole', el: 'Άρθρα', cs: 'Články', vi: 'Bài viết', is: 'Greinar',
+  },
+  boutique: {
+    fr: 'Boutique', en: 'Bookshop', de: 'Buchhandlung', es: 'Librería', it: 'Libreria',
+    hi: 'किताबें', ja: '書店', da: 'Boghandel', nl: 'Boekwinkel', sv: 'Bokhandel',
+    pl: 'Księgarnia', pt: 'Livraria', fi: 'Kirjakauppa', id: 'Toko Buku', ms: 'Kedai Buku',
+    ro: 'Librărie', el: 'Βιβλιοπωλείο', cs: 'Knihkupectví', vi: 'Hiệu sách', is: 'Bókabúð',
+  },
+  quiz: {
+    fr: 'Quiz', en: 'Quiz', de: 'Quiz', es: 'Quiz', it: 'Quiz',
+    hi: 'क्विज़', ja: 'クイズ', da: 'Quiz', nl: 'Quiz', sv: 'Quiz',
+    pl: 'Quiz', pt: 'Quiz', fi: 'Testi', id: 'Kuis', ms: 'Kuiz',
+    ro: 'Quiz', el: 'Κουίζ', cs: 'Kvíz', vi: 'Trắc nghiệm', is: 'Spurningaleikur',
+  },
+  blogs: {
+    fr: 'Blogs', en: 'Blogs', de: 'Blogs', es: 'Blogs', it: 'Blog',
+    hi: 'ब्लॉग', ja: 'ブログ', da: 'Blogs', nl: 'Blogs', sv: 'Bloggar',
+    pl: 'Blogi', pt: 'Blogs', fi: 'Blogit', id: 'Blog', ms: 'Blog',
+    ro: 'Bloguri', el: 'Ιστολόγια', cs: 'Blogy', vi: 'Blog', is: 'Blogg',
+  },
 };
