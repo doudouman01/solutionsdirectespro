@@ -293,3 +293,9 @@ The 7-part framework in this guide will transform how you pitch to clients. **Th
 Want the complete freelancer toolkit? **[The Complete Freelancer System](https://indiepress.gumroad.com/l/ksozfl)** bundles 5 guides + 5 spreadsheets for $49 (instead of $115 separately) — covering pricing, proposals, client onboarding, finances, and client acquisition in one system.
 
 *Not ready to invest yet?* Start with the **[Free Freelancer Rate Cheat Sheet](https://indiepress.gumroad.com/l/spymrr)** — calculate your true rate in 3 minutes.
+
+---
+
+## Get the Complete Toolkit
+
+**[>>> Discover: Winning Proposals & Pitch Pack <<<](/boutique/en/winning-proposals-pitch-pack)**

@@ -92,3 +92,11 @@ If your stimulation-seeking has shifted toward patterns that carry real conseque
 ## Start building your dopamine menu today
 
 Understanding your ADHD brain is the first step toward working with it instead of against it. A dopamine menu will not cure your ADHD, but it will give you a concrete, actionable tool for the moments when your motivation disappears and your brain demands stimulation. Build it honestly, keep it visible, refresh it often, and treat it as what it is — a user manual for a brain that runs on a different operating system.
+
+---
+
+## Take Back Control of Your Brain
+
+A science-based plan to break screen addiction, restore focus, and reclaim your life in just 14 days.
+
+**[>>> Discover the book: The 14-Day Dopamine Reset <<<](/boutique/en/the-14-day-dopamine-reset)**

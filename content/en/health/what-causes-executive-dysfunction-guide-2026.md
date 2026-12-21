@@ -96,3 +96,11 @@ Environmental modifications deserve more attention than they typically receive. 
 ---
 
 Understanding what causes executive dysfunction is not about finding an excuse for struggling with tasks that seem simple to others. It is about recognizing that your brain operates differently under certain conditions, identifying those conditions, and building a life that works with your neurology rather than against it. Whether your executive dysfunction stems from ADHD, depression, trauma, chronic stress, or a combination of factors, effective strategies exist, and you deserve to find the ones that work for you.
+
+---
+
+## Take Back Control of Your Brain
+
+A science-based plan to break screen addiction, restore focus, and reclaim your life in just 14 days.
+
+**[>>> Discover the book: The 14-Day Dopamine Reset <<<](/boutique/en/the-14-day-dopamine-reset)**

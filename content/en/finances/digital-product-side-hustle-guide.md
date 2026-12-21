@@ -280,3 +280,9 @@ This guide gave you the roadmap. **The Side Hustle Digital Products Playbook** g
 *Want to try before you buy?* Grab the **[10 Free AI Prompts That Make You Money](https://indiepress.gumroad.com/l/pcxre)** — no cost, instant download.
 
 Planning your first launch? The **[Digital Product Launch Planner](https://indiepress.gumroad.com/l/gtiajs)** ($14) is a Notion template that walks you through every step from idea validation to post-launch optimization.
+
+---
+
+## Take It Further
+
+**[>>> Discover: Side Hustle Digital Products Playbook <<<](/boutique/en/side-hustle-digital-products-playbook)**

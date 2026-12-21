@@ -259,3 +259,9 @@ Building a series bible from scratch takes weeks. **The Author Series Bible Temp
 Want everything in one package? **[The Complete IndiePress Toolkit](https://indiepress.gumroad.com/l/svgssf)** bundles all 8 guides for $49 (instead of $100+ separately).
 
 Writing romance? **[The Romance Author Toolkit](https://indiepress.gumroad.com/l/ggowqe)** ($24) includes 30 tropes, character archetypes, scene planners, and a complete series strategy built specifically for the romance genre.
+
+---
+
+## Launch Your Series
+
+**[>>> Discover: Self-Publishing Launch Playbook <<<](/boutique/en/self-publishing-launch-playbook)**

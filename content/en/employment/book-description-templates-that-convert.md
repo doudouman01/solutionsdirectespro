@@ -342,3 +342,9 @@ This guide taught you the formulas. **The Book Description & Blurb Templates** p
 Want everything in one package? **[The Complete IndiePress Toolkit](https://indiepress.gumroad.com/l/svgssf)** bundles all 8 guides for $49 (instead of $100+ separately).
 
 Writing romance? **[The Romance Author Toolkit](https://indiepress.gumroad.com/l/ggowqe)** ($24) includes genre-specific blurb templates, 30 tropes with description angles, and a complete marketing strategy.
+
+---
+
+## Get the Complete Toolkit
+
+**[>>> Discover: Book Description & Blurb Templates <<<](/boutique/en/book-description-blurb-templates)**

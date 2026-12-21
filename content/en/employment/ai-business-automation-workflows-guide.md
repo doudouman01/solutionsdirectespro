@@ -342,3 +342,9 @@ This guide showed you what is possible. **The AI Business Automation Toolkit** g
 Need the prompts that power these workflows? **[The AI Content Machine](https://indiepress.gumroad.com/l/jasvbw)** gives you 201 ready-to-use prompts for creators and entrepreneurs — $19.
 
 *Want to try before you buy?* Grab the **[10 Free AI Prompts That Make You Money](https://indiepress.gumroad.com/l/pcxre)** — no cost, instant download.
+
+---
+
+## Get the Complete Toolkit
+
+**[>>> Discover: AI Business Automation Toolkit <<<](/boutique/en/ai-business-automation-toolkit)**

@@ -155,3 +155,13 @@ No single book or technique makes you manipulation-proof. A layered defense does
 - [The Gray Rock Method: How to Neutralize a Manipulator](/articles/en/health/gray-rock-method-neutralize-manipulator)
 - [Stoic Philosophy for Anger Management](/articles/en/health/stoic-philosophy-anger-management)
 - [The 90-Second Rule: Anger Neuroscience](/articles/en/health/90-second-rule-anger-neuroscience)
+
+---
+
+## Protect Yourself from Manipulation
+
+Learn to recognize the red flags of psychological manipulation and build unshakeable influence with these essential guides.
+
+**[>>> Discover: The Manipulation Red Flags <<<](/boutique/en/the-manipulation-red-flags)**
+
+**[>>> Discover: The Influence Blueprint <<<](/boutique/en/the-influence-blueprint)**

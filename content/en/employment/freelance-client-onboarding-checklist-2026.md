@@ -122,3 +122,9 @@ The investment in building this system is front-loaded, but the return compounds
 ---
 
 Looking for productivity tools and templates to streamline your freelance workflow? Explore curated resources on [ToolCraftKit](https://toolcraftkit.com) for project management setups and automation guides designed for independent professionals.
+
+---
+
+## Get the Complete Toolkit
+
+**[>>> Discover: Client Onboarding & Management Kit <<<](/boutique/en/client-onboarding-management-kit)**

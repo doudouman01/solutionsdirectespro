@@ -427,3 +427,9 @@ No prompt engineering experience required. Just copy, customize the bracketed fi
 *Want to try before you buy?* Grab the **[10 Free AI Prompts That Make You Money](https://indiepress.gumroad.com/l/pcxre)** — no cost, instant download. See the quality for yourself.
 
 Ready to automate your entire business, not just content? The **[AI Business Automation Toolkit](https://indiepress.gumroad.com/l/prhfvz)** gives you 24 complete workflows — from lead generation to customer support — for $29.
+
+---
+
+## Get the Complete Toolkit
+
+**[>>> Discover: AI Content Machine — 201 Prompts <<<](/boutique/en/ai-content-machine-201-prompts)**

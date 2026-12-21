@@ -80,3 +80,11 @@ Managing executive dysfunction often involves addressing related challenges as w
 
 - [Dopamine Menu for ADHD: Build Your Personal Dopamenu](/articles/en/health/dopamine-menu-adhd-step-by-step-guide-2026)
 - [ADHD Impulse Spending: How to Stop the Cycle](/articles/en/health/adhd-impulse-spending-how-to-stop-2026)
+
+---
+
+## Take Back Control of Your Brain
+
+A science-based plan to break screen addiction, restore focus, and reclaim your life in just 14 days.
+
+**[>>> Discover the book: The 14-Day Dopamine Reset <<<](/boutique/en/the-14-day-dopamine-reset)**

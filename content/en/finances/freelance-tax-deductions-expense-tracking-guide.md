@@ -344,3 +344,9 @@ No more guessing what you owe. No more missing deductions. No more tax-season pa
 Want the complete freelancer toolkit? **[The Complete Freelancer System](https://indiepress.gumroad.com/l/ksozfl)** bundles 5 guides + 5 spreadsheets for $49 (instead of $115 separately) — pricing, onboarding, proposals, finances, and client acquisition all in one system.
 
 *Not ready to invest yet?* Start with the **[Free Freelancer Rate Cheat Sheet](https://indiepress.gumroad.com/l/spymrr)** — calculate your true hourly rate in 3 minutes and make sure your pricing covers your tax obligations.
+
+---
+
+## Take It Further
+
+**[>>> Discover: Freelance Money Tracker & Tax Prep Kit <<<](/boutique/en/freelance-money-tracker-tax-prep-kit)**

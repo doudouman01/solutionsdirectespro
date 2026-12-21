@@ -253,3 +253,9 @@ This guide gave you the roadmap. **The Self-Publishing Launch Playbook** gives y
 Want everything in one package? **[The Complete IndiePress Toolkit](https://indiepress.gumroad.com/l/svgssf)** bundles all 8 guides for $49 (instead of $100+ separately) — everything you need to publish at scale.
 
 Looking to speed up your production? **[The AI Book Production Workflow](https://indiepress.gumroad.com/l/ydgira)** ($29) shows you how to go from outline to published in days, not months.
+
+---
+
+## Get the Complete Toolkit
+
+**[>>> Discover: Self-Publishing Launch Playbook <<<](/boutique/en/self-publishing-launch-playbook)**

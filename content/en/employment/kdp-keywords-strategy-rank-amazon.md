@@ -300,3 +300,9 @@ This guide taught you the strategy. **The KDP Keywords Cheat Sheet** gives you t
 Want everything in one package? **[The Complete IndiePress Toolkit](https://indiepress.gumroad.com/l/svgssf)** bundles all 8 guides for $49 (instead of $100+ separately).
 
 Publishing in multiple languages? **[KDP Multilingual Mastery](https://indiepress.gumroad.com/l/ozncal)** ($29) reveals how to publish books in 15+ languages and tap markets with zero competition.
+
+---
+
+## Get the Complete Toolkit
+
+**[>>> Discover: KDP Keywords Cheat Sheet <<<](/boutique/en/kdp-keywords-cheat-sheet)**

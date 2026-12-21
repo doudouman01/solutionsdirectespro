@@ -355,3 +355,9 @@ Planning a launch from scratch takes weeks of research, template building, and t
 Want to track your entire creator business in one place? **[The Creator Business Dashboard](https://indiepress.gumroad.com/l/gdcewx)** ($19) is a Notion template that brings all your products, revenue, and metrics together in a single workspace.
 
 *Want to try before you buy?* Grab the **[10 Free AI Prompts That Make You Money](https://indiepress.gumroad.com/l/pcxre)** — no cost, instant download.
+
+---
+
+## Take It Further
+
+**[>>> Discover: Digital Product Launch Planner <<<](/boutique/en/digital-product-launch-planner)**

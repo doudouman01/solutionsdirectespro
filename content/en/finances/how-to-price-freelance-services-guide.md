@@ -352,3 +352,9 @@ Everything in this guide gives you the foundation. **The Freelance Pricing Formu
 Want the complete freelancer toolkit? **[The Complete Freelancer System](https://indiepress.gumroad.com/l/ksozfl)** bundles 5 guides + 5 spreadsheets covering pricing, proposals, client onboarding, finances, and client acquisition — all for $49 (instead of $115 separately).
 
 *Not ready to invest yet?* Start with the **[Free Freelancer Rate Cheat Sheet](https://indiepress.gumroad.com/l/spymrr)** — calculate your true rate in 3 minutes, no email required.
+
+---
+
+## Take It Further
+
+**[>>> Discover: The Freelance Pricing Formula <<<](/boutique/en/freelance-pricing-formula)**

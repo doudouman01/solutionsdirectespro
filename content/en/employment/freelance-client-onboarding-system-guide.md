@@ -317,3 +317,9 @@ Building these systems from scratch takes weeks of trial and error. **The Client
 Want the complete freelancer toolkit? **[The Complete Freelancer System](https://indiepress.gumroad.com/l/ksozfl)** bundles 5 guides + 5 spreadsheets covering pricing, onboarding, proposals, finances, and client acquisition for $49 (instead of $115 separately).
 
 *Not ready to invest yet?* Start with the **[Free Freelancer Rate Cheat Sheet](https://indiepress.gumroad.com/l/spymrr)** — calculate your true rate in 3 minutes.
+
+---
+
+## Get the Complete Toolkit
+
+**[>>> Discover: Client Onboarding & Management Kit <<<](/boutique/en/client-onboarding-management-kit)**

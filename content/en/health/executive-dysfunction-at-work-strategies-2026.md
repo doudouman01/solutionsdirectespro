@@ -102,3 +102,11 @@ Sustainable routines account for this reality by building in more recovery time 
 ## Take control of your professional growth
 
 Understanding executive dysfunction is the first step toward building a career that works with your brain rather than against it. With the right strategies, tools, and support, thriving at work is not just possible — it becomes the expectation rather than the exception.
+
+---
+
+## Take Back Control of Your Brain
+
+A science-based plan to break screen addiction, restore focus, and reclaim your life in just 14 days.
+
+**[>>> Discover the book: The 14-Day Dopamine Reset <<<](/boutique/en/the-14-day-dopamine-reset)**
