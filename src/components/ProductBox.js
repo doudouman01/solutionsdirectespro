@@ -27,9 +27,8 @@ const affiliateTags = {
   'amazon.sg': 'mypagematchsg-22',
   'amazon.com.be': 'mypagematchbe-21',
   'amazon.co.jp': 'mypagematchjp-22',
-  'amazon.com.br': 'mypagematch20-20',
-  'amazon.in': 'mypagematch20-20',
-  'amazon.com.mx': 'mypagematch20-20',
+  // BR, IN, MX removed: no Associates account for these marketplaces
+  // US tag mypagematch20-20 does not earn on non-US domains (DEC-7)
 };
 
 function addAffiliateTag(url) {
