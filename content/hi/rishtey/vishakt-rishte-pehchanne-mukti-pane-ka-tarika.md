@@ -1,6 +1,6 @@
 ---
 title: "विषाक्त रिश्ते कैसे पहचानें और उनसे मुक्ति कैसे पाएं"
-description: "क्या आपका रिश्ता आपकी ऊर्जा चुरा रहा है? विषाक्त रिश्तों के 10 संकेत और उनसे बाहर निकलने के व्यावहारिक कदम — हर महिला के लिए ज़रूरी गाइड।"
+description: "Vishakt rishton ke 10 sanket aur unse bahar nikalne ke vyavaharik kadam — har mahila ke liye guide."
 date: "2026-11-29"
 ---
 

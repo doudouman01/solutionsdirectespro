@@ -1,6 +1,6 @@
 ---
 title: "Parhaat Nordic noir -rikosromaanit 2026: Suomalainen synkkyys parhaimmillaan"
-description: "Nordic noir jatkaa voittokulkuaan. Jäätävät rikosromaanit, synkkä suomalainen maisema ja arvoitukset jotka pitävät hereillä — parhaat kirjat 2026."
+description: "Jaatavat rikosromaanit ja synkka suomalainen maisema — parhaat Nordic noir kirjat 2026."
 date: "2026-11-29"
 ---
 

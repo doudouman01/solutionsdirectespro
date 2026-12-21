@@ -1,6 +1,6 @@
 ---
 title: "महिला सशक्तिकरण: आत्मविश्वास बढ़ाने और अपनी शक्ति पहचानने की संपूर्ण गाइड"
-description: "भारत में 48% स्टार्टअप्स में महिला निदेशक हैं। आत्मविश्वास बनाएं, सीमाएं निर्धारित करें, और अपनी असली शक्ति को पहचानें — 2026 की सबसे ज़रूरी गाइड।"
+description: "Aatmvishwas banayen, seemayen nirdhaarit karen, apni shakti pehchanen — 2026 ki zaruri guide."
 date: "2026-11-29"
 ---
 

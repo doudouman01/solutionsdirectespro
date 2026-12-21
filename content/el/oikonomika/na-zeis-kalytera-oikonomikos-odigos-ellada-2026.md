@@ -1,6 +1,6 @@
 ---
 title: "Πώς να ζεις καλύτερα με λιγότερα: Οδηγός οικονομικής επιβίωσης Ελλάδα 2026"
-description: "Αποταμίευση, μινιμαλισμός και έξυπνη διαχείριση χρημάτων στην Ελλάδα του 2026. Πρακτικός οδηγός για να ζείτε καλύτερα ξοδεύοντας λιγότερα."
+description: "Apotamiefsi kai exypni diacheirisi chrimaton stin Ellada tou 2026. Praktikos odigos gia na zeite kalytera."
 date: "2026-11-29"
 ---
 

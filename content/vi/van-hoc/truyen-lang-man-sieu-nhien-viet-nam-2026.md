@@ -1,6 +1,6 @@
 ---
 title: "Truyện lãng mạn siêu nhiên: Tình yêu vượt qua ranh giới thế giới thực"
-description: "Lãng mạn siêu nhiên bùng nổ trên BookTok Việt Nam. Ma quỷ, tình yêu cấm kỵ và thế giới vô hình — những cuốn sách hay nhất về tình yêu siêu nhiên 2026."
+description: "Ma quy, tinh yeu cam ky va the gioi vo hinh — nhung cuon sach hay nhat ve tinh yeu sieu nhien 2026."
 date: "2026-11-29"
 ---
 

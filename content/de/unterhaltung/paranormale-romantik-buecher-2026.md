@@ -1,6 +1,6 @@
 ---
 title: "Paranormale Romantik: Die besten Bücher des Genres 2026"
-description: "Vampire, Gestaltwandler, übernatürliche Verbindungen — Paranormale Romantik fesselt Millionen. Entdecke die heißesten Titel und warum das Genre 2026 boomt."
+description: "Paranormale Romantik fesselt Millionen. Entdecke die heißesten Titel und warum das Genre 2026 boomt."
 date: "2026-11-29"
 ---
 

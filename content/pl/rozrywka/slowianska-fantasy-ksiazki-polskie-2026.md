@@ -1,6 +1,6 @@
 ---
 title: "Słowiańska fantasy: Najlepsze książki z polską mitologią 2026"
-description: "Słowiańska fantasy przeżywa renesans. Rusałki, strzygi, Weles i Perun — odkryj najlepsze książki fantasy oparte na mitologii słowiańskiej w 2026 roku."
+description: "Rusałki, strzygi, Weles i Perun — najlepsze książki fantasy oparte na mitologii słowiańskiej w 2026 roku."
 date: "2026-11-29"
 ---
 

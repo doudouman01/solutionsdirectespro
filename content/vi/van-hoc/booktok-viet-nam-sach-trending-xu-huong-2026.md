@@ -1,6 +1,6 @@
 ---
 title: "BookTok Việt Nam 2026: Sách trending và xu hướng đọc sách mới nhất"
-description: "BookTok thay đổi cách người Việt tìm sách mới. Lãng mạn siêu nhiên, dark romance và văn học Việt — xu hướng BookTok Việt Nam 2026."
+description: "Lang man sieu nhien, dark romance va van hoc Viet — xu huong BookTok Viet Nam 2026."
 date: "2026-11-29"
 ---
 

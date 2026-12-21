@@ -1,6 +1,6 @@
 ---
 title: "इम्पोस्टर सिंड्रोम: करियर में आत्म-संदेह से कैसे लड़ें"
-description: "\"मैं इसके योग्य नहीं हूं\" — 70% पेशेवर महिलाएं इम्पोस्टर सिंड्रोम का अनुभव करती हैं। इसे पहचानें, समझें और पराजित करें।"
+description: "Imposter Syndrome ko pehchanen aur paraajit karen — career mein aatm-sandeh se mukti ka guide."
 date: "2026-11-29"
 ---
 

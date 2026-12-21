@@ -1,6 +1,6 @@
 ---
 title: "Dark romance: Os melhores livros de romance sombrio em português 2026"
-description: "Dark romance explode no BookTok Brasil. Vilões irresistíveis, contratos perigosos e paixão sem limites — os melhores livros de dark romance em português."
+description: "Dark romance explode no BookTok Brasil. Viloes irresistiveis e paixao sem limites em portugues."
 date: "2026-11-29"
 ---
 

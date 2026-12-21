@@ -1,6 +1,6 @@
 ---
 title: "BookTok România 2026: Ce cărți sunt la modă și ce genuri domină"
-description: "BookTok schimbă piața de carte din România. Horror gotic, fantasy românească și romance paranormal — descoperă ce citește BookTok România în 2026."
+description: "Horror gotic, fantasy romaneasca si romance paranormal — ce citeste BookTok Romania in 2026."
 date: "2026-11-29"
 ---
 

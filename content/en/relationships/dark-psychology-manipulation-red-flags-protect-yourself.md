@@ -1,6 +1,6 @@
 ---
 title: "Dark Psychology and Manipulation: Red Flags to Spot and How to Protect Yourself"
-description: "Learn the hidden tactics manipulators use — gaslighting, love bombing, triangulation — and discover science-backed strategies to protect yourself in 2026."
+description: "Learn hidden manipulation tactics and science-backed strategies to protect yourself from dark psychology."
 date: "2026-11-29"
 ---
 

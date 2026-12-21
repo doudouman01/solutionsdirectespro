@@ -1,6 +1,6 @@
 ---
 title: "Historische Romane und Familiengeheimnisse: Bücher, die unter die Haut gehen"
-description: "Generationengeheimnisse, verschwiegene Wahrheiten, Schicksale über Jahrhunderte — die besten historischen Romane für alle, die Tiefe und Spannung lieben."
+description: "Verschwiegene Wahrheiten und Schicksale über Jahrhunderte — die besten historischen Romane mit Tiefe und Spannung."
 date: "2026-11-29"
 ---
 

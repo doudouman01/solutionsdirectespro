@@ -1,6 +1,6 @@
 ---
 title: "Dark romantasy med nordisk atmosfär: Mörk kärlek under midnattssolen"
-description: "Dark romantasy möter nordisk folklore — förbjuden kärlek, farliga pakter och skandinavisk mörker. De bästa dark romantasy-böckerna med nordisk prägel 2026."
+description: "Dark romantasy moter nordisk folklore — forbjuden karlek och skandinaviskt morker. Basta bockerna 2026."
 date: "2026-11-29"
 ---
 

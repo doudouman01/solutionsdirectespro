@@ -1,6 +1,6 @@
 ---
 title: "Σκοτεινή ψυχολογία: Πώς να αναγνωρίσετε τη χειραγώγηση και να προστατευτείτε"
-description: "Η χειραγώγηση είναι παντού — στη δουλειά, στις σχέσεις, στα social media. Μάθετε τα σημάδια σκοτεινής ψυχολογίας και πώς να θωρακιστείτε."
+description: "I cheiragogiisi einai pantou. Mathete ta simadia skoteinis psychologias kai pos na thorakisteite."
 date: "2026-11-29"
 ---
 

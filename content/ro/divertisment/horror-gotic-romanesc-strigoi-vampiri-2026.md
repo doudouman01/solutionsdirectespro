@@ -1,6 +1,6 @@
 ---
 title: "Horror gotic românesc: Strigoi, vampiri și întunericul din Carpați"
-description: "Horror-ul gotic românesc se întoarce. Strigoi, moroi, vampiri autentici și Carpații întunecați — cele mai bune cărți horror cu rădăcini românești 2026."
+description: "Strigoi, moroi, vampiri autentici si Carpatii intunecati — cele mai bune carti horror gotic romanesc 2026."
 date: "2026-11-29"
 ---
 

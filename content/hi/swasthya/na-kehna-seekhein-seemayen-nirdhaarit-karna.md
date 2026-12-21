@@ -1,6 +1,6 @@
 ---
 title: "\"नहीं\" कहना सीखें: सीमाएं निर्धारित करने की कला जो हर महिला को आनी चाहिए"
-description: "\"नहीं\" कहना स्वार्थ नहीं, आत्म-सम्मान है। सीमाएं कैसे निर्धारित करें, अपराधबोध से कैसे मुक्त हों, और अपनी ऊर्जा की रक्षा कैसे करें।"
+description: "Na kehna swaabhimaan hai. Seemayen kaise nirdhaarit karen aur apni urja ki raksha kaise karen."
 date: "2026-11-29"
 ---
 

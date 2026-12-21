@@ -1,6 +1,6 @@
 ---
 title: "Romance suspense : les livres où la tension et la passion se mêlent"
-description: "Quand l'adrénaline du thriller rencontre l'intensité de la romance. Découvrez les meilleurs romans de romance suspense français et internationaux en 2026."
+description: "Quand le thriller rencontre la romance. Les meilleurs romans de romance suspense francais et internationaux."
 date: "2026-11-29"
 ---
 

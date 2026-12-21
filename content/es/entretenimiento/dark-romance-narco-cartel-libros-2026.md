@@ -1,6 +1,6 @@
 ---
 title: "Dark romance narco: los libros más intensos y adictivos del género en 2026"
-description: "Carteles, héroes moralmente grises y amor prohibido. La dark romance narco es el subgénero más buscado en BookTok. Descubre los títulos que te atraparán."
+description: "Carteles, heroes moralmente grises y amor prohibido. Los mejores titulos de dark romance narco en 2026."
 date: "2026-11-29"
 ---
 

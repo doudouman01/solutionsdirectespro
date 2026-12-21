@@ -1,6 +1,6 @@
 ---
 title: "Gotische thriller en Nederlandse folklore: de donkere kant van onze verhalen"
-description: "Heksen, watergeesten en verdronken geheimen — de Nederlandse folklore is rijker en donkerder dan je denkt. Ontdek de boeken die er door geïnspireerd zijn."
+description: "Heksen, watergeesten en verdronken geheimen — Nederlandse folklore-boeken die je niet kunt missen."
 date: "2026-11-29"
 ---
 

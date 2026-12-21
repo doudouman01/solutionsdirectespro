@@ -1,6 +1,6 @@
 ---
 title: "BookTok Italia: le tendenze letterarie che dominano il 2026"
-description: "3,3 milioni di copie e 41 milioni di euro — BookTok Italia è una forza inarrestabile. Scopri i generi, i trope e i libri che stanno plasmando il mercato."
+description: "BookTok Italia e una forza inarrestabile. Scopri i generi e i libri che stanno plasmando il mercato 2026."
 date: "2026-11-29"
 ---
 

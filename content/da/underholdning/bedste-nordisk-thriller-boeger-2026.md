@@ -1,6 +1,6 @@
 ---
 title: "Bedste nordiske thrillere i 2026: Bøger der holder dig vågen hele natten"
-description: "Nordisk noir lever i bedste velgående. Fra mørke hemmeligheder under Skagerrak til psykologiske spændingsromaner — de bedste nordiske thrillere i 2026."
+description: "Fra morke hemmeligheder til psykologiske spaendingsromaner — de bedste nordiske thrillere i 2026."
 date: "2026-11-29"
 ---
 

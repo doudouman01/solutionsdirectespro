@@ -1,6 +1,6 @@
 ---
 title: "Urban fantasy noir: cuando la magia se encuentra con el crimen"
-description: "Detectives sobrenaturales, ciudades llenas de secretos y misterios que desafían la lógica. Descubre el género que mezcla lo mejor del noir y la fantasía."
+description: "Detectives sobrenaturales y ciudades llenas de secretos. Lo mejor del noir y la fantasia urbana en 2026."
 date: "2026-11-29"
 ---
 

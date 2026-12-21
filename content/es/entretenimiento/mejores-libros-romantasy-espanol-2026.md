@@ -1,6 +1,6 @@
 ---
 title: "Los mejores libros de romantasy en español para 2026"
-description: "La romantasy arrasa en España con más de 116 millones de euros en ventas BookTok. Descubre las joyas del género en español que no puedes perderte en 2026."
+description: "La romantasy arrasa en Espana. Descubre las joyas del genero en espanol que no puedes perderte en 2026."
 date: "2026-11-29"
 ---
 

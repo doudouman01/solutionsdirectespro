@@ -1,6 +1,6 @@
 ---
 title: "Thriller investigativo: Jornalismo e suspense nos melhores livros 2026"
-description: "Jornalistas contra sistemas corruptos — o thriller investigativo combina suspense real com ficção arrebatadora. Os melhores livros do gênero em português."
+description: "Jornalistas contra sistemas corruptos — os melhores livros de thriller investigativo em portugues."
 date: "2026-11-29"
 ---
 

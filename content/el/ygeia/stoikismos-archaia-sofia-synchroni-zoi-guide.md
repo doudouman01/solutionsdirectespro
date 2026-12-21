@@ -1,6 +1,6 @@
 ---
 title: "Στωικισμός: Πώς η αρχαία ελληνική φιλοσοφία αλλάζει τη σύγχρονη ζωή"
-description: "Ο στωικισμός επιστρέφει δυναμικά. Αρχαία ελληνική σοφία, πρακτικές τεχνικές αυτοκυριαρχίας και η τέχνη του να ζεις καλύτερα — οδηγός στωικισμού 2026."
+description: "Archaia elliniki sofia kai praktikes technikes aftokyrarchias — odigos stoikismou 2026."
 date: "2026-11-29"
 ---
 
