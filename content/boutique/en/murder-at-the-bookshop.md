@@ -1,7 +1,7 @@
 ﻿---
 title: "Murder at the Bookshop"
 type: "roman"
-cover: "/covers/birchwood-bay.jpg"
+cover: "/covers/murder-at-the-bookshop.jpg"
 amazon_link: "https://www.amazon.ca/dp/B0HFPPJXYS"
 kindle_link: "https://www.amazon.ca/dp/B0HFQ22NR1"
 price_kindle: "6,49 CAD"
