@@ -205,7 +205,49 @@ export default function ArticlePage({ params: rawParams }) {
         type={['relations', 'relationships', 'relaciones', 'psychagogia', 'beziehungen', 'relazioni', 'relacionamentos', 'relaties', 'relationer', 'suhteet', 'forhold'].includes(category) ? 'manipulation' : 'bookMatch'}
       />
 
-      {/* Email Capture */}
+      {/* Brevo FR capture — French pages only (SDP_FR_LEAD_MAGNET list #6) */}
+      {lang === 'fr' && (
+        <div
+          style={{
+            background: '#f0f4ff',
+            border: '1px solid #c7d2fe',
+            borderRadius: '10px',
+            padding: '24px',
+            marginTop: '32px',
+            marginBottom: '24px',
+            textAlign: 'center',
+          }}
+        >
+          <h3 style={{ fontSize: '1.15rem', fontWeight: 700, color: '#1e3a5f', margin: '0 0 8px' }}>
+            Recevez nos meilleures ressources gratuitement
+          </h3>
+          <p style={{ fontSize: '0.95rem', color: '#475569', margin: '0 0 16px', lineHeight: 1.5 }}>
+            Guides pratiques, comparatifs exclusifs et conseils d&apos;experts — directement dans votre boîte mail.
+          </p>
+          <a
+            href="https://5d1b5799.sibforms.com/serve/MUIFALYO0hxf3b0JmTRfNyWGWgz-IWdHkx4TlNwyaQTPb-FdIil0Ilpq9fSf6YUdXvVSTKT0bXeUKOfOwmU4UyKzmDr9fIVrS-6uxO94_of62yGwIzblsGy_KZ89gF7WAelDM4dJUrISC-5u8K63NOxjmLvDo27booQsYRGdWLWLTeGI7XRZEsalFRRvBv_orxSgOa6XaiOIcGtWRg=="
+            target="_blank"
+            rel="noopener"
+            style={{
+              display: 'inline-block',
+              padding: '10px 28px',
+              background: '#2563eb',
+              color: '#fff',
+              borderRadius: '6px',
+              textDecoration: 'none',
+              fontWeight: 600,
+              fontSize: '0.95rem',
+            }}
+          >
+            S&apos;inscrire gratuitement →
+          </a>
+          <p style={{ fontSize: '0.75rem', color: '#94a3b8', margin: '12px 0 0', lineHeight: 1.4 }}>
+            En vous inscrivant, vous acceptez de recevoir nos emails. Désinscription possible à tout moment.
+          </p>
+        </div>
+      )}
+
+      {/* Email Capture (MailerLite — all languages) */}
       <EmailCapture lang={lang} source="article" variant="compact" />
 
       <div style={{ marginTop: '48px', paddingTop: '24px', borderTop: '1px solid var(--color-border)' }}>
