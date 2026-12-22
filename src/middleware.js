@@ -249,6 +249,48 @@ const GONE_SLUGS = new Set([
   // Anglais
   'literature-and-novels',
   'deutsche-ebooks',
+
+  // --- Ajouts GSC 2026-12-21 (URLs en 404 / explorée non indexée) ---
+  // Danois
+  'e-boger-dansk',
+  'litteratur-og-romaner',
+  'darlig-balance-efter-60',
+  'hvorfor-kan-jeg-ikke-slappe-af-i-hovedet',
+  // Néerlandais
+  'altijd-moe',
+  // Anglais
+  'the-hidden-sugar-energy-trap',
+  'why-most-people-lose-strength-after-60',
+  // Suédois
+  'praktiska-artiklar-and-guider-pa-svenska',
+  'forebygga-fall-efter-60-ar',
+  'privatokonomi',
+  // Malais
+  'artikel-bahasa-melayu-praktikal',
+  'kenapa-anda-mulai-tidak-stabil-saat-berjalan-setelah-usia-60',
+  'perangkap-tenaga-gula-yang-tersembunyi',
+  'why-malaysians-are-always-tired',
+  // Français
+  'gerer-son-budget',
+  'pourquoi-vous-perdez-lequilibre',
+  // Portugais
+  'artigos-praticos-em-portugues-and-guias-uteis',
+  'por-que-estou-sempre-cansado-',
+  // Polonais
+  'praktyczne-artykuly-i-poradniki-po-polsku',
+  'dlaczego-jestem-ciagle-zmeczony-mimo-snu',
+  'dlaczego-jestem-ciagle-zmeczony',
+  // Allemand
+  'warum-sie-ihr-gleichgewicht-verlieren',
+  // Indonésien
+  // Roumain
+  'cum-sa-obtii-tratament-medical-in-romania',
+  'sistemul-de-sanatate-din-romania',
+  // Finnois
+  'suomen-e-kirjat',
+  'ekirjat-senioreille-60',
+  'elinkustannukset-suomi',
+  'artikkelit-suomi',
 ]);
 
 export function middleware(request) {
@@ -269,10 +311,39 @@ export function middleware(request) {
     '/confidentialite': '/privacy-policy',
     '/mentions-legales': '/privacy-policy',
     '/contact': '/',
+    '/blogs': '/',
   };
   if (utilRedirects[pathname]) {
     const url = request.nextUrl.clone();
     url.pathname = utilRedirects[pathname];
+    return NextResponse.redirect(url, 301);
+  }
+
+  // ─── 2b. Redirections catégories articles mal indexées (GSC déc. 2026) ───
+  // ID: Google a indexé /entertainment/ au lieu de /hiburan/
+  // PL: /literatura/ au lieu de /rozrywka/
+  // FR: /employment/ au lieu de /emploi/
+  // EN: quelques articles dans la mauvaise catégorie
+  const articleRedirects = {
+    // ID entertainment → hiburan
+    '/articles/id/entertainment/id-cerita-horor-kos-kosan-indonesia': '/articles/id/hiburan/id-cerita-horor-kos-kosan-indonesia',
+    '/articles/id/entertainment/novel-supernatural-terbaik-2026': '/articles/id/hiburan/novel-supernatural-terbaik-2026',
+    '/articles/id/entertainment/cerita-seram-melayu-novel-misteri-supernatural': '/articles/id/hiburan/cerita-seram-melayu-novel-misteri-supernatural',
+    '/articles/id/entertainment/legenda-urban-indonesia-paling-seram-2026': '/articles/id/hiburan/legenda-urban-indonesia-paling-seram-2026',
+    '/articles/id/entertainment/novel-romance-supernatural-indonesia-terbaik': '/articles/id/hiburan/novel-romance-supernatural-indonesia-terbaik',
+    '/articles/id/entertainment/novel-horor-indonesia-terbaik-wajib-baca-2026': '/articles/id/hiburan/novel-horor-indonesia-terbaik-wajib-baca-2026',
+    // PL literatura → rozrywka
+    '/articles/pl/literatura/najlepsze-dark-romance-fantasy-2026': '/articles/pl/rozrywka/najlepsze-dark-romance-fantasy-2026',
+    // FR employment → emploi
+    '/articles/fr/employment/fr-prompts-chatgpt-agents-immobiliers': '/articles/fr/emploi/fr-prompts-chatgpt-agents-immobiliers',
+    // EN relationships ↔ entertainment (fichiers dans la mauvaise catégorie GSC)
+    '/articles/en/relationships/en-family-grief-guide': '/articles/en/relationships/en-family-grief-guide-v2',
+    '/articles/en/entertainment/signature-christmas-drinks-recipes-2026': '/articles/en/relationships/signature-christmas-drinks-recipes-2026',
+    '/articles/en/relationships/best-baltimore-crime-thrillers-detective-fiction': '/articles/en/entertainment/best-baltimore-crime-thrillers-detective-fiction',
+  };
+  if (articleRedirects[pathname]) {
+    const url = request.nextUrl.clone();
+    url.pathname = articleRedirects[pathname];
     return NextResponse.redirect(url, 301);
   }
 
