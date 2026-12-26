@@ -2,6 +2,7 @@ import './globals.css';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import GoogleAnalytics from '../components/GoogleAnalytics';
+import GeoAmazonRedirect from '../components/GeoAmazonRedirect';
 import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
@@ -74,6 +75,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <GoogleAnalytics />
+        <GeoAmazonRedirect />
         <Header />
         <main>{children}</main>
         <Footer />

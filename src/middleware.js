@@ -376,7 +376,19 @@ export function middleware(request) {
     );
   }
 
-  return NextResponse.next();
+  // ─── 5. Géo-détection : injecter le pays du visiteur via cookie ───
+  const response = NextResponse.next();
+  const country = request.headers.get('x-vercel-ip-country') || '';
+  if (country) {
+    response.cookies.set('visitor-country', country, {
+      httpOnly: false,   // doit être lisible par le JS client
+      secure: true,
+      sameSite: 'lax',
+      maxAge: 60 * 60 * 24 * 30,  // 30 jours
+      path: '/',
+    });
+  }
+  return response;
 }
 
 // Ne pas intercepter les fichiers statiques, images, API, etc.
