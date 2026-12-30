@@ -19,6 +19,8 @@ const ui = {
   sv: { title: "Vilken bok passar dig?", subtitle: "5 fragor for att hitta din bok", start: "Hitta min bok", question: "Fraga", of: "av", yourMatch: "Din perfekta bok", tryAgain: "Igen", seeAll: "Alla bocker", seeAllLink: "/boutique/sv", prev: "Tillbaka" },
   da: { title: "Hvilken bog passer til dig?", subtitle: "5 sporgsmal for at finde din bog", start: "Find min bog", question: "Sporgsmal", of: "af", yourMatch: "Din perfekte bog", tryAgain: "Igen", seeAll: "Alle boger", seeAllLink: "/boutique/da", prev: "Tilbage" },
   fi: { title: "Mika kirja sopii sinulle?", subtitle: "5 kysymysta loydetaksesi kirjasi", start: "Loyda kirjani", question: "Kysymys", of: "/", yourMatch: "Sinulle sopiva kirja", tryAgain: "Uudelleen", seeAll: "Kaikki kirjat", seeAllLink: "/boutique/fi", prev: "Takaisin" },
+  tr: { title: "Hangi kitap size gore?", subtitle: "Ideal kitabinizi bulmak icin 5 soru", start: "Kitabimi bul", question: "Soru", of: "/", yourMatch: "Size ozel kitap", tryAgain: "Tekrar dene", seeAll: "Tum kitaplar", seeAllLink: "/boutique/tr", prev: "Geri" },
+  ar: { title: "أي كتاب يناسبك؟", subtitle: "5 أسئلة لإيجاد كتابك المثالي", start: "اكتشف كتابك", question: "سؤال", of: "من", yourMatch: "كتابك المثالي", tryAgain: "أعد المحاولة", seeAll: "جميع الكتب", seeAllLink: "/boutique/ar", prev: "رجوع" },
 };
 
 const langLabels = {
