@@ -236,12 +236,45 @@ export const quizUI = {
     reco: makeReco("ストア哲学で感情をコントロール。", "ストイック・リセット", "/boutique/ja/stoic-reset"),
     bestOf: { text: "すべての本", link: "/articles/en/relationships/best-dark-psychology-books-2026" },
   },
+  tr: {
+    title: "Manipulasyona Acik Misiniz?",
+    subtitle: "Psikolojik savunma duzeyinizi kesfeden 15 soru",
+    start: "Teste Basla", next: "Sonraki", prev: "Onceki", seeResults: "Sonuclari Gor",
+    question: "Soru", of: "/", yourScore: "Puaniniz", outOf: "uzerinden",
+    tryAgain: "Tekrar Dene", share: "Paylas", readMore: "Rehberi oku",
+    guideLink: "/articles/en/relationships/best-dark-psychology-books-2026",
+    levels: {
+      high: { label: "Yuksek Savunmasizlik", color: "#dc3545", icon: "🔴", desc: "Manipulasyon taktiklerine karsi onemli olcude aciksiniz. Farkinda olmak ilk adimdir." },
+      moderate: { label: "Orta Savunmasizlik", color: "#fd7e14", icon: "🟠", desc: "Dogal savunmalariniz var ama kör noktalariniz mevcut." },
+      low: { label: "Dusuk Savunmasizlik", color: "#28a745", icon: "🟢", desc: "Guclu psikolojik savunmalariniz var." },
+      minimal: { label: "Minimum Savunmasizlik", color: "#0d6efd", icon: "🔵", desc: "Mukemmel farkindalik. Manipule edilmeniz cok zor." },
+    },
+    reco: makeReco("Manipulasyonu tanimlayin ve kendinizi koruyun.", "The Manipulation Red Flags", "/boutique/en/the-manipulation-red-flags"),
+    bestOf: { text: "Tum kitaplar", link: "/articles/en/relationships/best-dark-psychology-books-2026" },
+  },
+  ar: {
+    title: "هل أنت عرضة للتلاعب؟",
+    subtitle: "15 سؤالاً لاكتشاف مستوى دفاعك النفسي",
+    start: "ابدأ الاختبار", next: "التالي", prev: "السابق", seeResults: "عرض النتائج",
+    question: "سؤال", of: "من", yourScore: "نتيجتك", outOf: "من",
+    tryAgain: "أعد الاختبار", share: "مشاركة", readMore: "اقرأ الدليل الكامل",
+    guideLink: "/articles/en/relationships/best-dark-psychology-books-2026",
+    levels: {
+      high: { label: "قابلية عالية للتلاعب", color: "#dc3545", icon: "🔴", desc: "أنت معرض بشكل كبير لتكتيكات التلاعب. الوعي هو الخطوة الأولى." },
+      moderate: { label: "قابلية متوسطة", color: "#fd7e14", icon: "🟠", desc: "لديك دفاعات طبيعية لكن هناك نقاط ضعف يمكن استغلالها." },
+      low: { label: "قابلية منخفضة", color: "#28a745", icon: "🟢", desc: "لديك دفاعات نفسية قوية." },
+      minimal: { label: "قابلية ضئيلة", color: "#0d6efd", icon: "🔵", desc: "وعي ممتاز. من الصعب جداً التلاعب بك." },
+    },
+    reco: makeReco("تعلم كيف تكشف التلاعب وتحمي نفسك.", "The Manipulation Red Flags", "/boutique/en/the-manipulation-red-flags"),
+    bestOf: { text: "جميع الكتب", link: "/articles/en/relationships/best-dark-psychology-books-2026" },
+  },
 };
 
 export const langLabels = {
   en: "🇬🇧 English", fr: "🇫🇷 Francais", de: "🇩🇪 Deutsch", es: "🇪🇸 Espanol",
   it: "🇮🇹 Italiano", pt: "🇵🇹 Portugues", el: "🇬🇷 Ellinika", nl: "🇳🇱 Nederlands",
   pl: "🇵🇱 Polski", sv: "🇸🇪 Svenska", da: "🇩🇰 Dansk", fi: "🇫🇮 Suomi", ja: "🇯🇵 日本語",
+  tr: "🇹🇷 Turkce", ar: "🇸🇦 العربية",
 };
 
 /* ── Questions — ALL 13 languages translated ── */

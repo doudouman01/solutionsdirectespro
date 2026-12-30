@@ -25,6 +25,7 @@ const langLabels = {
   en: "🇬🇧 English", fr: "🇫🇷 Francais", de: "🇩🇪 Deutsch", es: "🇪🇸 Espanol",
   it: "🇮🇹 Italiano", pt: "🇵🇹 Portugues", el: "🇬🇷 Ellinika", nl: "🇳🇱 Nederlands",
   pl: "🇵🇱 Polski", sv: "🇸🇪 Svenska", da: "🇩🇰 Dansk", fi: "🇫🇮 Suomi", ja: "🇯🇵 日本語",
+  tr: "🇹🇷 Turkce", ar: "🇸🇦 العربية",
 };
 
 /* ── Questions — ALL translated per language, tags: nf (nonfiction) or fic (fiction) ── */
