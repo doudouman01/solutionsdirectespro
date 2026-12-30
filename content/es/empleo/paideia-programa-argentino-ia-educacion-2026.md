@@ -1,6 +1,6 @@
 ---
 title: "PAIDEIA: El Programa Argentino que Lleva la Inteligencia Artificial a las Aulas de Todo el Pais"
-description: "Argentina lanzo PAIDEIA y Buenos Aires formo 26,000 docentes en IA. Conozca el programa nacional, Docente Embajador IA y como los profesores argentinos estan liderando la transformacion."
+description: "Argentina lanzo PAIDEIA y Buenos Aires formo 26,000 docentes en IA. El programa nacional y Docente Embajador IA."
 date: "2026-12-30"
 ---
 

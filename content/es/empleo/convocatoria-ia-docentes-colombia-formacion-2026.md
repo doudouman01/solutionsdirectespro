@@ -1,6 +1,6 @@
 ---
 title: "Formacion en IA para Docentes en Colombia 2026: Convocatorias, Becas y Recursos Gratuitos"
-description: "Colombia ofrece convocatorias MinTIC, convenios internacionales y 865 programas de IA. Guia practica para docentes colombianos que quieren capacitarse en inteligencia artificial."
+description: "Convocatorias MinTIC, convenios y 865 programas de IA. Guia para docentes colombianos que quieren capacitarse en IA."
 date: "2026-12-30"
 ---
 

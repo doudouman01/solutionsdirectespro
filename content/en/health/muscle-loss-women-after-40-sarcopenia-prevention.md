@@ -1,6 +1,6 @@
 ---
 title: "Muscle Loss in Women After 40: Why Sarcopenia Accelerates During Menopause and How to Fight Back"
-description: "Women lose muscle mass twice as fast as men after 40. Learn why the menopausal transition accelerates sarcopenia, how much muscle you are really losing, and the proven strategies to protect it."
+description: "Women lose muscle 2x faster than men after 40. Learn why menopause accelerates sarcopenia and proven strategies to fight back."
 date: "2026-12-30"
 ---
 

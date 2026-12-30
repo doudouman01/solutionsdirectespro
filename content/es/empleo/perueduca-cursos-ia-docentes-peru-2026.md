@@ -1,6 +1,6 @@
 ---
 title: "PeruEduca 2026: Cursos Gratuitos de IA para Docentes Peruanos y el Proyecto DocenteTec"
-description: "El MINEDU de Peru ofrece cursos gratuitos de IA en PeruEduca y el proyecto DocenteTec. Conozca los recursos, certificaciones y como el sistema educativo peruano integra la inteligencia artificial."
+description: "El MINEDU ofrece cursos gratuitos de IA en PeruEduca y DocenteTec. Recursos y certificaciones para docentes peruanos."
 date: "2026-12-30"
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Decalogo de IA del MEN Colombia 2026: Lo Que Todo Docente Colombiano Debe Saber"
-description: "El Ministerio de Educacion de Colombia publico su Decalogo de IA para la educacion superior. Conozca los 10 principios, la convocatoria MinTIC y como integrar la IA en su aula."
+description: "El MEN Colombia publico su Decalogo de IA para educacion superior. Los 10 principios y como integrar la IA en su aula."
 date: "2026-12-30"
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Thyroid Problems in Women Over 40: The Symptoms Most Doctors Overlook and What You Can Do"
-description: "Women are 5 to 8 times more likely than men to develop thyroid issues. Learn the overlooked symptoms of thyroid dysfunction after 40 and the steps to get properly diagnosed and treated."
+description: "Women are 5-8x more likely to develop thyroid issues. Learn the overlooked symptoms after 40 and how to get properly diagnosed."
 date: "2026-12-30"
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "IA en la Educacion Paraguaya: Del MEC a las Aulas, una Transformacion Necesaria"
-description: "Paraguay avanza en la integracion de la IA en educacion con bachilleratos, tutores IA y seminarios MERCOSUR. Que necesitan los docentes paraguayos para liderar este cambio."
+description: "Paraguay avanza con bachilleratos IA, tutores y seminarios MERCOSUR. Que necesitan los docentes para liderar el cambio."
 date: "2026-12-30"
 ---
 

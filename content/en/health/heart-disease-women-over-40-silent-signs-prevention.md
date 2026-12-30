@@ -1,6 +1,6 @@
 ---
 title: "Heart Disease in Women Over 40: The Silent Signs Most Women Miss and How to Protect Yourself"
-description: "Heart disease is the leading killer of women over 40, yet most don't recognize the warning signs. Learn the silent symptoms, risk factors, and science-backed prevention strategies every woman needs to know."
+description: "Heart disease kills more women than cancer. Learn the silent signs women over 40 miss and science-backed prevention strategies."
 date: "2026-12-30"
 ---
 

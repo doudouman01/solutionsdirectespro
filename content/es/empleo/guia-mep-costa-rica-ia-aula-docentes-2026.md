@@ -1,6 +1,6 @@
 ---
 title: "Guia Oficial del MEP Costa Rica para Usar IA en el Aula: Que Puede y Que No Puede Hacer un Docente"
-description: "El MEP de Costa Rica publico la guia oficial de IA para docentes con apoyo de UNESCO. Conozca lo permitido, lo prohibido y como integrar la IA en su practica pedagogica costarricense."
+description: "Guia oficial del MEP con apoyo UNESCO. Lo permitido, lo prohibido y como integrar la IA en el aula costarricense."
 date: "2026-12-30"
 ---
 

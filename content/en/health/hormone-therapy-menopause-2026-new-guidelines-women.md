@@ -1,6 +1,6 @@
 ---
 title: "Hormone Therapy for Menopause in 2026: What the New Guidelines Mean for Women Over 40"
-description: "New ACOG guidelines strongly endorse hormone therapy for menopause symptoms. Learn what changed, who qualifies, transdermal vs oral estrogen, and the nonhormonal alternatives now available."
+description: "New ACOG 2026 guidelines endorse hormone therapy for menopause. Learn what changed, who qualifies, and nonhormonal alternatives."
 date: "2026-12-30"
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Health Screenings Every Woman Over 40 Needs: The Complete Checklist That Could Save Your Life"
-description: "From mammograms to DEXA scans, here are the 12 essential health screenings every woman over 40 should schedule — with expert-recommended timing and what each test catches early."
+description: "The 12 essential health screenings every woman over 40 needs, with expert-recommended timing and what each test catches early."
 date: "2026-12-30"
 ---
 

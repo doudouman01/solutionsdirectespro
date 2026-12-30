@@ -1,6 +1,6 @@
 ---
 title: "Buenos Aires Formo 26,000 Docentes en IA: Lecciones para Toda America Latina"
-description: "La Ciudad de Buenos Aires capacito a 26,000 docentes en IA con cursos adaptados por nivel. Que hicieron bien, que pueden replicar otros paises y como usted puede beneficiarse."
+description: "Buenos Aires capacito 26,000 docentes en IA con cursos por nivel. Que hicieron bien y lecciones para America Latina."
 date: "2026-12-30"
 ---
 

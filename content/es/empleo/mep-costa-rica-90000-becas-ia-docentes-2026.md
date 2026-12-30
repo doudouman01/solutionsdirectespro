@@ -1,6 +1,6 @@
 ---
 title: "MEP Costa Rica Lanza 90,000 Becas de IA para Docentes: Todo lo que Necesita Saber en 2026"
-description: "El MEP de Costa Rica ofrece 90,000 becas gratuitas para capacitar docentes en IA. Conozca como inscribirse, que cubre el programa y la guia oficial para usar IA en el aula costarricense."
+description: "El MEP ofrece 90,000 becas gratuitas para capacitar docentes en IA. Como inscribirse y que cubre el programa."
 date: "2026-12-30"
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Paraguay Estrena el Primer Bachillerato Publico en IA: Que Significa para los Docentes Paraguayos"
-description: "Coronel Oviedo tendra el primer bachillerato publico en IA del Paraguay. Conozca los proyectos piloto, el seminario MERCOSUR y como los profesores paraguayos pueden prepararse."
+description: "Coronel Oviedo estrena el primer bachillerato publico en IA del Paraguay. Proyectos piloto y como prepararse."
 date: "2026-12-30"
 ---
 

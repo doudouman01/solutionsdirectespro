@@ -1,6 +1,6 @@
 ---
 title: "Guia PotencIA del MINEDUC: Herramientas Practicas de IA para el Aula Chilena en 2026"
-description: "El MINEDUC de Chile lanzo la guia PotencIA el Aprendizaje con herramientas de IA para docentes. Conozca los recursos disponibles, los cursos gratuitos y como aplicarlos en su sala de clases."
+description: "El MINEDUC lanzo la guia PotencIA con herramientas de IA para docentes. Recursos, cursos gratuitos y como aplicarlos."
 date: "2026-12-30"
 ---
 

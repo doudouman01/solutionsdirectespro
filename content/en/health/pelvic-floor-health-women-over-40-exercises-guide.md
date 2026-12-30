@@ -1,6 +1,6 @@
 ---
 title: "Pelvic Floor Health After 40: The Exercises and Strategies Every Woman Needs to Know"
-description: "72% of women experience pelvic floor issues. Learn why your pelvic floor weakens after 40, which exercises actually strengthen it, and when to seek professional help."
+description: "72% of women face pelvic floor issues. Learn why it weakens after 40, which exercises work, and when to seek help."
 date: "2026-12-30"
 ---
 

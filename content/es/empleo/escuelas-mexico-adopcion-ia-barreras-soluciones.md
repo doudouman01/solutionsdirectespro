@@ -1,6 +1,6 @@
 ---
 title: "Por Que Solo el 5% de Escuelas en Mexico Adoptan la IA Oficialmente y Como Cambiar Eso"
-description: "El 93% de docentes mexicanos usa IA pero solo el 5% de instituciones la adopta oficialmente. Analisis de las barreras y soluciones concretas para directivos y profesores."
+description: "93% de docentes usa IA pero solo 5% de escuelas la adopta. Barreras y soluciones concretas para directivos y profesores."
 date: "2026-12-30"
 ---
 

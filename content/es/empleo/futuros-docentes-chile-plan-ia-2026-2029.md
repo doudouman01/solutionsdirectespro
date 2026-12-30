@@ -1,6 +1,6 @@
 ---
 title: "Futuros Docentes 2026-2029: El Plan de Chile para Formar Profesores en Inteligencia Artificial"
-description: "Chile lanzo el convenio Futuros Docentes 2026-2029 para formar profesores en IA. Conozca el plan, la guia PotencIA del MINEDUC y los cursos gratuitos disponibles para docentes chilenos."
+description: "Chile lanzo Futuros Docentes 2026-2029 para formar profesores en IA. El plan, la guia PotencIA y cursos gratuitos."
 date: "2026-12-30"
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "El 80% de Docentes Espanoles Ya Usa IA: Como Aprovecharla Segun la LOMLOE en 2026"
-description: "8 de cada 10 profesores en Espana usan IA generativa. Conozca las herramientas disponibles, los cursos del Ministerio y como integrar la IA dentro del marco LOMLOE."
+description: "8 de 10 profesores en Espana usan IA generativa. Herramientas, cursos del Ministerio e integracion con la LOMLOE."
 date: "2026-12-30"
 ---
 

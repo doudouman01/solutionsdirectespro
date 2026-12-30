@@ -1,6 +1,6 @@
 ---
 title: "IA y Educacion en Bolivia: Desafios y Oportunidades para los Docentes Bolivianos en 2026"
-description: "Bolivia enfrenta desafios unicos para integrar la IA en la educacion. Conozca las iniciativas universitarias, los talleres disponibles y como los profesores bolivianos pueden comenzar hoy."
+description: "Bolivia enfrenta desafios unicos para integrar la IA en educacion. Iniciativas, talleres y como comenzar hoy."
 date: "2026-12-30"
 ---
 

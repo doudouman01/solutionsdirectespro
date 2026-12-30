@@ -1,6 +1,6 @@
 ---
 title: "Osteoporosis Prevention for Women Over 40: How to Build Stronger Bones Before It's Too Late"
-description: "One in three women over 50 will experience an osteoporotic fracture. Learn the science-backed strategies to strengthen your bones after 40 — before bone loss becomes irreversible."
+description: "1 in 3 women over 50 will fracture a bone. Learn how to strengthen your bones after 40 before bone loss becomes irreversible."
 date: "2026-12-30"
 ---
 

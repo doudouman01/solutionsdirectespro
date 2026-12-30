@@ -1,6 +1,6 @@
 ---
 title: "Herramientas de IA para Profesores en Espana 2026: De IGNITE Copilot al Aula LOMLOE"
-description: "IGNITE Copilot, cursos del Ministerio y Google for Education: las herramientas de IA disponibles para docentes espanoles en 2026 y como integrarlas en el marco LOMLOE."
+description: "IGNITE Copilot, cursos del Ministerio y Google: herramientas de IA para docentes espanoles y como usarlas con LOMLOE."
 date: "2026-12-30"
 ---
 

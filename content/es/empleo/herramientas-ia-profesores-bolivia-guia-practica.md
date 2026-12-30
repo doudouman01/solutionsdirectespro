@@ -1,6 +1,6 @@
 ---
 title: "Herramientas de IA para Profesores Bolivianos: Guia Practica para Comenzar en 2026"
-description: "Guia practica de herramientas de IA gratuitas y accesibles para docentes en Bolivia. Prompts para planificacion, evaluacion y diferenciacion pedagogica adaptados al contexto boliviano."
+description: "Herramientas de IA gratuitas para docentes en Bolivia. Prompts para planificacion, evaluacion y diferenciacion pedagogica."
 date: "2026-12-30"
 ---
 

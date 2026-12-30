@@ -1,6 +1,6 @@
 ---
 title: "Proyecto DocenteTec Peru: Como el MINEDU Transforma la Formacion Docente con Inteligencia Artificial"
-description: "El MINEDU del Peru impulsa la formacion en IA con DocenteTec, Tecnotic 2026 y convenios con Cisco. Guia para docentes peruanos que quieren integrar la IA en su practica pedagogica."
+description: "DocenteTec, Tecnotic 2026 y convenios Cisco: guia para docentes peruanos que quieren integrar la IA en su practica."
 date: "2026-12-30"
 ---
 

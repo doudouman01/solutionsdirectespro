@@ -1,6 +1,6 @@
 ---
 title: "IA en la Educacion en Mexico 2026: Que Revela la Encuesta de la SEP y Como Prepararse como Docente"
-description: "9 de cada 10 estudiantes usan IA pero solo el 5% de escuelas la adoptan oficialmente. Descubra que dice la SEP y como los profesores mexicanos pueden integrar la IA en sus aulas."
+description: "9 de 10 estudiantes usan IA pero solo 5% de escuelas la adoptan. Que dice la SEP y como prepararse como docente mexicano."
 date: "2026-12-30"
 ---
 
