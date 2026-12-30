@@ -1,0 +1,25 @@
+---
+title: "IA Express — Profesores: 66 Prompts Profesionales, 5 Flujos de Trabajo y el Metodo CREA para Transformar su Practica Docente con Inteligencia Artificial"
+type: "nonfiction"
+cover: "/covers/ia-express-profesores.png"
+amazon_link: "https://www.amazon.com/dp/B0HYDL96JK?tag=mypagematch20-20"
+kindle_link: "https://www.amazon.com.mx/dp/B0HY7VSM71"
+google_play_link: "https://play.google.com/store/books/details?id=tapIEgAAQBAJ"
+price_kindle: "$9.99"
+price_paperback: "$24.99"
+price_google: "$9.99"
+market: "ES"
+category: "ai-express"
+pages: 441
+language: "Espanol"
+genre: "Educacion / Inteligencia Artificial / Desarrollo Profesional Docente"
+excerpt: "La inteligencia artificial esta transformando la educacion en todo el mundo hispanohablante. Este libro le entrega las herramientas concretas para integrar la IA en su practica docente: 66 prompts profesionales listos para usar, 5 flujos de trabajo probados y el Metodo CREA adaptado a los sistemas educativos de Espana, Mexico, Colombia, Argentina y Chile. No es teoria — es accion."
+learn:
+  - "66 prompts profesionales para planificacion, evaluacion y diferenciacion pedagogica"
+  - "5 flujos de trabajo completos adaptados al aula real"
+  - "El Metodo CREA aplicado a la ensenanza: Contextualizar, Replantear, Ejecutar, Adaptar"
+  - "Cumplimiento normativo: LOMLOE (Espana), SEP (Mexico), MEN (Colombia), Ley 26.206 (Argentina)"
+  - "5 casos de exito reales de docentes en Ciudad de Mexico, Madrid, Bogota, Buenos Aires y Santiago"
+  - "Estrategias de diferenciacion pedagogica con IA para todos los niveles"
+  - "Herramientas de evaluacion automatizada y retroalimentacion personalizada"
+---
