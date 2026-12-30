@@ -706,7 +706,7 @@ export default function ProductPage({ params }) {
   };
 
   return (
-    <div className="product-page">
+    <div className="product-page" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

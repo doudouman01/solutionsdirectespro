@@ -2013,3 +2013,19 @@ a {
   .email-capture-text h3 { font-size: 1.25rem; }
 }
 
+
+/* ── RTL support for Arabic (ar) ── */
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+[dir="rtl"] .article-content,
+[dir="rtl"] .boutique-grid,
+[dir="rtl"] .product-detail {
+  direction: rtl;
+  text-align: right;
+}
+[dir="rtl"] .back-link {
+  direction: ltr;
+  unicode-bidi: embed;
+}

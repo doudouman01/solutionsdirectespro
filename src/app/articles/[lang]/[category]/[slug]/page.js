@@ -153,7 +153,7 @@ export default function ArticlePage({ params: rawParams }) {
   } : null;
 
   return (
-    <article className="article-page">
+    <article className="article-page" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

@@ -160,6 +160,30 @@ const emailT = {
     error: "エラーが発生しました。もう一度お試しください。",
     privacy: "スパムなし。いつでも解除可能。",
   },
+  tr: {
+    title: "Ucretsiz kitap onerileri alin",
+    subtitle: "Toplulugumuza katilin ve secilmis kitaplar, ozel rehberler ve pratik ipuclari alin.",
+    placeholder: "E-postaniz",
+    namePlaceholder: "Adiniz",
+    cta: "Abone ol — Ucretsiz",
+    sending: "Kaydediliyor...",
+    success: "Hosgeldiniz! Gelen kutunuzu kontrol edin.",
+    already: "Zaten abonesiniz!",
+    error: "Bir hata olustu. Tekrar deneyin.",
+    privacy: "Spam yok. Istediginiz zaman iptal edin.",
+  },
+  ar: {
+    title: "احصل على توصيات قراءة مجانية",
+    subtitle: "انضم إلى مجتمعنا واحصل على كتب مختارة وأدلة حصرية ونصائح عملية مباشرة في بريدك.",
+    placeholder: "بريدك الإلكتروني",
+    namePlaceholder: "اسمك الأول",
+    cta: "اشترك — مجاناً",
+    sending: "جارٍ التسجيل...",
+    success: "!أهلاً بك! تحقق من بريدك",
+    already: "!أنت مشترك بالفعل",
+    error: "حدث خطأ. حاول مرة أخرى.",
+    privacy: "بدون إزعاج. إلغاء الاشتراك في أي وقت.",
+  },
 };
 
 function getT(lang) {

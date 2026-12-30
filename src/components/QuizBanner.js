@@ -67,6 +67,16 @@ const quizT = {
     manipulation: { title: "🧠 操作されやすいですか？", desc: "心理的防御レベルを発見する15の質問。", cta: "テスト開始 →" },
     both: { title: "🎯 無料インタラクティブクイズ", subtitle: "2分以内に自分について何かを発見しましょう。" },
   },
+  tr: {
+    bookMatch: { title: "📚 Sizin icin hangi kitap?", desc: "1 dakikalik testle kisisel onerinizi alin.", cta: "Kitabimi bul →" },
+    manipulation: { title: "🧠 Manipulasyona acik misiniz?", desc: "Psikolojik savunma duzeyinizi kesfeden 15 soru.", cta: "Teste basla →" },
+    both: { title: "🎯 Ucretsiz interaktif testler", subtitle: "2 dakikada kendiniz hakkinda bir sey kesfedin." },
+  },
+  ar: {
+    bookMatch: { title: "📚 ما هو كتابك المثالي؟", desc: "اختبار دقيقة واحدة للحصول على توصية مخصصة.", cta: "← اكتشف كتابك" },
+    manipulation: { title: "🧠 هل أنت عرضة للتلاعب؟", desc: "15 سؤالاً لاكتشاف مستوى دفاعك النفسي.", cta: "← ابدأ الاختبار" },
+    both: { title: "🎯 اختبارات تفاعلية مجانية", subtitle: "اكتشف شيئاً عن نفسك في أقل من دقيقتين." },
+  },
 };
 
 function getT(lang) {
