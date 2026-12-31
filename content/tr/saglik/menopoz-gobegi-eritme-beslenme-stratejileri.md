@@ -79,4 +79,15 @@ Kortizol — stres hormonu — ozellikle karin bolgesinde yag depolanmasini teti
 
 ---
 
+## Ayrica Okuyun
+
+- [40 Yasindan Sonra Kilo Aldiran 5 Kritik Hata ve Cozumleri](/articles/tr/saglik/40-yas-sonrasi-kilo-aldiran-hatalar-rehber)
+- [Zayiflama Ignelerine Dogal Alternatif: 79 TRY vs 18.000 TRY](/articles/tr/saglik/zayiflama-ignesi-dogal-alternatif-kitap-rehber)
+- [Turk Mutfagiyla Saglikli Kilo Verme: Yerli Diyet Rehberi](/articles/tr/saglik/turk-mutfagiyla-kilo-verme-yerli-diyet-rehberi)
+- [Sabah Rutini: Telefonsuz Ilk 60 Dakika Rehberi](/articles/tr/saglik/sabah-rutini-telefonsuz-60-dakika-rehber)
+
+📚 **Diger kitaplarimiz:** [14 Gunluk Dopamin Sifirlamasi](/boutique/tr/14-gunluk-dopamin-sifirlamasi) — Beyninizi sifirlayin, hayatinizi geri alin.
+
+---
+
 *Kaynaklar: TUIK 2025 Turkiye Saglik Arastirmasi, TGRT Haber "Menopoz Gobegine Elveda", CNN Turk "Menopozu Ikinci Bahara Donusturmek", Posta "Menopozda Yaglanma"*

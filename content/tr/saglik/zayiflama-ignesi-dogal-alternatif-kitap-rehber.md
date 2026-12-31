@@ -56,4 +56,15 @@ Turkiye'de her 5 kisiden biri obez ve TUIK verileri bu oranin her yil arttigini 
 
 ---
 
+## Ayrica Okuyun
+
+- [40 Yasindan Sonra Kilo Aldiran 5 Kritik Hata ve Cozumleri](/articles/tr/saglik/40-yas-sonrasi-kilo-aldiran-hatalar-rehber)
+- [Menopoz Gobegi Nasil Eritilir? Bilimsel Beslenme Stratejileri](/articles/tr/saglik/menopoz-gobegi-eritme-beslenme-stratejileri)
+- [Turk Mutfagiyla Saglikli Kilo Verme: Yerli Diyet Rehberi](/articles/tr/saglik/turk-mutfagiyla-kilo-verme-yerli-diyet-rehberi)
+- [Dopamin Detoksu Nasil Yapilir? 14 Gunluk Rehber](/articles/tr/saglik/dopamin-detoksu-nasil-yapilir-14-gunluk-rehber)
+
+📚 **Diger kitaplarimiz:** [14 Gunluk Dopamin Sifirlamasi](/boutique/tr/14-gunluk-dopamin-sifirlamasi) — Beyninizi sifirlayin, hayatinizi geri alin.
+
+---
+
 *Kaynaklar: TBMM Soru Onergesi (Aralik 2026), Posta "GLP-1 ve Dogal Besinler", TUIK Saglik Arastirmasi 2025, Cumhuriyet, Haberturk*

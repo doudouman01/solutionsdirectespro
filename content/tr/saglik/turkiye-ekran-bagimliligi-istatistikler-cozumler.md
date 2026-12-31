@@ -49,6 +49,10 @@ Ve en onemli detay: ebeveynlerin kendi ekran kullanimini duzenlemesi. Cocuklar o
 - [Dopamin detoksu nasil yapilir: 14 gunluk rehber](/articles/tr/saglik/dopamin-detoksu-nasil-yapilir-14-gunluk-rehber)
 - [Cocuklarda ekran bagimliligi: ebeveynler icin rehber](/articles/tr/saglik/cocuklarda-ekran-bagimliligi-ebeveyn-rehberi)
 - [Sabah rutini nasil olusturulur: telefonsuz 60 dakika](/articles/tr/saglik/sabah-rutini-telefonsuz-60-dakika-rehber)
+- [Zayiflama Ignelerine Dogal Alternatif: 79 TRY vs 18.000 TRY](/articles/tr/saglik/zayiflama-ignesi-dogal-alternatif-kitap-rehber)
+- [Menopoz Gobegi Nasil Eritilir? Bilimsel Stratejiler](/articles/tr/saglik/menopoz-gobegi-eritme-beslenme-stratejileri)
+
+📚 **Yeni kitabimiz:** [40 Yas Sonrasi Kilo Verme Rehberi](/boutique/tr/40-yas-sonrasi-kilo-verme-rehberi) — Bilime dayali 90 gunluk beslenme ve egzersiz plani.
 
 ---
 

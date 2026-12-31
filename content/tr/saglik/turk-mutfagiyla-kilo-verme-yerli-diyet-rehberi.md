@@ -82,4 +82,15 @@ Zayiflama ignelerine **9.000-18.000 TRY** odemeye gerek yok. Cozum mutfaginizda 
 
 ---
 
+## Ayrica Okuyun
+
+- [40 Yasindan Sonra Kilo Aldiran 5 Kritik Hata ve Cozumleri](/articles/tr/saglik/40-yas-sonrasi-kilo-aldiran-hatalar-rehber)
+- [Zayiflama Ignelerine Dogal Alternatif: 79 TRY vs 18.000 TRY](/articles/tr/saglik/zayiflama-ignesi-dogal-alternatif-kitap-rehber)
+- [Menopoz Gobegi Nasil Eritilir? Bilimsel Beslenme Stratejileri](/articles/tr/saglik/menopoz-gobegi-eritme-beslenme-stratejileri)
+- [Dopamin Detoksu Nasil Yapilir? 14 Gunluk Rehber](/articles/tr/saglik/dopamin-detoksu-nasil-yapilir-14-gunluk-rehber)
+
+📚 **Diger kitaplarimiz:** [14 Gunluk Dopamin Sifirlamasi](/boutique/tr/14-gunluk-dopamin-sifirlamasi) — Beyninizi sifirlayin, hayatinizi geri alin.
+
+---
+
 *Kaynaklar: TUIK 2025 Turkiye Saglik Arastirmasi, Kitapyurdu "Saglikli Beslenme-Diyet" Kategori Verileri, Gazi Universitesi "Turk Mutfagi ve Saglikli Beslenme" Arastirmasi, GoTurkiye "Mediterranean Turkish Diet"*

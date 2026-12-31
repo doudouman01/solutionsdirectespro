@@ -69,6 +69,10 @@ Acibadem Hastanesi'nin Google Turkiye'de en cok okunan iceriklerinden biri, dopa
 - [Turkiye'de ekran bagimliligi krizi: istatistikler ve cozumler](/articles/tr/saglik/turkiye-ekran-bagimliligi-istatistikler-cozumler)
 - [Cocuklarda ekran bagimliligi: ebeveynler icin rehber](/articles/tr/saglik/cocuklarda-ekran-bagimliligi-ebeveyn-rehberi)
 - [Sabah rutini nasil olusturulur: telefonsuz 60 dakika](/articles/tr/saglik/sabah-rutini-telefonsuz-60-dakika-rehber)
+- [40 Yasindan Sonra Kilo Aldiran 5 Kritik Hata](/articles/tr/saglik/40-yas-sonrasi-kilo-aldiran-hatalar-rehber)
+- [Turk Mutfagiyla Saglikli Kilo Verme Rehberi](/articles/tr/saglik/turk-mutfagiyla-kilo-verme-yerli-diyet-rehberi)
+
+📚 **Yeni kitabimiz:** [40 Yas Sonrasi Kilo Verme Rehberi](/boutique/tr/40-yas-sonrasi-kilo-verme-rehberi) — Bilime dayali 90 gunluk beslenme ve egzersiz plani.
 
 ---
 

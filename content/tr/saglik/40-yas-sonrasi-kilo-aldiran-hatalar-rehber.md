@@ -68,4 +68,15 @@ Zayiflama ignelerine **300 kat daha ucuz bir alternatif** ariyorsaniz, bu rehber
 
 ---
 
+## Ayrica Okuyun
+
+- [Zayiflama Ignelerine Dogal Alternatif: 79 TRY vs 18.000 TRY](/articles/tr/saglik/zayiflama-ignesi-dogal-alternatif-kitap-rehber)
+- [Menopoz Gobegi Nasil Eritilir? Bilimsel Beslenme Stratejileri](/articles/tr/saglik/menopoz-gobegi-eritme-beslenme-stratejileri)
+- [Turk Mutfagiyla Saglikli Kilo Verme: Yerli Diyet Rehberi](/articles/tr/saglik/turk-mutfagiyla-kilo-verme-yerli-diyet-rehberi)
+- [Sabah Rutini: Telefonsuz Ilk 60 Dakika Rehberi](/articles/tr/saglik/sabah-rutini-telefonsuz-60-dakika-rehber)
+
+📚 **Diger kitaplarimiz:** [14 Gunluk Dopamin Sifirlamasi](/boutique/tr/14-gunluk-dopamin-sifirlamasi) — Beyninizi sifirlayin, hayatinizi geri alin.
+
+---
+
 *Kaynaklar: TUIK 2025 Turkiye Saglik Arastirmasi, TUSEB BMI Raporu 2025, Dunya Saglik Orgutu (DSO)*

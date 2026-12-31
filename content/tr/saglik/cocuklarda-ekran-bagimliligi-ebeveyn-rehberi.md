@@ -49,6 +49,10 @@ Eger cocugunuz telefonu elinizden alindiginda siddetli tepkiler veriyorsa, uyku 
 - [Dopamin detoksu nasil yapilir: 14 gunluk rehber](/articles/tr/saglik/dopamin-detoksu-nasil-yapilir-14-gunluk-rehber)
 - [Turkiye'de ekran bagimliligi krizi: istatistikler ve cozumler](/articles/tr/saglik/turkiye-ekran-bagimliligi-istatistikler-cozumler)
 - [Sabah rutini nasil olusturulur: telefonsuz 60 dakika](/articles/tr/saglik/sabah-rutini-telefonsuz-60-dakika-rehber)
+- [40 Yasindan Sonra Kilo Aldiran 5 Kritik Hata](/articles/tr/saglik/40-yas-sonrasi-kilo-aldiran-hatalar-rehber)
+- [Turk Mutfagiyla Saglikli Kilo Verme Rehberi](/articles/tr/saglik/turk-mutfagiyla-kilo-verme-yerli-diyet-rehberi)
+
+📚 **Yeni kitabimiz:** [40 Yas Sonrasi Kilo Verme Rehberi](/boutique/tr/40-yas-sonrasi-kilo-verme-rehberi) — Bilime dayali 90 gunluk beslenme ve egzersiz plani.
 
 ---
 
