@@ -116,6 +116,20 @@ const questions = {
     { q: "Suurin haaste?", a: [{ text: "Manipuloiva henkilo", tags: ["nf"] }, { text: "Viivyttely", tags: ["nf"] }, { text: "Stressi tai tunnesaately", tags: ["nf"] }, { text: "Tarvitsen tauon", tags: ["fic"] }, { text: "Kasvaa ilman uupumista", tags: ["nf"] }] },
     { q: "Aikaa lukea?", a: [{ text: "Lyhyet — alle 200 sivua", tags: ["nf"] }, { text: "Keskipitkia — 200-350", tags: ["nf"] }, { text: "400+ sivun romaani", tags: ["fic"] }, { text: "Tulostettavia tyokaluja", tags: ["nf"] }, { text: "Digitaalinen", tags: ["nf"] }] },
   ],
+  tr: [
+    { q: "Su anda ne ariyorsunuz?", a: [{ text: "Kendimi toksik insanlardan korumak", tags: ["nf"] }, { text: "Hayatimi duzenlemek", tags: ["nf"] }, { text: "Zihinsel guc ve disiplin olusturmak", tags: ["nf"] }, { text: "Guzel bir hikayeye dalmak", tags: ["fic"] }, { text: "Kariyerimi buyutmek", tags: ["nf"] }] },
+    { q: "Sizi en iyi hangisi tanimlar?", a: [{ text: "Duygulara cok hizli tepki veriyorum", tags: ["nf"] }, { text: "Islere baslamakta zorlaniyorum", tags: ["nf"] }, { text: "Teori degil, pratik araclar istiyorum", tags: ["nf"] }, { text: "Kurgusal dunyalara dalmaya bayiliyorum", tags: ["fic"] }, { text: "Insanlari daha iyi anlamak istiyorum", tags: ["nf"] }] },
+    { q: "Ne tur icerik tercih edersiniz?", a: [{ text: "Adim adim rehberler", tags: ["nf"] }, { text: "Psikoloji ve davranis bilgisi", tags: ["nf"] }, { text: "Romans, gerilim veya macera", tags: ["fic"] }, { text: "Felsefe ve dusunce cerceveleri", tags: ["nf"] }, { text: "Kontrol listeleri ve sablonlar", tags: ["nf"] }] },
+    { q: "En buyuk zorlurgunuz nedir?", a: [{ text: "Hayatimdaki manipulatif bir kisi", tags: ["nf"] }, { text: "Erteleme ve bunalmislik", tags: ["nf"] }, { text: "Stres veya duygusal kontrol", tags: ["nf"] }, { text: "Gerceklikten bir mola almak lazim", tags: ["fic"] }, { text: "Tukenmeden buyumek", tags: ["nf"] }] },
+    { q: "Okumak icin ne kadar zamaniniz var?", a: [{ text: "Kisa — 200 sayfanin altinda", tags: ["nf"] }, { text: "Orta — 200-350 sayfa", tags: ["nf"] }, { text: "400+ sayfa roman, sorun degil", tags: ["fic"] }, { text: "Yazdirilabilir araclar, okuma degil", tags: ["nf"] }, { text: "Dijital format tercih ederim", tags: ["nf"] }] },
+  ],
+  ar: [
+    { q: "ماذا تبحث عنه الآن؟", a: [{ text: "حماية نفسي من الأشخاص السامين", tags: ["nf"] }, { text: "تنظيم حياتي", tags: ["nf"] }, { text: "بناء القوة الذهنية والانضباط", tags: ["nf"] }, { text: "الغوص في قصة رائعة", tags: ["fic"] }, { text: "تطوير مسيرتي المهنية", tags: ["nf"] }] },
+    { q: "أي وصف ينطبق عليك أكثر؟", a: [{ text: "أتفاعل بسرعة مع العواطف", tags: ["nf"] }, { text: "أجد صعوبة في بدء المهام", tags: ["nf"] }, { text: "أريد أدوات عملية وليس نظريات", tags: ["nf"] }, { text: "أحب الانغماس في عوالم خيالية", tags: ["fic"] }, { text: "أريد فهم الناس بشكل أفضل", tags: ["nf"] }] },
+    { q: "ما نوع المحتوى الذي تفضله؟", a: [{ text: "أدلة خطوة بخطوة", tags: ["nf"] }, { text: "رؤى نفسية وسلوكية", tags: ["nf"] }, { text: "رومانسية أو تشويق أو مغامرة", tags: ["fic"] }, { text: "فلسفة وأطر فكرية", tags: ["nf"] }, { text: "قوائم مراجعة وقوالب", tags: ["nf"] }] },
+    { q: "ما هو أكبر تحدٍّ تواجهه؟", a: [{ text: "شخص متلاعب في حياتي", tags: ["nf"] }, { text: "التسويف والإرهاق", tags: ["nf"] }, { text: "التوتر أو التحكم بالعواطف", tags: ["nf"] }, { text: "أحتاج استراحة من الواقع", tags: ["fic"] }, { text: "النمو دون الاحتراق", tags: ["nf"] }] },
+    { q: "كم من الوقت لديك للقراءة؟", a: [{ text: "قصير — أقل من 200 صفحة", tags: ["nf"] }, { text: "متوسط — 200-350 صفحة", tags: ["nf"] }, { text: "رواية 400+ صفحة، لا مشكلة", tags: ["fic"] }, { text: "أدوات قابلة للطباعة وليس قراءة", tags: ["nf"] }, { text: "أفضل الصيغة الرقمية", tags: ["nf"] }] },
+  ],
   ja: [
     { q: "今、何を探していますか？", a: [{ text: "有害な人から身を守りたい", tags: ["nf"] }, { text: "生活を整理したい", tags: ["nf"] }, { text: "精神的な強さを築きたい", tags: ["nf"] }, { text: "物語に浸りたい", tags: ["fic"] }, { text: "キャリアを成長させたい", tags: ["nf"] }] },
     { q: "あなたを最もよく表すのは？", a: [{ text: "感情に素早く反応しすぎる", tags: ["nf"] }, { text: "タスクを始めるのが難しい", tags: ["nf"] }, { text: "実用的なツールが欲しい", tags: ["nf"] }, { text: "架空の世界が大好き", tags: ["fic"] }, { text: "人を理解したい", tags: ["nf"] }] },
@@ -140,6 +154,8 @@ const recommendations = {
   da: { fic: { title: "Den Sidste Jarl", desc: "En vikinghistorie om magt og skaebne.", link: "/boutique/da/den-sidste-jarl", cover: "/covers/den-sidste-jarl.png" }, nf: { title: "Den Sidste Jarl", desc: "En vikinghistorie.", link: "/boutique/da/den-sidste-jarl", cover: "/covers/den-sidste-jarl.png" } },
   fi: { fic: { title: "Jaan alla", desc: "Nordic Noir jannitysta Suomesta.", link: "/boutique/fi/jaan-alla", cover: "/covers/jaan-alla.png" }, nf: { title: "Jaan alla", desc: "Nordic Noir.", link: "/boutique/fi/jaan-alla", cover: "/covers/jaan-alla.png" } },
   ja: { nf: { title: "ストイック・リセット", desc: "ストア哲学で感情をコントロール。", link: "/boutique/ja/stoic-reset", cover: "/covers/stoic-reset.png" }, fic: { title: "ストイック・リセット", desc: "ストア哲学で感情をコントロール。", link: "/boutique/ja/stoic-reset", cover: "/covers/stoic-reset.png" } },
+  tr: { nf: { title: "14 Gunluk Dopamin Sifirlamasi", desc: "Beyninizi sifirlayin, hayatinizi geri alin — bilime dayali dijital detoks programi.", link: "/boutique/tr/14-gunluk-dopamin-sifirlamasi", cover: "/covers/14-gunluk-dopamin-sifirlamasi.png" }, fic: { title: "14 Gunluk Dopamin Sifirlamasi", desc: "Beyninizi sifirlayin, hayatinizi geri alin.", link: "/boutique/tr/14-gunluk-dopamin-sifirlamasi", cover: "/covers/14-gunluk-dopamin-sifirlamasi.png" } },
+  ar: { nf: { title: "The Manipulation Red Flags", desc: "41 red flag to spot manipulation — with neuroscience.", link: "/boutique/en/the-manipulation-red-flags", cover: "/covers/the-manipulation-red-flags.png" }, fic: { title: "The Glass Wife", desc: "A domestic thriller about a marriage built on secrets.", link: "/boutique/en/the-glass-wife", cover: "/covers/the-glass-wife.png" } },
 };
 
 function getReco(lang, tag) {
